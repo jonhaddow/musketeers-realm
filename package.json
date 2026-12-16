@@ -1,0 +1,14 @@
+{
+  "name": "musketeers-realm",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "npm --prefix viewer run dev",
+    "check": "npm --prefix viewer run check",
+    "build": "npm --prefix viewer ci && npm --prefix viewer run build",
+    "preview": "npx wrangler dev --port 4173",
+    "deploy": "npm run build && npm run deploy:ci",
+    "deploy:ci": "npx wrangler deploy"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "name": "musketeers-realm",
+  "compatibility_date": "2026-12-15",
+  "assets": {
+    "directory": "./viewer/dist"
+  },
+  "workers_dev": false,
+  "routes": [
+    { "pattern": "musketeers-realm.app.haddow.me", "custom_domain": true }
+  ],
+  "observability": {
+    "enabled": true
+  },
+  "preview_urls": false
+}

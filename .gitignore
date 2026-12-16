@@ -1,0 +1,9 @@
+data/
+.venv/
+.wrangler/
+.worktrees/
+__pycache__/
+*.pyc
+node_modules/
+dist/
+*.log

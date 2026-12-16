@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Slateport Upon Bailton — LEGO Diorama</title>
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+  <body>
+    <div id="app">
+      <canvas id="canvas"></canvas>
+
+      <header class="hud hud-top-left">
+        <h1>Slateport Upon Bailton</h1>
+        <p id="stats-line" class="muted">Loading LEGO diorama…</p>
+      </header>
+
+      <aside id="inspector" class="hud hud-top-right hidden">
+        <div class="inspector-header">
+          <span id="inspector-badge" class="badge">Hover</span>
+          <button id="inspector-clear" class="icon-btn hidden" title="Unpin selection">×</button>
+        </div>
+        <div class="swatch-row">
+          <span id="swatch" class="swatch"></span>
+          <div>
+            <div id="part-title" class="part-title">—</div>
+            <div id="color-label" class="muted">—</div>
+          </div>
+        </div>
+        <dl class="meta-grid">
+          <dt>World XYZ</dt>
+          <dd id="world-xyz">—</dd>
+          <dt>Footprint</dt>
+          <dd id="footprint">—</dd>
+          <dt>MC Block</dt>
+          <dd id="mc-block">—</dd>
+        </dl>
+      </aside>
+
+      <footer class="hud hud-bottom">
+        <div class="slider-row">
+          <button id="play-btn" class="btn">Play</button>
+          <label for="layer-slider" class="layer-label">
+            Layer <strong id="layer-value">—</strong>
+          </label>
+          <input id="layer-slider" type="range" min="1" max="1" value="1" />
+        </div>
+        <div class="actions-row">
+          <span id="visible-bricks" class="muted">— bricks shown</span>
+          <div class="btn-group">
+            <button id="studs-btn" class="btn btn-secondary">Studs: On</button>
+            <button id="reset-btn" class="btn btn-secondary">Reset View</button>
+          </div>
+        </div>
+      </footer>
+    </div>
+
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
