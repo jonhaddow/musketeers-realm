@@ -78,6 +78,8 @@ export class BlueprintView {
   private pinnedBrick: LegoBrick | null = null;
   private hoveredBrick: LegoBrick | null = null;
   private pointerDownPos = { x: 0, y: 0 };
+  private activePointers = new Set<number>();
+  private hadMultiTouch = false;
   private raycaster = new THREE.Raycaster();
   private pointer = new THREE.Vector2();
   private rafId: number | null = null;
@@ -670,10 +672,21 @@ export class BlueprintView {
     });
 
     this.canvas.addEventListener('pointerdown', (e) => {
-      this.pointerDownPos = { x: e.clientX, y: e.clientY };
+      this.activePointers.add(e.pointerId);
+      if (this.activePointers.size > 1) {
+        this.hadMultiTouch = true;
+      } else {
+        this.pointerDownPos = { x: e.clientX, y: e.clientY };
+      }
     });
 
     this.canvas.addEventListener('pointerup', (e) => {
+      this.activePointers.delete(e.pointerId);
+      const wasMulti = this.hadMultiTouch;
+      if (this.activePointers.size === 0) {
+        this.hadMultiTouch = false;
+      }
+      if (wasMulti) return;
       const dist = Math.hypot(e.clientX - this.pointerDownPos.x, e.clientY - this.pointerDownPos.y);
       const tapThreshold = e.pointerType === 'touch' ? 10 : 5;
       if (dist > tapThreshold) return;
@@ -683,6 +696,13 @@ export class BlueprintView {
         this.partsPanel.classList.remove('open');
       }
       this.showInspector(this.pinnedBrick, Boolean(this.pinnedBrick));
+    });
+
+    this.canvas.addEventListener('pointercancel', (e) => {
+      this.activePointers.delete(e.pointerId);
+      if (this.activePointers.size === 0) {
+        this.hadMultiTouch = false;
+      }
     });
 
     this.canvas.addEventListener('pointermove', (e) => {

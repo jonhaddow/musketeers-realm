@@ -75,6 +75,7 @@ export class TownMapView {
   private pinchStartDist = 0;
   private pinchStartScale = 1;
   private pinchPrevMid: { x: number; y: number } | null = null;
+  private lastViewportWidth = 0;
 
   constructor(
     root: HTMLElement,
@@ -343,6 +344,7 @@ export class TownMapView {
   public fitToViewport(): void {
     const rect = this.viewportEl.getBoundingClientRect();
     if (rect.width === 0 || rect.height === 0) return;
+    this.lastViewportWidth = rect.width;
     const { width, height } = this.manifest.image;
     const pad = rect.width <= 768 ? 12 : 32;
     const sx = (rect.width - pad) / width;
@@ -507,7 +509,9 @@ export class TownMapView {
     this.viewportEl.addEventListener('pointercancel', endPointer);
 
     window.addEventListener('resize', () => {
-      if (!this.root.classList.contains('hidden')) {
+      if (this.root.classList.contains('hidden')) return;
+      const width = this.viewportEl.getBoundingClientRect().width;
+      if (width > 0 && Math.abs(width - this.lastViewportWidth) > 1) {
         this.fitToViewport();
       }
     });
