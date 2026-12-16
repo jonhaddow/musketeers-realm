@@ -34,9 +34,9 @@ REPO_ROOT = SCRIPT_DIR.parent
 TAG_SUBCHUNK = 47  # 0x2F
 TAG_BLOCK_ENTITY = 49  # 0x31
 
-# Default wider Slateport bounds around Cluster #2
-DEFAULT_X_MIN, DEFAULT_X_MAX = -256, 64
-DEFAULT_Z_MIN, DEFAULT_Z_MAX = -32, 256
+# Default wider Slateport bounds around Cluster #2 (4x area: 641x577)
+DEFAULT_X_MIN, DEFAULT_X_MAX = -416, 224
+DEFAULT_Z_MIN, DEFAULT_Z_MAX = -176, 400
 SCAN_SUB_Y_MIN, SCAN_SUB_Y_MAX = 0, 15  # Y = 0..255
 SURFACE_Y_MIN = 62  # Sea level; ignore underground tunnels/mineshafts during segmentation
 MIN_BUILT_BLOCKS = 25

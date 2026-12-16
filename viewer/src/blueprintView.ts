@@ -29,6 +29,7 @@ export class BlueprintView {
   private studsBtn: HTMLButtonElement;
   private resetBtn: HTMLButtonElement;
   private partsToggleBtn: HTMLButtonElement;
+  private partsCloseBtn: HTMLButtonElement;
   private partsPanel: HTMLElement;
   private partsListEl: HTMLElement;
   private partsTabStep: HTMLButtonElement;
@@ -100,6 +101,7 @@ export class BlueprintView {
     this.studsBtn = root.querySelector('#studs-btn') as HTMLButtonElement;
     this.resetBtn = root.querySelector('#reset-btn') as HTMLButtonElement;
     this.partsToggleBtn = root.querySelector('#parts-toggle-btn') as HTMLButtonElement;
+    this.partsCloseBtn = root.querySelector('#parts-close-btn') as HTMLButtonElement;
     this.partsPanel = root.querySelector('#parts-panel') as HTMLElement;
     this.partsListEl = root.querySelector('#parts-list') as HTMLElement;
     this.partsTabStep = root.querySelector('#parts-tab-step') as HTMLButtonElement;
@@ -178,6 +180,7 @@ export class BlueprintView {
     this.pinnedBrick = null;
     this.hoveredBrick = null;
     this.showInspector(null, false);
+    this.partsPanel.classList.toggle('open', window.innerWidth > 768);
 
     this.titleEl.textContent = building.name;
     this.statsLine.textContent = `Loading ${building.brickCount.toLocaleString()} bricks…`;
@@ -492,7 +495,9 @@ export class BlueprintView {
   private resetCamera(): void {
     if (!this.payload) return;
     const { x, y, z } = this.payload.meta.size;
-    const span = Math.max(x, z, y * 0.8, 12);
+    const aspect = Math.max(0.4, this.camera.aspect);
+    const portraitScale = aspect < 1 ? 1 / Math.sqrt(aspect) : 1;
+    const span = Math.max(x, z, y * 0.8, 12) * portraitScale;
     this.controls.target.set(0, y * 0.3, 0);
     this.camera.position.set(span * 1.15, Math.max(y * 1.1, span * 0.85), span * 1.15);
     this.controls.update();
@@ -620,7 +625,7 @@ export class BlueprintView {
 
     this.instructionBtn.addEventListener('click', () => {
       this.instructionMode = !this.instructionMode;
-      this.instructionBtn.textContent = this.instructionMode ? 'Highlight Step: On' : 'Highlight Step: Off';
+      this.instructionBtn.textContent = this.instructionMode ? 'Highlight: On' : 'Highlight: Off';
       this.instructionBtn.classList.toggle('btn-active', this.instructionMode);
       if (this.instructionMode && this.payload && this.currentLayer === this.maxLayer && this.maxLayer > 1) {
         this.setLayer(1);
@@ -638,7 +643,16 @@ export class BlueprintView {
     this.resetBtn.addEventListener('click', () => this.resetCamera());
 
     this.partsToggleBtn.addEventListener('click', () => {
-      this.partsPanel.classList.toggle('open');
+      const opening = !this.partsPanel.classList.contains('open');
+      this.partsPanel.classList.toggle('open', opening);
+      if (opening && window.innerWidth <= 768 && this.pinnedBrick) {
+        this.pinnedBrick = null;
+        this.showInspector(null, false);
+      }
+    });
+
+    this.partsCloseBtn.addEventListener('click', () => {
+      this.partsPanel.classList.remove('open');
     });
 
     this.partsTabStep.addEventListener('click', () => {
@@ -661,14 +675,18 @@ export class BlueprintView {
 
     this.canvas.addEventListener('pointerup', (e) => {
       const dist = Math.hypot(e.clientX - this.pointerDownPos.x, e.clientY - this.pointerDownPos.y);
-      if (dist > 5) return;
+      const tapThreshold = e.pointerType === 'touch' ? 10 : 5;
+      if (dist > tapThreshold) return;
       const hit = this.pickBrick(e.clientX, e.clientY);
       this.pinnedBrick = hit;
+      if (hit && window.innerWidth <= 768) {
+        this.partsPanel.classList.remove('open');
+      }
       this.showInspector(this.pinnedBrick, Boolean(this.pinnedBrick));
     });
 
     this.canvas.addEventListener('pointermove', (e) => {
-      if (this.pinnedBrick) return;
+      if (e.pointerType !== 'mouse' || this.pinnedBrick) return;
       const hit = this.pickBrick(e.clientX, e.clientY);
       if (hit !== this.hoveredBrick) {
         this.hoveredBrick = hit;
