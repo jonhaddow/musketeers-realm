@@ -3,56 +3,121 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Slateport Upon Bailton — LEGO Diorama</title>
+    <title>Slateport Upon Bailton — Interactive Town Map &amp; LEGO Blueprints</title>
     <link rel="stylesheet" href="/src/style.css" />
   </head>
   <body>
     <div id="app">
-      <canvas id="canvas"></canvas>
-
-      <header class="hud hud-top-left">
-        <h1>Slateport Upon Bailton</h1>
-        <p id="stats-line" class="muted">Loading LEGO diorama…</p>
-      </header>
-
-      <aside id="inspector" class="hud hud-top-right hidden">
-        <div class="inspector-header">
-          <span id="inspector-badge" class="badge">Hover</span>
-          <button id="inspector-clear" class="icon-btn hidden" title="Unpin selection">×</button>
-        </div>
-        <div class="swatch-row">
-          <span id="swatch" class="swatch"></span>
-          <div>
-            <div id="part-title" class="part-title">—</div>
-            <div id="color-label" class="muted">—</div>
+      <!-- TOWN MAP VIEW (Landing Screen) -->
+      <section id="map-view" class="view">
+        <aside id="map-sidebar" class="sidebar">
+          <div class="sidebar-header">
+            <div>
+              <h1>Slateport Upon Bailton</h1>
+              <p id="town-summary" class="muted">Loading town map…</p>
+            </div>
           </div>
-        </div>
-        <dl class="meta-grid">
-          <dt>World XYZ</dt>
-          <dd id="world-xyz">—</dd>
-          <dt>Footprint</dt>
-          <dd id="footprint">—</dd>
-          <dt>MC Block</dt>
-          <dd id="mc-block">—</dd>
-        </dl>
-      </aside>
-
-      <footer class="hud hud-bottom">
-        <div class="slider-row">
-          <button id="play-btn" class="btn">Play</button>
-          <label for="layer-slider" class="layer-label">
-            Layer <strong id="layer-value">—</strong>
-          </label>
-          <input id="layer-slider" type="range" min="1" max="1" value="1" />
-        </div>
-        <div class="actions-row">
-          <span id="visible-bricks" class="muted">— bricks shown</span>
-          <div class="btn-group">
-            <button id="studs-btn" class="btn btn-secondary">Studs: On</button>
-            <button id="reset-btn" class="btn btn-secondary">Reset View</button>
+          <div class="search-wrap">
+            <input
+              id="building-search"
+              type="search"
+              placeholder="Search buildings or signs…"
+              autocomplete="off"
+            />
           </div>
-        </div>
-      </footer>
+          <div id="building-list" class="building-list"></div>
+        </aside>
+
+        <main id="map-viewport" class="map-viewport">
+          <div id="map-stage" class="map-stage">
+            <img id="map-image" alt="Slateport Upon Bailton top-down relief map" draggable="false" />
+            <svg id="map-overlay" class="map-overlay"></svg>
+          </div>
+
+          <button id="sidebar-toggle" class="hud map-sidebar-toggle" type="button">
+            Buildings
+          </button>
+
+          <div class="hud map-zoom-controls">
+            <button id="zoom-in-btn" class="icon-btn-lg" type="button" title="Zoom in">+</button>
+            <button id="zoom-out-btn" class="icon-btn-lg" type="button" title="Zoom out">−</button>
+            <button id="zoom-fit-btn" class="icon-btn-lg" type="button" title="Fit map">Fit</button>
+          </div>
+        </main>
+
+        <div id="map-tooltip" class="map-tooltip hidden"></div>
+      </section>
+
+      <!-- 3D LEGO BLUEPRINT & INSTRUCTION MANUAL VIEW -->
+      <section id="blueprint-view" class="view hidden">
+        <canvas id="canvas"></canvas>
+
+        <nav class="hud bp-topbar">
+          <button id="back-to-map-btn" class="btn btn-secondary back-btn" type="button">
+            ← Back to Slateport Map
+          </button>
+          <div class="bp-title-wrap">
+            <h2 id="bp-title">Building Blueprint</h2>
+            <p id="stats-line" class="muted">Loading LEGO blueprint…</p>
+          </div>
+          <button id="parts-toggle-btn" class="btn btn-secondary parts-toggle-btn" type="button">
+            Parts List
+          </button>
+        </nav>
+
+        <aside id="parts-panel" class="hud parts-panel open">
+          <div class="parts-tabs">
+            <button id="parts-tab-step" class="tab-btn active" type="button">Step Parts</button>
+            <button id="parts-tab-total" class="tab-btn" type="button">Total BrickList</button>
+          </div>
+          <div id="parts-heading" class="parts-heading">Step Parts</div>
+          <div id="parts-list" class="parts-list"></div>
+        </aside>
+
+        <aside id="inspector" class="hud hud-inspector hidden">
+          <div class="inspector-header">
+            <span id="inspector-badge" class="badge">Hover</span>
+            <button id="inspector-clear" class="icon-btn hidden" type="button" title="Unpin">×</button>
+          </div>
+          <div class="swatch-row">
+            <span id="swatch" class="swatch"></span>
+            <div>
+              <div id="part-title" class="part-title">—</div>
+              <div id="color-label" class="muted">—</div>
+            </div>
+          </div>
+          <dl class="meta-grid">
+            <dt>World XYZ</dt>
+            <dd id="world-xyz">—</dd>
+            <dt>Footprint</dt>
+            <dd id="footprint">—</dd>
+            <dt>MC Block</dt>
+            <dd id="mc-block">—</dd>
+          </dl>
+        </aside>
+
+        <footer class="hud hud-bottom">
+          <div class="slider-row">
+            <button id="prev-step-btn" class="btn btn-secondary step-btn" type="button" title="Previous layer">‹</button>
+            <button id="play-btn" class="btn" type="button">Play</button>
+            <button id="next-step-btn" class="btn btn-secondary step-btn" type="button" title="Next layer">›</button>
+            <label for="layer-slider" class="layer-label">
+              <strong id="layer-value">—</strong>
+            </label>
+            <input id="layer-slider" type="range" min="1" max="1" value="1" />
+          </div>
+          <div class="actions-row">
+            <span id="visible-bricks" class="muted">— bricks shown</span>
+            <div class="btn-group">
+              <button id="instruction-btn" class="btn btn-secondary btn-active" type="button">
+                Highlight Step: On
+              </button>
+              <button id="studs-btn" class="btn btn-secondary" type="button">Studs: On</button>
+              <button id="reset-btn" class="btn btn-secondary" type="button">Reset View</button>
+            </div>
+          </div>
+        </footer>
+      </section>
     </div>
 
     <script type="module" src="/src/main.ts"></script>

@@ -1,0 +1,5028 @@
+{
+  "townName": "Slateport Upon Bailton",
+  "bounds": {
+    "xMin": -256,
+    "xMax": 64,
+    "zMin": -32,
+    "zMax": 256
+  },
+  "image": {
+    "path": "town/slateport_map.png",
+    "width": 321,
+    "height": 289
+  },
+  "signs": [
+    {
+      "x": -256,
+      "y": 300,
+      "z": 126,
+      "text": "Up Stream Please exit"
+    },
+    {
+      "x": -256,
+      "y": 301,
+      "z": 126,
+      "text": "Up Stream Please exit"
+    },
+    {
+      "x": -256,
+      "y": 300,
+      "z": 127,
+      "text": "Down Stream Exit quickly to avoid burns"
+    },
+    {
+      "x": -256,
+      "y": 301,
+      "z": 127,
+      "text": "Down Stream Exit quickly to avoid burns"
+    },
+    {
+      "x": -254,
+      "y": 64,
+      "z": 126,
+      "text": "Up Stream"
+    },
+    {
+      "x": -254,
+      "y": 65,
+      "z": 126,
+      "text": "Up Stream"
+    },
+    {
+      "x": -254,
+      "y": 66,
+      "z": 126,
+      "text": "Up Stream"
+    },
+    {
+      "x": -254,
+      "y": 64,
+      "z": 127,
+      "text": "Down Stream GET OFF NOW! BURNY BURNY!"
+    },
+    {
+      "x": -254,
+      "y": 65,
+      "z": 127,
+      "text": "Down Stream You really need to get out"
+    },
+    {
+      "x": -254,
+      "y": 66,
+      "z": 127,
+      "text": "Down Stream Please exit"
+    },
+    {
+      "x": -253,
+      "y": 64,
+      "z": 170,
+      "text": "Craig's Wheat Farm"
+    },
+    {
+      "x": -251,
+      "y": 66,
+      "z": 11,
+      "text": "Place dirt in front of piston"
+    },
+    {
+      "x": -251,
+      "y": 68,
+      "z": 101,
+      "text": "PLATFORM"
+    },
+    {
+      "x": -250,
+      "y": 68,
+      "z": 101,
+      "text": "1"
+    },
+    {
+      "x": -250,
+      "y": 63,
+      "z": 219,
+      "text": "Put out fire with shovel after. Don't break campfire!"
+    },
+    {
+      "x": -249,
+      "y": 60,
+      "z": 132,
+      "text": "Station <---"
+    },
+    {
+      "x": -249,
+      "y": 63,
+      "z": 219,
+      "text": "Harvest honey- bottle Honeycomb - Shears"
+    },
+    {
+      "x": -248,
+      "y": 63,
+      "z": 219,
+      "text": "Use a flint and steel to light camefire to calm bees"
+    },
+    {
+      "x": -247,
+      "y": 62,
+      "z": 98,
+      "text": "TO PLATFORM 1"
+    },
+    {
+      "x": -246,
+      "y": 63,
+      "z": 218,
+      "text": "Please don't remove flowers/trees or kill bees!"
+    },
+    {
+      "x": -242,
+      "y": 52,
+      "z": 131,
+      "text": "TO GRAND CENTRAL ------>"
+    },
+    {
+      "x": -240,
+      "y": 64,
+      "z": 167,
+      "text": "Have some tasty treats! Replenished as often as possible"
+    },
+    {
+      "x": -240,
+      "y": 64,
+      "z": 169,
+      "text": "Please help yourselves"
+    },
+    {
+      "x": -240,
+      "y": 67,
+      "z": 169,
+      "text": "Evans Bros Nommy Noms"
+    },
+    {
+      "x": -240,
+      "y": 64,
+      "z": 171,
+      "text": "Item frame food for display only please don't eat!"
+    },
+    {
+      "x": -238,
+      "y": 65,
+      "z": 135,
+      "text": "Bailey's 'bode"
+    },
+    {
+      "x": -238,
+      "y": 57,
+      "z": 145,
+      "text": "Rare Mob Drops"
+    },
+    {
+      "x": -238,
+      "y": 60,
+      "z": 145,
+      "text": "RossyVyperpunk Chest"
+    },
+    {
+      "x": -238,
+      "y": 57,
+      "z": 151,
+      "text": "Discs"
+    },
+    {
+      "x": -238,
+      "y": 57,
+      "z": 153,
+      "text": "Trims"
+    },
+    {
+      "x": -237,
+      "y": 62,
+      "z": 98,
+      "text": "TO PLATFORMS 2 & 3"
+    },
+    {
+      "x": -237,
+      "y": 50,
+      "z": 132,
+      "text": "Slateport Station"
+    },
+    {
+      "x": -237,
+      "y": 60,
+      "z": 147,
+      "text": "Leb's Chest"
+    },
+    {
+      "x": -237,
+      "y": 60,
+      "z": 149,
+      "text": "Wil's Chest"
+    },
+    {
+      "x": -237,
+      "y": 60,
+      "z": 150,
+      "text": "Criggle's Chest"
+    },
+    {
+      "x": -236,
+      "y": 66,
+      "z": 142,
+      "text": "Retreat"
+    },
+    {
+      "x": -236,
+      "y": 56,
+      "z": 145,
+      "text": "Caleb's Chest"
+    },
+    {
+      "x": -236,
+      "y": 57,
+      "z": 155,
+      "text": "Potions"
+    },
+    {
+      "x": -236,
+      "y": 64,
+      "z": 157,
+      "text": "Cartography hut"
+    },
+    {
+      "x": -235,
+      "y": 66,
+      "z": 142,
+      "text": "Rossy's"
+    },
+    {
+      "x": -235,
+      "y": 60,
+      "z": 145,
+      "text": "Tim's Chest"
+    },
+    {
+      "x": -235,
+      "y": 60,
+      "z": 146,
+      "text": "Biddle's Chest"
+    },
+    {
+      "x": -235,
+      "y": 60,
+      "z": 148,
+      "text": "Jon's Chest"
+    },
+    {
+      "x": -234,
+      "y": 68,
+      "z": 101,
+      "text": "PLATFORM"
+    },
+    {
+      "x": -234,
+      "y": 48,
+      "z": 135,
+      "text": "Welcome to Slateport Station"
+    },
+    {
+      "x": -234,
+      "y": 49,
+      "z": 137,
+      "text": "To Barad Dur Station"
+    },
+    {
+      "x": -234,
+      "y": 57,
+      "z": 146,
+      "text": "Random Stuff"
+    },
+    {
+      "x": -234,
+      "y": 57,
+      "z": 148,
+      "text": "Wood Crafted Blocks"
+    },
+    {
+      "x": -234,
+      "y": 57,
+      "z": 150,
+      "text": "Stone Crafted Blocks"
+    },
+    {
+      "x": -234,
+      "y": 60,
+      "z": 150,
+      "text": "Alex's Chest"
+    },
+    {
+      "x": -234,
+      "y": 57,
+      "z": 152,
+      "text": "Crafting Items Boats Carts"
+    },
+    {
+      "x": -234,
+      "y": 65,
+      "z": 153,
+      "text": "Community Storage 2 Down Stairs"
+    },
+    {
+      "x": -234,
+      "y": 57,
+      "z": 155,
+      "text": "More Stone Crafted Items"
+    },
+    {
+      "x": -233,
+      "y": 68,
+      "z": 101,
+      "text": "2"
+    },
+    {
+      "x": -230,
+      "y": 68,
+      "z": 73,
+      "text": "GRAND CENTRAL"
+    },
+    {
+      "x": -230,
+      "y": 68,
+      "z": 81,
+      "text": "GRAND CENTRAL"
+    },
+    {
+      "x": -230,
+      "y": 68,
+      "z": 89,
+      "text": "GRAND CENTRAL"
+    },
+    {
+      "x": -230,
+      "y": 68,
+      "z": 97,
+      "text": "GRAND CENTRAL"
+    },
+    {
+      "x": -230,
+      "y": 49,
+      "z": 127,
+      "text": "To Down Deep Station"
+    },
+    {
+      "x": -230,
+      "y": 48,
+      "z": 129,
+      "text": "Welcome to Slateport Station"
+    },
+    {
+      "x": -230,
+      "y": 48,
+      "z": 135,
+      "text": "Welcome to Slateport Station"
+    },
+    {
+      "x": -230,
+      "y": 49,
+      "z": 137,
+      "text": "To Zoo Lane Station"
+    },
+    {
+      "x": -229,
+      "y": 68,
+      "z": 101,
+      "text": "PLATFORM"
+    },
+    {
+      "x": -229,
+      "y": 65,
+      "z": 130,
+      "text": ":furnace:"
+    },
+    {
+      "x": -228,
+      "y": 68,
+      "z": 101,
+      "text": "3"
+    },
+    {
+      "x": -227,
+      "y": 48,
+      "z": 132,
+      "text": "Welcome to Slateport Station"
+    },
+    {
+      "x": -227,
+      "y": 61,
+      "z": 193,
+      "text": "Please do not break dirt here. Animal farm above. Thanks"
+    },
+    {
+      "x": -224,
+      "y": 48,
+      "z": 129,
+      "text": "Please feel free to borrow a cart for your journey"
+    },
+    {
+      "x": -224,
+      "y": 48,
+      "z": 130,
+      "text": "Please return carts at your destination station"
+    },
+    {
+      "x": -224,
+      "y": 49,
+      "z": 132,
+      "text": "To Old Bailey Station"
+    },
+    {
+      "x": -218,
+      "y": 68,
+      "z": 234,
+      "text": "CRIGGLES CREEK"
+    },
+    {
+      "x": -216,
+      "y": 66,
+      "z": 98,
+      "text": "BAILEY'S FRESH BAPS"
+    },
+    {
+      "x": -216,
+      "y": 66,
+      "z": 102,
+      "text": "EVANS'S TENDER MEAT"
+    },
+    {
+      "x": -208,
+      "y": 67,
+      "z": 132,
+      "text": "Backstage"
+    },
+    {
+      "x": -208,
+      "y": 73,
+      "z": 192,
+      "text": "The Lord of Bones will see you now..."
+    },
+    {
+      "x": -208,
+      "y": 76,
+      "z": 193,
+      "text": "Y NEUADD"
+    },
+    {
+      "x": -208,
+      "y": 76,
+      "z": 194,
+      "text": "ASGWRN"
+    },
+    {
+      "x": -208,
+      "y": 73,
+      "z": 195,
+      "text": "Approach upon bended knee..."
+    },
+    {
+      "x": -207,
+      "y": 62,
+      "z": 140,
+      "text": "Leftovers -------------- Left chest for disposable"
+    },
+    {
+      "x": -207,
+      "y": 66,
+      "z": 144,
+      "text": "#####################"
+    },
+    {
+      "x": -206,
+      "y": 66,
+      "z": 92,
+      "text": "HADDOW'S THROBBING STEMS"
+    },
+    {
+      "x": -206,
+      "y": 66,
+      "z": 109,
+      "text": "Biddle's WIZZARD'S SLEEVE"
+    },
+    {
+      "x": -206,
+      "y": 61,
+      "z": 142,
+      "text": "Disposal"
+    },
+    {
+      "x": -204,
+      "y": 66,
+      "z": 141,
+      "text": "Please empty your load"
+    },
+    {
+      "x": -200,
+      "y": 69,
+      "z": 59,
+      "text": "Here lies Mr. Ed RIP \"I was Mr Ed\""
+    },
+    {
+      "x": -200,
+      "y": 56,
+      "z": 131,
+      "text": "Switch off when not in use"
+    },
+    {
+      "x": -198,
+      "y": 54,
+      "z": 133,
+      "text": "Collect smelted items"
+    },
+    {
+      "x": -197,
+      "y": 57,
+      "z": 133,
+      "text": "Place items to smelt"
+    },
+    {
+      "x": -195,
+      "y": 56,
+      "z": 132,
+      "text": "Fill with fuel"
+    },
+    {
+      "x": -190,
+      "y": 72,
+      "z": 193,
+      "text": "Relinquish your before taking"
+    },
+    {
+      "x": -190,
+      "y": 72,
+      "z": 194,
+      "text": "bone offerings your seats"
+    },
+    {
+      "x": -180,
+      "y": 73,
+      "z": 223,
+      "text": "Spectators <<<<<<<<"
+    },
+    {
+      "x": -179,
+      "y": 72,
+      "z": 218,
+      "text": "Show no mercy... <<<<<<<"
+    },
+    {
+      "x": -177,
+      "y": 73,
+      "z": 223,
+      "text": "CHAMPION'S ENTRANCE"
+    },
+    {
+      "x": -172,
+      "y": 66,
+      "z": 179,
+      "text": "Welcome to The Bone Zone"
+    },
+    {
+      "x": -165,
+      "y": 55,
+      "z": 85,
+      "text": "Respectfully (of course)"
+    },
+    {
+      "x": -164,
+      "y": 16,
+      "z": 142,
+      "text": "Anatomy display"
+    },
+    {
+      "x": -164,
+      "y": 16,
+      "z": 145,
+      "text": "Anatomy display"
+    },
+    {
+      "x": -160,
+      "y": 16,
+      "z": 144,
+      "text": "------->"
+    },
+    {
+      "x": -158,
+      "y": 66,
+      "z": 40,
+      "text": "Subway Transit Destinations"
+    },
+    {
+      "x": -151,
+      "y": 10,
+      "z": 179,
+      "text": "ERUPTION              by         WD"
+    },
+    {
+      "x": -148,
+      "y": 67,
+      "z": 18,
+      "text": "PAY MR WALFORD WOT HE'S OWED. OR IT WILL BE MORE THAN A HOLE"
+    },
+    {
+      "x": -148,
+      "y": 65,
+      "z": 171,
+      "text": "This farm is in direct breach of Biddle Industries Regulations"
+    },
+    {
+      "x": -148,
+      "y": 65,
+      "z": 172,
+      "text": "A hostile repossession order is now in place"
+    },
+    {
+      "x": -147,
+      "y": 66,
+      "z": 171,
+      "text": "Biddle's NOT Anwen's Pandas"
+    },
+    {
+      "x": -145,
+      "y": 71,
+      "z": 90,
+      "text": "Our First Allay 15/3/26"
+    },
+    {
+      "x": -144,
+      "y": 66,
+      "z": 32,
+      "text": "Misc. Blocks"
+    },
+    {
+      "x": -144,
+      "y": 68,
+      "z": 33,
+      "text": "REDSTONE"
+    },
+    {
+      "x": -144,
+      "y": 68,
+      "z": 35,
+      "text": "GOOOOOOLD"
+    },
+    {
+      "x": -144,
+      "y": 66,
+      "z": 36,
+      "text": "Misc. Blocks"
+    },
+    {
+      "x": -143,
+      "y": 69,
+      "z": 90,
+      "text": "Ocean Monument Defeated 12/1/26"
+    },
+    {
+      "x": -142,
+      "y": 66,
+      "z": 30,
+      "text": "Ores and Metals"
+    },
+    {
+      "x": -142,
+      "y": 68,
+      "z": 30,
+      "text": "Precious Items"
+    },
+    {
+      "x": -142,
+      "y": 65,
+      "z": 31,
+      "text": "Mob Drops"
+    },
+    {
+      "x": -142,
+      "y": 65,
+      "z": 37,
+      "text": "Utility Blocks"
+    },
+    {
+      "x": -142,
+      "y": 66,
+      "z": 38,
+      "text": "Wood, Planks and Sticks"
+    },
+    {
+      "x": -142,
+      "y": 68,
+      "z": 38,
+      "text": "Decorative"
+    },
+    {
+      "x": -142,
+      "y": 75,
+      "z": 38,
+      "text": "Justin's bed"
+    },
+    {
+      "x": -141,
+      "y": 97,
+      "z": 33,
+      "text": "What's the charge?"
+    },
+    {
+      "x": -141,
+      "y": 85,
+      "z": 34,
+      "text": "This is Gus. Gus is chill."
+    },
+    {
+      "x": -141,
+      "y": 97,
+      "z": 34,
+      "text": "Eating a meal????"
+    },
+    {
+      "x": -141,
+      "y": 97,
+      "z": 35,
+      "text": "A succulent Chinese meal!!!"
+    },
+    {
+      "x": -141,
+      "y": 69,
+      "z": 90,
+      "text": "Warden Defeated 26/10/25"
+    },
+    {
+      "x": -140,
+      "y": 71,
+      "z": 29,
+      "text": "Caleb's Gaff"
+    },
+    {
+      "x": -140,
+      "y": 48,
+      "z": 35,
+      "text": "Way out <---"
+    },
+    {
+      "x": -140,
+      "y": 65,
+      "z": 35,
+      "text": "WALFORD'S FINEST CREAM, (extra thick)"
+    },
+    {
+      "x": -140,
+      "y": 49,
+      "z": 36,
+      "text": "Old Bailey Station"
+    },
+    {
+      "x": -140,
+      "y": 48,
+      "z": 46,
+      "text": "Welcome to Old Bailey Station"
+    },
+    {
+      "x": -140,
+      "y": 49,
+      "z": 48,
+      "text": "To Slateport Station"
+    },
+    {
+      "x": -140,
+      "y": 79,
+      "z": 87,
+      "text": "Old Bailey Builders: LordBailMonster mrthewil"
+    },
+    {
+      "x": -139,
+      "y": 47,
+      "z": 36,
+      "text": "To Station --->"
+    },
+    {
+      "x": -139,
+      "y": 69,
+      "z": 90,
+      "text": "Ancient City Defeated 7/12/25"
+    },
+    {
+      "x": -138,
+      "y": 75,
+      "z": 30,
+      "text": "Justin's bed too"
+    },
+    {
+      "x": -138,
+      "y": 48,
+      "z": 34,
+      "text": "To Tower <---"
+    },
+    {
+      "x": -138,
+      "y": 48,
+      "z": 35,
+      "text": "To mines ^ | |"
+    },
+    {
+      "x": -138,
+      "y": 48,
+      "z": 48,
+      "text": "Please return carts at your destination station"
+    },
+    {
+      "x": -138,
+      "y": 79,
+      "z": 92,
+      "text": "The Bone Hall Builder: LordBailMonster"
+    },
+    {
+      "x": -137,
+      "y": 48,
+      "z": 48,
+      "text": "Please feel free to borrow a cart for your journey"
+    },
+    {
+      "x": -137,
+      "y": 69,
+      "z": 90,
+      "text": "Trial Ruin Explore 9/8/25"
+    },
+    {
+      "x": -136,
+      "y": 66,
+      "z": 30,
+      "text": "Armour"
+    },
+    {
+      "x": -136,
+      "y": 68,
+      "z": 30,
+      "text": "Weapons"
+    },
+    {
+      "x": -136,
+      "y": 65,
+      "z": 31,
+      "text": "Tools"
+    },
+    {
+      "x": -136,
+      "y": 65,
+      "z": 37,
+      "text": "Farming and Plants"
+    },
+    {
+      "x": -136,
+      "y": 66,
+      "z": 38,
+      "text": "Food"
+    },
+    {
+      "x": -136,
+      "y": 68,
+      "z": 38,
+      "text": "Brewing"
+    },
+    {
+      "x": -135,
+      "y": 67,
+      "z": 31,
+      "text": "COAL"
+    },
+    {
+      "x": -135,
+      "y": 67,
+      "z": 37,
+      "text": "IRON"
+    },
+    {
+      "x": -135,
+      "y": 69,
+      "z": 90,
+      "text": "Ender Dragon Defeated 29/6/25"
+    },
+    {
+      "x": -135,
+      "y": 69,
+      "z": 102,
+      "text": "Oddity: Skulk Sensor"
+    },
+    {
+      "x": -134,
+      "y": 75,
+      "z": 36,
+      "text": "Also Justin's  bed"
+    },
+    {
+      "x": -134,
+      "y": 79,
+      "z": 87,
+      "text": "Slateport Upon Bailton Builders: The Diamond Geezers"
+    },
+    {
+      "x": -133,
+      "y": 104,
+      "z": 34,
+      "text": "Do it"
+    },
+    {
+      "x": -133,
+      "y": 69,
+      "z": 90,
+      "text": "Realm Created 30/5/25"
+    },
+    {
+      "x": -132,
+      "y": 104,
+      "z": 34,
+      "text": "Jump"
+    },
+    {
+      "x": -131,
+      "y": 69,
+      "z": 90,
+      "text": "Wither Defeated 18/1/26"
+    },
+    {
+      "x": -131,
+      "y": 69,
+      "z": 98,
+      "text": "Oddity: Eyeblossom"
+    },
+    {
+      "x": -131,
+      "y": 69,
+      "z": 102,
+      "text": "Oddity: Dried Ghast"
+    },
+    {
+      "x": -130,
+      "y": 79,
+      "z": 92,
+      "text": "The GWR Builder: mrthewil"
+    },
+    {
+      "x": -129,
+      "y": 69,
+      "z": 90,
+      "text": "Trial Chamber Defeated 12/10/25"
+    },
+    {
+      "x": -128,
+      "y": 79,
+      "z": 87,
+      "text": "Enchanting Tower Builder: RossyVyperpunk"
+    },
+    {
+      "x": -127,
+      "y": 69,
+      "z": 90,
+      "text": "Dragon Head From The End City Ship"
+    },
+    {
+      "x": -126,
+      "y": 70,
+      "z": 112,
+      "text": "Slateport Music Disk Collection Please Return If Played"
+    },
+    {
+      "x": -125,
+      "y": 69,
+      "z": 90,
+      "text": "Raid On Slateport 18/1/26"
+    },
+    {
+      "x": -125,
+      "y": 80,
+      "z": 94,
+      "text": "Pok\u00e8 Professor's Lab Builder: GodsOfElDorado"
+    },
+    {
+      "x": -123,
+      "y": 79,
+      "z": 87,
+      "text": "UFO Builder: Criggles91"
+    },
+    {
+      "x": -123,
+      "y": 69,
+      "z": 90,
+      "text": "Winner Of The 1st Slateport Jousting: Jon617338"
+    },
+    {
+      "x": -122,
+      "y": 79,
+      "z": 95,
+      "text": "Slateport Museum & Library Builder: RossyVyperpunk"
+    },
+    {
+      "x": -121,
+      "y": 69,
+      "z": 90,
+      "text": "Slateport Pixel Art By DustyJ aybee"
+    },
+    {
+      "x": -119,
+      "y": 69,
+      "z": 90,
+      "text": "43,000 Blocks From Home Nether Journey 19/7/26"
+    },
+    {
+      "x": -118,
+      "y": 79,
+      "z": 92,
+      "text": "Arena Builder: Criggles91"
+    },
+    {
+      "x": -117,
+      "y": 69,
+      "z": 98,
+      "text": "Oddity: Shroomlight"
+    },
+    {
+      "x": -117,
+      "y": 69,
+      "z": 102,
+      "text": "Oddity; Chorus Flower"
+    },
+    {
+      "x": -116,
+      "y": -51,
+      "z": 48,
+      "text": "To Slateville Station"
+    },
+    {
+      "x": -116,
+      "y": -52,
+      "z": 50,
+      "text": "Please return carts at your destination station"
+    },
+    {
+      "x": -116,
+      "y": -52,
+      "z": 51,
+      "text": "Please feel free to borrow a cart for your journey"
+    },
+    {
+      "x": -115,
+      "y": 79,
+      "z": 87,
+      "text": "Copper Golem Storage Builder: Jon617338"
+    },
+    {
+      "x": -115,
+      "y": 79,
+      "z": 94,
+      "text": "Biddle Plaza Auto-Farms Builder: Dusty J aybee"
+    },
+    {
+      "x": -113,
+      "y": -52,
+      "z": 48,
+      "text": "Welcome to Down Deep Station"
+    },
+    {
+      "x": -111,
+      "y": 70,
+      "z": 97,
+      "text": "Supply room for future additions"
+    },
+    {
+      "x": -110,
+      "y": -51,
+      "z": 40,
+      "text": "To the Mid Level Mines"
+    },
+    {
+      "x": -110,
+      "y": -52,
+      "z": 45,
+      "text": "Welcome to Deep Down Station"
+    },
+    {
+      "x": -110,
+      "y": -52,
+      "z": 51,
+      "text": "Welcome to Deep Down Station"
+    },
+    {
+      "x": -110,
+      "y": -51,
+      "z": 54,
+      "text": "To the Outer Wilds"
+    },
+    {
+      "x": -110,
+      "y": 79,
+      "z": 87,
+      "text": "Skulk Farm Builder: Dusty J aybee"
+    },
+    {
+      "x": -109,
+      "y": 65,
+      "z": 27,
+      "text": "Bone Meal Generator"
+    },
+    {
+      "x": -105,
+      "y": 70,
+      "z": 114,
+      "text": "Thpinal2049 13/6/25"
+    },
+    {
+      "x": -105,
+      "y": 70,
+      "z": 118,
+      "text": "The Diamond Geezers"
+    },
+    {
+      "x": -105,
+      "y": 70,
+      "z": 122,
+      "text": "Leb Malaika 2/10/25"
+    },
+    {
+      "x": -104,
+      "y": -52,
+      "z": 46,
+      "text": "Please close the door behind you to keep the Mobs out"
+    },
+    {
+      "x": -104,
+      "y": -51,
+      "z": 47,
+      "text": "Deep Down Station"
+    },
+    {
+      "x": -103,
+      "y": 70,
+      "z": 114,
+      "text": "KeMpS3y 72 12/7/25"
+    },
+    {
+      "x": -103,
+      "y": 70,
+      "z": 122,
+      "text": "Zboarda 2/10/25"
+    },
+    {
+      "x": -102,
+      "y": -52,
+      "z": 46,
+      "text": "All trains back to The Up Top departing here"
+    },
+    {
+      "x": -102,
+      "y": -51,
+      "z": 47,
+      "text": "Down Deep Station"
+    },
+    {
+      "x": -102,
+      "y": -52,
+      "z": 48,
+      "text": "Please close the door behind you to keep the Mobs out"
+    },
+    {
+      "x": -101,
+      "y": 70,
+      "z": 114,
+      "text": "GodsOfElDorado 21/6/25"
+    },
+    {
+      "x": -101,
+      "y": 70,
+      "z": 122,
+      "text": "Jon617338 5/10/25"
+    },
+    {
+      "x": -99,
+      "y": 70,
+      "z": 114,
+      "text": "RossyVyperpunk 9/8/25"
+    },
+    {
+      "x": -99,
+      "y": 70,
+      "z": 116,
+      "text": "Criggles91 30/5/25"
+    },
+    {
+      "x": -99,
+      "y": 70,
+      "z": 118,
+      "text": "LordBailmonster 30/5/25"
+    },
+    {
+      "x": -99,
+      "y": 70,
+      "z": 120,
+      "text": "mrthewil 12/7/25"
+    },
+    {
+      "x": -99,
+      "y": 70,
+      "z": 122,
+      "text": "Dusty J aybee 13/9/25"
+    },
+    {
+      "x": -93,
+      "y": 66,
+      "z": 33,
+      "text": "Cobblestone ---->"
+    },
+    {
+      "x": -93,
+      "y": 66,
+      "z": 34,
+      "text": "Generator ---->"
+    },
+    {
+      "x": -92,
+      "y": 64,
+      "z": 39,
+      "text": "Justin waz ere"
+    },
+    {
+      "x": -91,
+      "y": 65,
+      "z": 35,
+      "text": "Pick away!"
+    },
+    {
+      "x": -79,
+      "y": 74,
+      "z": -19,
+      "text": "STAFF ONLY"
+    },
+    {
+      "x": -79,
+      "y": 74,
+      "z": 37,
+      "text": "STAFF ONLY"
+    },
+    {
+      "x": -19,
+      "y": 75,
+      "z": 21,
+      "text": "BOX OFFICE"
+    },
+    {
+      "x": -19,
+      "y": 75,
+      "z": 25,
+      "text": "BOX OFFICE"
+    },
+    {
+      "x": -19,
+      "y": 73,
+      "z": 32,
+      "text": "Property of The GWR"
+    },
+    {
+      "x": -18,
+      "y": 73,
+      "z": -9,
+      "text": "FIRE EXIT"
+    },
+    {
+      "x": -18,
+      "y": 73,
+      "z": -8,
+      "text": "STAFF ONLY"
+    },
+    {
+      "x": -15,
+      "y": 73,
+      "z": -11,
+      "text": "FIRE EXIT"
+    },
+    {
+      "x": -13,
+      "y": 75,
+      "z": 9,
+      "text": "ORDER HERE"
+    },
+    {
+      "x": -13,
+      "y": 75,
+      "z": 14,
+      "text": "ORDER HERE"
+    },
+    {
+      "x": -9,
+      "y": 75,
+      "z": 5,
+      "text": "COLLECT HERE"
+    },
+    {
+      "x": -6,
+      "y": 74,
+      "z": 6,
+      "text": "STAFF ONLY"
+    }
+  ],
+  "buildings": [
+    {
+      "id": "oddity-skulk-sensor",
+      "name": "Oddity: Skulk Sensor",
+      "bounds": {
+        "xMin": -195,
+        "xMax": -88,
+        "yMin": 65,
+        "yMax": 124,
+        "zMin": 75,
+        "zMax": 160
+      },
+      "center": {
+        "x": -141.5,
+        "z": 117.5
+      },
+      "polygon": [
+        [
+          -194,
+          85
+        ],
+        [
+          -192,
+          79
+        ],
+        [
+          -185,
+          76
+        ],
+        [
+          -89,
+          79
+        ],
+        [
+          -89,
+          136
+        ],
+        [
+          -93,
+          159
+        ],
+        [
+          -157,
+          159
+        ],
+        [
+          -165,
+          158
+        ],
+        [
+          -171,
+          152
+        ],
+        [
+          -192,
+          122
+        ],
+        [
+          -194,
+          115
+        ]
+      ],
+      "brickCount": 21637,
+      "topColors": [
+        "White",
+        "Light Bluish Gray",
+        "Reddish Brown",
+        "Dark Bluish Gray",
+        "Trans-Clear"
+      ],
+      "signs": [
+        {
+          "x": -145,
+          "y": 71,
+          "z": 90,
+          "text": "Our First Allay 15/3/26"
+        },
+        {
+          "x": -143,
+          "y": 69,
+          "z": 90,
+          "text": "Ocean Monument Defeated 12/1/26"
+        },
+        {
+          "x": -141,
+          "y": 69,
+          "z": 90,
+          "text": "Warden Defeated 26/10/25"
+        },
+        {
+          "x": -140,
+          "y": 79,
+          "z": 87,
+          "text": "Old Bailey Builders: LordBailMonster mrthewil"
+        },
+        {
+          "x": -139,
+          "y": 69,
+          "z": 90,
+          "text": "Ancient City Defeated 7/12/25"
+        },
+        {
+          "x": -138,
+          "y": 79,
+          "z": 92,
+          "text": "The Bone Hall Builder: LordBailMonster"
+        },
+        {
+          "x": -137,
+          "y": 69,
+          "z": 90,
+          "text": "Trial Ruin Explore 9/8/25"
+        },
+        {
+          "x": -135,
+          "y": 69,
+          "z": 90,
+          "text": "Ender Dragon Defeated 29/6/25"
+        },
+        {
+          "x": -135,
+          "y": 69,
+          "z": 102,
+          "text": "Oddity: Skulk Sensor"
+        },
+        {
+          "x": -134,
+          "y": 79,
+          "z": 87,
+          "text": "Slateport Upon Bailton Builders: The Diamond Geezers"
+        },
+        {
+          "x": -133,
+          "y": 69,
+          "z": 90,
+          "text": "Realm Created 30/5/25"
+        },
+        {
+          "x": -131,
+          "y": 69,
+          "z": 90,
+          "text": "Wither Defeated 18/1/26"
+        },
+        {
+          "x": -131,
+          "y": 69,
+          "z": 98,
+          "text": "Oddity: Eyeblossom"
+        },
+        {
+          "x": -131,
+          "y": 69,
+          "z": 102,
+          "text": "Oddity: Dried Ghast"
+        },
+        {
+          "x": -130,
+          "y": 79,
+          "z": 92,
+          "text": "The GWR Builder: mrthewil"
+        },
+        {
+          "x": -129,
+          "y": 69,
+          "z": 90,
+          "text": "Trial Chamber Defeated 12/10/25"
+        },
+        {
+          "x": -128,
+          "y": 79,
+          "z": 87,
+          "text": "Enchanting Tower Builder: RossyVyperpunk"
+        },
+        {
+          "x": -127,
+          "y": 69,
+          "z": 90,
+          "text": "Dragon Head From The End City Ship"
+        },
+        {
+          "x": -126,
+          "y": 70,
+          "z": 112,
+          "text": "Slateport Music Disk Collection Please Return If Played"
+        },
+        {
+          "x": -125,
+          "y": 69,
+          "z": 90,
+          "text": "Raid On Slateport 18/1/26"
+        },
+        {
+          "x": -125,
+          "y": 80,
+          "z": 94,
+          "text": "Pok\u00e8 Professor's Lab Builder: GodsOfElDorado"
+        },
+        {
+          "x": -123,
+          "y": 79,
+          "z": 87,
+          "text": "UFO Builder: Criggles91"
+        },
+        {
+          "x": -123,
+          "y": 69,
+          "z": 90,
+          "text": "Winner Of The 1st Slateport Jousting: Jon617338"
+        },
+        {
+          "x": -122,
+          "y": 79,
+          "z": 95,
+          "text": "Slateport Museum & Library Builder: RossyVyperpunk"
+        },
+        {
+          "x": -121,
+          "y": 69,
+          "z": 90,
+          "text": "Slateport Pixel Art By DustyJ aybee"
+        },
+        {
+          "x": -119,
+          "y": 69,
+          "z": 90,
+          "text": "43,000 Blocks From Home Nether Journey 19/7/26"
+        },
+        {
+          "x": -118,
+          "y": 79,
+          "z": 92,
+          "text": "Arena Builder: Criggles91"
+        },
+        {
+          "x": -117,
+          "y": 69,
+          "z": 98,
+          "text": "Oddity: Shroomlight"
+        },
+        {
+          "x": -117,
+          "y": 69,
+          "z": 102,
+          "text": "Oddity; Chorus Flower"
+        },
+        {
+          "x": -115,
+          "y": 79,
+          "z": 87,
+          "text": "Copper Golem Storage Builder: Jon617338"
+        },
+        {
+          "x": -115,
+          "y": 79,
+          "z": 94,
+          "text": "Biddle Plaza Auto-Farms Builder: Dusty J aybee"
+        },
+        {
+          "x": -111,
+          "y": 70,
+          "z": 97,
+          "text": "Supply room for future additions"
+        },
+        {
+          "x": -110,
+          "y": 79,
+          "z": 87,
+          "text": "Skulk Farm Builder: Dusty J aybee"
+        },
+        {
+          "x": -105,
+          "y": 70,
+          "z": 114,
+          "text": "Thpinal2049 13/6/25"
+        },
+        {
+          "x": -105,
+          "y": 70,
+          "z": 118,
+          "text": "The Diamond Geezers"
+        },
+        {
+          "x": -105,
+          "y": 70,
+          "z": 122,
+          "text": "Leb Malaika 2/10/25"
+        },
+        {
+          "x": -103,
+          "y": 70,
+          "z": 114,
+          "text": "KeMpS3y 72 12/7/25"
+        },
+        {
+          "x": -103,
+          "y": 70,
+          "z": 122,
+          "text": "Zboarda 2/10/25"
+        },
+        {
+          "x": -101,
+          "y": 70,
+          "z": 114,
+          "text": "GodsOfElDorado 21/6/25"
+        },
+        {
+          "x": -101,
+          "y": 70,
+          "z": 122,
+          "text": "Jon617338 5/10/25"
+        },
+        {
+          "x": -99,
+          "y": 70,
+          "z": 114,
+          "text": "RossyVyperpunk 9/8/25"
+        },
+        {
+          "x": -99,
+          "y": 70,
+          "z": 116,
+          "text": "Criggles91 30/5/25"
+        },
+        {
+          "x": -99,
+          "y": 70,
+          "z": 118,
+          "text": "LordBailmonster 30/5/25"
+        },
+        {
+          "x": -99,
+          "y": 70,
+          "z": 120,
+          "text": "mrthewil 12/7/25"
+        },
+        {
+          "x": -99,
+          "y": 70,
+          "z": 122,
+          "text": "Dusty J aybee 13/9/25"
+        }
+      ],
+      "file": "town/builds/oddity-skulk-sensor.json"
+    },
+    {
+      "id": "pick-away",
+      "name": "Pick away!",
+      "bounds": {
+        "xMin": -115,
+        "xMax": -4,
+        "yMin": 63,
+        "yMax": 108,
+        "zMin": -22,
+        "zMax": 40
+      },
+      "center": {
+        "x": -59.5,
+        "z": 9.0
+      },
+      "polygon": [
+        [
+          -114,
+          21
+        ],
+        [
+          -89,
+          -21
+        ],
+        [
+          -29,
+          -21
+        ],
+        [
+          -5,
+          -10
+        ],
+        [
+          -5,
+          25
+        ],
+        [
+          -12,
+          32
+        ],
+        [
+          -29,
+          39
+        ],
+        [
+          -89,
+          39
+        ],
+        [
+          -106,
+          38
+        ],
+        [
+          -110,
+          36
+        ],
+        [
+          -111,
+          35
+        ],
+        [
+          -114,
+          25
+        ]
+      ],
+      "brickCount": 13678,
+      "topColors": [
+        "Light Bluish Gray",
+        "Dark Bluish Gray",
+        "Dark Red",
+        "Tan",
+        "Reddish Brown"
+      ],
+      "signs": [
+        {
+          "x": -109,
+          "y": 65,
+          "z": 27,
+          "text": "Bone Meal Generator"
+        },
+        {
+          "x": -93,
+          "y": 66,
+          "z": 33,
+          "text": "Cobblestone ---->"
+        },
+        {
+          "x": -93,
+          "y": 66,
+          "z": 34,
+          "text": "Generator ---->"
+        },
+        {
+          "x": -92,
+          "y": 64,
+          "z": 39,
+          "text": "Justin waz ere"
+        },
+        {
+          "x": -91,
+          "y": 65,
+          "z": 35,
+          "text": "Pick away!"
+        },
+        {
+          "x": -79,
+          "y": 74,
+          "z": -19,
+          "text": "STAFF ONLY"
+        },
+        {
+          "x": -79,
+          "y": 74,
+          "z": 37,
+          "text": "STAFF ONLY"
+        },
+        {
+          "x": -19,
+          "y": 75,
+          "z": 21,
+          "text": "BOX OFFICE"
+        },
+        {
+          "x": -19,
+          "y": 75,
+          "z": 25,
+          "text": "BOX OFFICE"
+        },
+        {
+          "x": -19,
+          "y": 73,
+          "z": 32,
+          "text": "Property of The GWR"
+        },
+        {
+          "x": -18,
+          "y": 73,
+          "z": -9,
+          "text": "FIRE EXIT"
+        },
+        {
+          "x": -18,
+          "y": 73,
+          "z": -8,
+          "text": "STAFF ONLY"
+        },
+        {
+          "x": -15,
+          "y": 73,
+          "z": -11,
+          "text": "FIRE EXIT"
+        },
+        {
+          "x": -13,
+          "y": 75,
+          "z": 9,
+          "text": "ORDER HERE"
+        },
+        {
+          "x": -13,
+          "y": 75,
+          "z": 14,
+          "text": "ORDER HERE"
+        },
+        {
+          "x": -9,
+          "y": 75,
+          "z": 5,
+          "text": "COLLECT HERE"
+        },
+        {
+          "x": -6,
+          "y": 74,
+          "z": 6,
+          "text": "STAFF ONLY"
+        }
+      ],
+      "file": "town/builds/pick-away.json"
+    },
+    {
+      "id": "bone-offerings-your-seats",
+      "name": "bone offerings your seats",
+      "bounds": {
+        "xMin": -207,
+        "xMax": -150,
+        "yMin": 62,
+        "yMax": 209,
+        "zMin": 164,
+        "zMax": 223
+      },
+      "center": {
+        "x": -178.5,
+        "z": 193.5
+      },
+      "polygon": [
+        [
+          -206,
+          189
+        ],
+        [
+          -205,
+          185
+        ],
+        [
+          -204,
+          182
+        ],
+        [
+          -202,
+          178
+        ],
+        [
+          -194,
+          170
+        ],
+        [
+          -190,
+          168
+        ],
+        [
+          -187,
+          167
+        ],
+        [
+          -179,
+          165
+        ],
+        [
+          -178,
+          165
+        ],
+        [
+          -170,
+          167
+        ],
+        [
+          -163,
+          169
+        ],
+        [
+          -154,
+          178
+        ],
+        [
+          -152,
+          185
+        ],
+        [
+          -151,
+          189
+        ],
+        [
+          -151,
+          198
+        ],
+        [
+          -152,
+          202
+        ],
+        [
+          -153,
+          205
+        ],
+        [
+          -156,
+          211
+        ],
+        [
+          -161,
+          216
+        ],
+        [
+          -167,
+          220
+        ],
+        [
+          -170,
+          221
+        ],
+        [
+          -178,
+          222
+        ],
+        [
+          -179,
+          222
+        ],
+        [
+          -187,
+          220
+        ],
+        [
+          -190,
+          219
+        ],
+        [
+          -194,
+          217
+        ],
+        [
+          -202,
+          209
+        ],
+        [
+          -204,
+          205
+        ],
+        [
+          -205,
+          202
+        ],
+        [
+          -206,
+          198
+        ]
+      ],
+      "brickCount": 18078,
+      "topColors": [
+        "White",
+        "Trans-Orange",
+        "Light Bluish Gray",
+        "Dark Bluish Gray",
+        "Reddish Brown"
+      ],
+      "signs": [
+        {
+          "x": -208,
+          "y": 73,
+          "z": 192,
+          "text": "The Lord of Bones will see you now..."
+        },
+        {
+          "x": -208,
+          "y": 76,
+          "z": 193,
+          "text": "Y NEUADD"
+        },
+        {
+          "x": -208,
+          "y": 76,
+          "z": 194,
+          "text": "ASGWRN"
+        },
+        {
+          "x": -208,
+          "y": 73,
+          "z": 195,
+          "text": "Approach upon bended knee..."
+        },
+        {
+          "x": -190,
+          "y": 72,
+          "z": 193,
+          "text": "Relinquish your before taking"
+        },
+        {
+          "x": -190,
+          "y": 72,
+          "z": 194,
+          "text": "bone offerings your seats"
+        },
+        {
+          "x": -180,
+          "y": 73,
+          "z": 223,
+          "text": "Spectators <<<<<<<<"
+        },
+        {
+          "x": -179,
+          "y": 72,
+          "z": 218,
+          "text": "Show no mercy... <<<<<<<"
+        },
+        {
+          "x": -177,
+          "y": 73,
+          "z": 223,
+          "text": "CHAMPION'S ENTRANCE"
+        },
+        {
+          "x": -172,
+          "y": 66,
+          "z": 179,
+          "text": "Welcome to The Bone Zone"
+        },
+        {
+          "x": -148,
+          "y": 65,
+          "z": 171,
+          "text": "This farm is in direct breach of Biddle Industries Regulations"
+        },
+        {
+          "x": -148,
+          "y": 65,
+          "z": 172,
+          "text": "A hostile repossession order is now in place"
+        },
+        {
+          "x": -147,
+          "y": 66,
+          "z": 171,
+          "text": "Biddle's NOT Anwen's Pandas"
+        }
+      ],
+      "file": "town/builds/bone-offerings-your-seats.json"
+    },
+    {
+      "id": "to-platforms-2-3",
+      "name": "TO PLATFORMS 2 & 3",
+      "bounds": {
+        "xMin": -256,
+        "xMax": -222,
+        "yMin": 61,
+        "yMax": 131,
+        "zMin": 68,
+        "zMax": 122
+      },
+      "center": {
+        "x": -239.0,
+        "z": 95.0
+      },
+      "polygon": [
+        [
+          -256,
+          77
+        ],
+        [
+          -253,
+          69
+        ],
+        [
+          -231,
+          69
+        ],
+        [
+          -223,
+          101
+        ],
+        [
+          -223,
+          107
+        ],
+        [
+          -256,
+          121
+        ]
+      ],
+      "brickCount": 3755,
+      "topColors": [
+        "Dark Red",
+        "Tan",
+        "Reddish Brown",
+        "Trans-Clear",
+        "Trans-Light Blue"
+      ],
+      "signs": [
+        {
+          "x": -251,
+          "y": 68,
+          "z": 101,
+          "text": "PLATFORM"
+        },
+        {
+          "x": -250,
+          "y": 68,
+          "z": 101,
+          "text": "1"
+        },
+        {
+          "x": -247,
+          "y": 62,
+          "z": 98,
+          "text": "TO PLATFORM 1"
+        },
+        {
+          "x": -237,
+          "y": 62,
+          "z": 98,
+          "text": "TO PLATFORMS 2 & 3"
+        },
+        {
+          "x": -234,
+          "y": 68,
+          "z": 101,
+          "text": "PLATFORM"
+        },
+        {
+          "x": -233,
+          "y": 68,
+          "z": 101,
+          "text": "2"
+        },
+        {
+          "x": -230,
+          "y": 68,
+          "z": 73,
+          "text": "GRAND CENTRAL"
+        },
+        {
+          "x": -230,
+          "y": 68,
+          "z": 81,
+          "text": "GRAND CENTRAL"
+        },
+        {
+          "x": -230,
+          "y": 68,
+          "z": 89,
+          "text": "GRAND CENTRAL"
+        },
+        {
+          "x": -230,
+          "y": 68,
+          "z": 97,
+          "text": "GRAND CENTRAL"
+        },
+        {
+          "x": -229,
+          "y": 68,
+          "z": 101,
+          "text": "PLATFORM"
+        },
+        {
+          "x": -228,
+          "y": 68,
+          "z": 101,
+          "text": "3"
+        }
+      ],
+      "file": "town/builds/to-platforms-2-3.json"
+    },
+    {
+      "id": "furnace",
+      "name": ":furnace:",
+      "bounds": {
+        "xMin": -247,
+        "xMax": -220,
+        "yMin": 62,
+        "yMax": 95,
+        "zMin": 113,
+        "zMax": 138
+      },
+      "center": {
+        "x": -233.5,
+        "z": 125.5
+      },
+      "polygon": [
+        [
+          -246,
+          121
+        ],
+        [
+          -244,
+          115
+        ],
+        [
+          -243,
+          114
+        ],
+        [
+          -222,
+          114
+        ],
+        [
+          -221,
+          115
+        ],
+        [
+          -221,
+          136
+        ],
+        [
+          -222,
+          137
+        ],
+        [
+          -230,
+          136
+        ],
+        [
+          -242,
+          134
+        ],
+        [
+          -243,
+          133
+        ],
+        [
+          -246,
+          124
+        ]
+      ],
+      "brickCount": 1697,
+      "topColors": [
+        "Reddish Brown",
+        "White",
+        "Dark Red",
+        "Light Bluish Gray",
+        "Dark Bluish Gray"
+      ],
+      "signs": [
+        {
+          "x": -249,
+          "y": 60,
+          "z": 132,
+          "text": "Station <---"
+        },
+        {
+          "x": -238,
+          "y": 65,
+          "z": 135,
+          "text": "Bailey's 'bode"
+        },
+        {
+          "x": -229,
+          "y": 65,
+          "z": 130,
+          "text": ":furnace:"
+        }
+      ],
+      "file": "town/builds/furnace.json"
+    },
+    {
+      "id": "what-s-the-charge",
+      "name": "What's the charge?",
+      "bounds": {
+        "xMin": -151,
+        "xMax": -130,
+        "yMin": 63,
+        "yMax": 105,
+        "zMin": 23,
+        "zMax": 43
+      },
+      "center": {
+        "x": -140.5,
+        "z": 33.0
+      },
+      "polygon": [
+        [
+          -150,
+          27
+        ],
+        [
+          -149,
+          24
+        ],
+        [
+          -146,
+          24
+        ],
+        [
+          -135,
+          26
+        ],
+        [
+          -131,
+          30
+        ],
+        [
+          -131,
+          38
+        ],
+        [
+          -135,
+          42
+        ],
+        [
+          -143,
+          42
+        ],
+        [
+          -147,
+          38
+        ]
+      ],
+      "brickCount": 2126,
+      "topColors": [
+        "Dark Red",
+        "Reddish Brown",
+        "Medium Nougat",
+        "Trans-Yellow",
+        "Trans-Clear"
+      ],
+      "signs": [
+        {
+          "x": -144,
+          "y": 66,
+          "z": 32,
+          "text": "Misc. Blocks"
+        },
+        {
+          "x": -144,
+          "y": 68,
+          "z": 33,
+          "text": "REDSTONE"
+        },
+        {
+          "x": -144,
+          "y": 68,
+          "z": 35,
+          "text": "GOOOOOOLD"
+        },
+        {
+          "x": -144,
+          "y": 66,
+          "z": 36,
+          "text": "Misc. Blocks"
+        },
+        {
+          "x": -142,
+          "y": 66,
+          "z": 30,
+          "text": "Ores and Metals"
+        },
+        {
+          "x": -142,
+          "y": 68,
+          "z": 30,
+          "text": "Precious Items"
+        },
+        {
+          "x": -142,
+          "y": 65,
+          "z": 31,
+          "text": "Mob Drops"
+        },
+        {
+          "x": -142,
+          "y": 65,
+          "z": 37,
+          "text": "Utility Blocks"
+        },
+        {
+          "x": -142,
+          "y": 66,
+          "z": 38,
+          "text": "Wood, Planks and Sticks"
+        },
+        {
+          "x": -142,
+          "y": 68,
+          "z": 38,
+          "text": "Decorative"
+        },
+        {
+          "x": -142,
+          "y": 75,
+          "z": 38,
+          "text": "Justin's bed"
+        },
+        {
+          "x": -141,
+          "y": 97,
+          "z": 33,
+          "text": "What's the charge?"
+        },
+        {
+          "x": -141,
+          "y": 85,
+          "z": 34,
+          "text": "This is Gus. Gus is chill."
+        },
+        {
+          "x": -141,
+          "y": 97,
+          "z": 34,
+          "text": "Eating a meal????"
+        },
+        {
+          "x": -141,
+          "y": 97,
+          "z": 35,
+          "text": "A succulent Chinese meal!!!"
+        },
+        {
+          "x": -140,
+          "y": 71,
+          "z": 29,
+          "text": "Caleb's Gaff"
+        },
+        {
+          "x": -140,
+          "y": 65,
+          "z": 35,
+          "text": "WALFORD'S FINEST CREAM, (extra thick)"
+        },
+        {
+          "x": -138,
+          "y": 75,
+          "z": 30,
+          "text": "Justin's bed too"
+        },
+        {
+          "x": -136,
+          "y": 66,
+          "z": 30,
+          "text": "Armour"
+        },
+        {
+          "x": -136,
+          "y": 68,
+          "z": 30,
+          "text": "Weapons"
+        },
+        {
+          "x": -136,
+          "y": 65,
+          "z": 31,
+          "text": "Tools"
+        },
+        {
+          "x": -136,
+          "y": 65,
+          "z": 37,
+          "text": "Farming and Plants"
+        },
+        {
+          "x": -136,
+          "y": 66,
+          "z": 38,
+          "text": "Food"
+        },
+        {
+          "x": -136,
+          "y": 68,
+          "z": 38,
+          "text": "Brewing"
+        },
+        {
+          "x": -135,
+          "y": 67,
+          "z": 31,
+          "text": "COAL"
+        },
+        {
+          "x": -135,
+          "y": 67,
+          "z": 37,
+          "text": "IRON"
+        },
+        {
+          "x": -134,
+          "y": 75,
+          "z": 36,
+          "text": "Also Justin's  bed"
+        },
+        {
+          "x": -133,
+          "y": 104,
+          "z": 34,
+          "text": "Do it"
+        },
+        {
+          "x": -132,
+          "y": 104,
+          "z": 34,
+          "text": "Jump"
+        }
+      ],
+      "file": "town/builds/what-s-the-charge.json"
+    },
+    {
+      "id": "alex-s-chest",
+      "name": "Alex's Chest",
+      "bounds": {
+        "xMin": -247,
+        "xMax": -220,
+        "yMin": 61,
+        "yMax": 88,
+        "zMin": 139,
+        "zMax": 163
+      },
+      "center": {
+        "x": -233.5,
+        "z": 151.0
+      },
+      "polygon": [
+        [
+          -246,
+          153
+        ],
+        [
+          -243,
+          144
+        ],
+        [
+          -241,
+          142
+        ],
+        [
+          -233,
+          141
+        ],
+        [
+          -222,
+          140
+        ],
+        [
+          -221,
+          141
+        ],
+        [
+          -221,
+          156
+        ],
+        [
+          -222,
+          157
+        ],
+        [
+          -240,
+          162
+        ],
+        [
+          -244,
+          162
+        ],
+        [
+          -246,
+          156
+        ]
+      ],
+      "brickCount": 2162,
+      "topColors": [
+        "Dark Brown",
+        "Reddish Brown",
+        "Orange",
+        "Light Bluish Gray",
+        "Dark Bluish Gray"
+      ],
+      "signs": [
+        {
+          "x": -238,
+          "y": 60,
+          "z": 145,
+          "text": "RossyVyperpunk Chest"
+        },
+        {
+          "x": -237,
+          "y": 60,
+          "z": 147,
+          "text": "Leb's Chest"
+        },
+        {
+          "x": -237,
+          "y": 60,
+          "z": 149,
+          "text": "Wil's Chest"
+        },
+        {
+          "x": -237,
+          "y": 60,
+          "z": 150,
+          "text": "Criggle's Chest"
+        },
+        {
+          "x": -236,
+          "y": 66,
+          "z": 142,
+          "text": "Retreat"
+        },
+        {
+          "x": -236,
+          "y": 64,
+          "z": 157,
+          "text": "Cartography hut"
+        },
+        {
+          "x": -235,
+          "y": 66,
+          "z": 142,
+          "text": "Rossy's"
+        },
+        {
+          "x": -235,
+          "y": 60,
+          "z": 145,
+          "text": "Tim's Chest"
+        },
+        {
+          "x": -235,
+          "y": 60,
+          "z": 146,
+          "text": "Biddle's Chest"
+        },
+        {
+          "x": -235,
+          "y": 60,
+          "z": 148,
+          "text": "Jon's Chest"
+        },
+        {
+          "x": -234,
+          "y": 60,
+          "z": 150,
+          "text": "Alex's Chest"
+        },
+        {
+          "x": -234,
+          "y": 65,
+          "z": 153,
+          "text": "Community Storage 2 Down Stairs"
+        }
+      ],
+      "file": "town/builds/alex-s-chest.json"
+    },
+    {
+      "id": "use-a-flint-and-steel-to-light-camefire-to-calm-",
+      "name": "Use a flint and steel to light camefire to calm bees",
+      "bounds": {
+        "xMin": -256,
+        "xMax": -240,
+        "yMin": 62,
+        "yMax": 162,
+        "zMin": 203,
+        "zMax": 221
+      },
+      "center": {
+        "x": -248.0,
+        "z": 212.0
+      },
+      "polygon": [
+        [
+          -256,
+          209
+        ],
+        [
+          -249,
+          204
+        ],
+        [
+          -241,
+          212
+        ],
+        [
+          -249,
+          220
+        ],
+        [
+          -256,
+          215
+        ]
+      ],
+      "brickCount": 2177,
+      "topColors": [
+        "Dark Bluish Gray",
+        "Sand Green",
+        "Reddish Brown",
+        "Dark Green",
+        "Bright Green"
+      ],
+      "signs": [
+        {
+          "x": -250,
+          "y": 63,
+          "z": 219,
+          "text": "Put out fire with shovel after. Don't break campfire!"
+        },
+        {
+          "x": -249,
+          "y": 63,
+          "z": 219,
+          "text": "Harvest honey- bottle Honeycomb - Shears"
+        },
+        {
+          "x": -248,
+          "y": 63,
+          "z": 219,
+          "text": "Use a flint and steel to light camefire to calm bees"
+        },
+        {
+          "x": -246,
+          "y": 63,
+          "z": 218,
+          "text": "Please don't remove flowers/trees or kill bees!"
+        }
+      ],
+      "file": "town/builds/use-a-flint-and-steel-to-light-camefire-to-calm-.json"
+    },
+    {
+      "id": "building-9-208-31",
+      "name": "Building #9 (-208, 31)",
+      "bounds": {
+        "xMin": -217,
+        "xMax": -199,
+        "yMin": 62,
+        "yMax": 84,
+        "zMin": 21,
+        "zMax": 42
+      },
+      "center": {
+        "x": -208.0,
+        "z": 31.5
+      },
+      "polygon": [
+        [
+          -216,
+          24
+        ],
+        [
+          -214,
+          22
+        ],
+        [
+          -201,
+          22
+        ],
+        [
+          -200,
+          24
+        ],
+        [
+          -200,
+          37
+        ],
+        [
+          -201,
+          38
+        ],
+        [
+          -207,
+          41
+        ],
+        [
+          -214,
+          38
+        ],
+        [
+          -216,
+          37
+        ]
+      ],
+      "brickCount": 950,
+      "topColors": [
+        "Dark Red",
+        "Tan",
+        "Reddish Brown",
+        "White",
+        "Dark Bluish Gray"
+      ],
+      "signs": [],
+      "file": "town/builds/building-9-208-31.json"
+    },
+    {
+      "id": "bailey-s-fresh-baps",
+      "name": "BAILEY'S FRESH BAPS",
+      "bounds": {
+        "xMin": -217,
+        "xMax": -199,
+        "yMin": 62,
+        "yMax": 83,
+        "zMin": 91,
+        "zMax": 110
+      },
+      "center": {
+        "x": -208.0,
+        "z": 100.5
+      },
+      "polygon": [
+        [
+          -216,
+          98
+        ],
+        [
+          -215,
+          94
+        ],
+        [
+          -214,
+          93
+        ],
+        [
+          -207,
+          92
+        ],
+        [
+          -205,
+          92
+        ],
+        [
+          -201,
+          93
+        ],
+        [
+          -200,
+          94
+        ],
+        [
+          -200,
+          107
+        ],
+        [
+          -201,
+          108
+        ],
+        [
+          -205,
+          109
+        ],
+        [
+          -207,
+          109
+        ],
+        [
+          -215,
+          108
+        ],
+        [
+          -216,
+          102
+        ]
+      ],
+      "brickCount": 892,
+      "topColors": [
+        "Tan",
+        "Dark Red",
+        "Dark Bluish Gray",
+        "Reddish Brown",
+        "Trans-Light Blue"
+      ],
+      "signs": [
+        {
+          "x": -216,
+          "y": 66,
+          "z": 98,
+          "text": "BAILEY'S FRESH BAPS"
+        },
+        {
+          "x": -216,
+          "y": 66,
+          "z": 102,
+          "text": "EVANS'S TENDER MEAT"
+        },
+        {
+          "x": -206,
+          "y": 66,
+          "z": 92,
+          "text": "HADDOW'S THROBBING STEMS"
+        },
+        {
+          "x": -206,
+          "y": 66,
+          "z": 109,
+          "text": "Biddle's WIZZARD'S SLEEVE"
+        }
+      ],
+      "file": "town/builds/bailey-s-fresh-baps.json"
+    },
+    {
+      "id": "down-stream-get-off-now-burny-burny",
+      "name": "Down Stream GET OFF NOW! BURNY BURNY!",
+      "bounds": {
+        "xMin": -256,
+        "xMax": -251,
+        "yMin": 62,
+        "yMax": 255,
+        "zMin": 122,
+        "zMax": 137
+      },
+      "center": {
+        "x": -253.5,
+        "z": 129.5
+      },
+      "polygon": [
+        [
+          -256,
+          123
+        ],
+        [
+          -254,
+          123
+        ],
+        [
+          -252,
+          133
+        ],
+        [
+          -254,
+          136
+        ],
+        [
+          -256,
+          136
+        ]
+      ],
+      "brickCount": 1518,
+      "topColors": [
+        "Light Bluish Gray",
+        "Trans-Clear",
+        "Reddish Brown",
+        "Trans-Yellow",
+        "Dark Brown"
+      ],
+      "signs": [
+        {
+          "x": -254,
+          "y": 64,
+          "z": 126,
+          "text": "Up Stream"
+        },
+        {
+          "x": -254,
+          "y": 65,
+          "z": 126,
+          "text": "Up Stream"
+        },
+        {
+          "x": -254,
+          "y": 66,
+          "z": 126,
+          "text": "Up Stream"
+        },
+        {
+          "x": -254,
+          "y": 64,
+          "z": 127,
+          "text": "Down Stream GET OFF NOW! BURNY BURNY!"
+        },
+        {
+          "x": -254,
+          "y": 65,
+          "z": 127,
+          "text": "Down Stream You really need to get out"
+        },
+        {
+          "x": -254,
+          "y": 66,
+          "z": 127,
+          "text": "Down Stream Please exit"
+        },
+        {
+          "x": -249,
+          "y": 60,
+          "z": 132,
+          "text": "Station <---"
+        }
+      ],
+      "file": "town/builds/down-stream-get-off-now-burny-burny.json"
+    },
+    {
+      "id": "place-dirt-in-front-of-piston",
+      "name": "Place dirt in front of piston",
+      "bounds": {
+        "xMin": -256,
+        "xMax": -243,
+        "yMin": 63,
+        "yMax": 86,
+        "zMin": 4,
+        "zMax": 31
+      },
+      "center": {
+        "x": -249.5,
+        "z": 17.5
+      },
+      "polygon": [
+        [
+          -256,
+          5
+        ],
+        [
+          -246,
+          5
+        ],
+        [
+          -244,
+          10
+        ],
+        [
+          -244,
+          12
+        ],
+        [
+          -246,
+          30
+        ],
+        [
+          -254,
+          28
+        ],
+        [
+          -255,
+          27
+        ],
+        [
+          -256,
+          15
+        ]
+      ],
+      "brickCount": 850,
+      "topColors": [
+        "Dark Brown",
+        "Light Bluish Gray",
+        "Dark Bluish Gray",
+        "Dark Red",
+        "Reddish Brown"
+      ],
+      "signs": [
+        {
+          "x": -251,
+          "y": 66,
+          "z": 11,
+          "text": "Place dirt in front of piston"
+        }
+      ],
+      "file": "town/builds/place-dirt-in-front-of-piston.json"
+    },
+    {
+      "id": "subway-transit-destinations",
+      "name": "Subway Transit Destinations",
+      "bounds": {
+        "xMin": -188,
+        "xMax": -160,
+        "yMin": 63,
+        "yMax": 81,
+        "zMin": 20,
+        "zMax": 73
+      },
+      "center": {
+        "x": -174.0,
+        "z": 46.5
+      },
+      "polygon": [
+        [
+          -187,
+          40
+        ],
+        [
+          -186,
+          26
+        ],
+        [
+          -168,
+          21
+        ],
+        [
+          -166,
+          23
+        ],
+        [
+          -161,
+          72
+        ],
+        [
+          -185,
+          72
+        ],
+        [
+          -187,
+          44
+        ]
+      ],
+      "brickCount": 1939,
+      "topColors": [
+        "Dark Red",
+        "Reddish Brown",
+        "Bright Green",
+        "Light Bluish Gray",
+        "Trans-Yellow"
+      ],
+      "signs": [
+        {
+          "x": -158,
+          "y": 66,
+          "z": 40,
+          "text": "Subway Transit Destinations"
+        }
+      ],
+      "file": "town/builds/subway-transit-destinations.json"
+    },
+    {
+      "id": "building-14-157-54",
+      "name": "Building #14 (-157, 54)",
+      "bounds": {
+        "xMin": -169,
+        "xMax": -144,
+        "yMin": 66,
+        "yMax": 80,
+        "zMin": 47,
+        "zMax": 62
+      },
+      "center": {
+        "x": -156.5,
+        "z": 54.5
+      },
+      "polygon": [
+        [
+          -168,
+          54
+        ],
+        [
+          -167,
+          49
+        ],
+        [
+          -159,
+          48
+        ],
+        [
+          -154,
+          48
+        ],
+        [
+          -146,
+          49
+        ],
+        [
+          -145,
+          54
+        ],
+        [
+          -145,
+          55
+        ],
+        [
+          -146,
+          60
+        ],
+        [
+          -147,
+          61
+        ],
+        [
+          -152,
+          61
+        ],
+        [
+          -167,
+          60
+        ],
+        [
+          -168,
+          55
+        ]
+      ],
+      "brickCount": 638,
+      "topColors": [
+        "Reddish Brown",
+        "Light Bluish Gray",
+        "Bright Green",
+        "Medium Nougat",
+        "Trans-Clear"
+      ],
+      "signs": [],
+      "file": "town/builds/building-14-157-54.json"
+    },
+    {
+      "id": "building-15-228-30",
+      "name": "Building #15 (-228, 30)",
+      "bounds": {
+        "xMin": -233,
+        "xMax": -222,
+        "yMin": 62,
+        "yMax": 80,
+        "zMin": 22,
+        "zMax": 39
+      },
+      "center": {
+        "x": -227.5,
+        "z": 30.5
+      },
+      "polygon": [
+        [
+          -232,
+          24
+        ],
+        [
+          -231,
+          23
+        ],
+        [
+          -224,
+          23
+        ],
+        [
+          -223,
+          24
+        ],
+        [
+          -223,
+          37
+        ],
+        [
+          -224,
+          38
+        ],
+        [
+          -231,
+          38
+        ],
+        [
+          -232,
+          37
+        ]
+      ],
+      "brickCount": 482,
+      "topColors": [
+        "Dark Red",
+        "Dark Bluish Gray",
+        "Reddish Brown",
+        "Light Bluish Gray",
+        "Trans-Clear"
+      ],
+      "signs": [],
+      "file": "town/builds/building-15-228-30.json"
+    },
+    {
+      "id": "backstage",
+      "name": "Backstage",
+      "bounds": {
+        "xMin": -212,
+        "xMax": -189,
+        "yMin": 61,
+        "yMax": 120,
+        "zMin": 124,
+        "zMax": 146
+      },
+      "center": {
+        "x": -200.5,
+        "z": 135.0
+      },
+      "polygon": [
+        [
+          -211,
+          137
+        ],
+        [
+          -207,
+          127
+        ],
+        [
+          -206,
+          126
+        ],
+        [
+          -194,
+          125
+        ],
+        [
+          -191,
+          126
+        ],
+        [
+          -190,
+          127
+        ],
+        [
+          -190,
+          137
+        ],
+        [
+          -206,
+          145
+        ],
+        [
+          -208,
+          145
+        ],
+        [
+          -211,
+          140
+        ]
+      ],
+      "brickCount": 2381,
+      "topColors": [
+        "Light Bluish Gray",
+        "Reddish Brown",
+        "Dark Brown",
+        "Bright Green",
+        "Dark Green"
+      ],
+      "signs": [
+        {
+          "x": -208,
+          "y": 67,
+          "z": 132,
+          "text": "Backstage"
+        },
+        {
+          "x": -207,
+          "y": 62,
+          "z": 140,
+          "text": "Leftovers -------------- Left chest for disposable"
+        },
+        {
+          "x": -207,
+          "y": 66,
+          "z": 144,
+          "text": "#####################"
+        },
+        {
+          "x": -206,
+          "y": 61,
+          "z": 142,
+          "text": "Disposal"
+        },
+        {
+          "x": -204,
+          "y": 66,
+          "z": 141,
+          "text": "Please empty your load"
+        }
+      ],
+      "file": "town/builds/backstage.json"
+    },
+    {
+      "id": "building-17-157-11",
+      "name": "Building #17 (-157, 11)",
+      "bounds": {
+        "xMin": -162,
+        "xMax": -152,
+        "yMin": 62,
+        "yMax": 88,
+        "zMin": 6,
+        "zMax": 17
+      },
+      "center": {
+        "x": -157.0,
+        "z": 11.5
+      },
+      "polygon": [
+        [
+          -161,
+          14
+        ],
+        [
+          -160,
+          7
+        ],
+        [
+          -153,
+          7
+        ],
+        [
+          -153,
+          14
+        ],
+        [
+          -159,
+          16
+        ]
+      ],
+      "brickCount": 424,
+      "topColors": [
+        "Dark Red",
+        "Medium Nougat",
+        "Reddish Brown",
+        "Bright Green",
+        "Trans-Light Blue"
+      ],
+      "signs": [],
+      "file": "town/builds/building-17-157-11.json"
+    },
+    {
+      "id": "building-18-252-153",
+      "name": "Building #18 (-252, 153)",
+      "bounds": {
+        "xMin": -256,
+        "xMax": -248,
+        "yMin": 62,
+        "yMax": 112,
+        "zMin": 142,
+        "zMax": 165
+      },
+      "center": {
+        "x": -252.0,
+        "z": 153.5
+      },
+      "polygon": [
+        [
+          -256,
+          143
+        ],
+        [
+          -253,
+          143
+        ],
+        [
+          -252,
+          144
+        ],
+        [
+          -249,
+          153
+        ],
+        [
+          -249,
+          156
+        ],
+        [
+          -251,
+          162
+        ],
+        [
+          -256,
+          164
+        ]
+      ],
+      "brickCount": 500,
+      "topColors": [
+        "Dark Bluish Gray",
+        "Dark Brown",
+        "Reddish Brown",
+        "Trans-Clear",
+        "Bright Pink"
+      ],
+      "signs": [],
+      "file": "town/builds/building-18-252-153.json"
+    },
+    {
+      "id": "building-19-130-68",
+      "name": "Building #19 (-130, 68)",
+      "bounds": {
+        "xMin": -158,
+        "xMax": -102,
+        "yMin": 61,
+        "yMax": 77,
+        "zMin": 63,
+        "zMax": 74
+      },
+      "center": {
+        "x": -130.0,
+        "z": 68.5
+      },
+      "polygon": [
+        [
+          -157,
+          72
+        ],
+        [
+          -156,
+          71
+        ],
+        [
+          -105,
+          64
+        ],
+        [
+          -103,
+          65
+        ],
+        [
+          -103,
+          71
+        ],
+        [
+          -106,
+          73
+        ],
+        [
+          -110,
+          73
+        ]
+      ],
+      "brickCount": 852,
+      "topColors": [
+        "Dark Red",
+        "Reddish Brown",
+        "Bright Green",
+        "Light Bluish Gray",
+        "Trans-Yellow"
+      ],
+      "signs": [],
+      "file": "town/builds/building-19-130-68.json"
+    },
+    {
+      "id": "building-20-227-53",
+      "name": "Building #20 (-227, 53)",
+      "bounds": {
+        "xMin": -232,
+        "xMax": -222,
+        "yMin": 62,
+        "yMax": 75,
+        "zMin": 45,
+        "zMax": 62
+      },
+      "center": {
+        "x": -227.0,
+        "z": 53.5
+      },
+      "polygon": [
+        [
+          -231,
+          46
+        ],
+        [
+          -224,
+          46
+        ],
+        [
+          -223,
+          48
+        ],
+        [
+          -223,
+          59
+        ],
+        [
+          -225,
+          61
+        ],
+        [
+          -230,
+          61
+        ],
+        [
+          -231,
+          60
+        ]
+      ],
+      "brickCount": 330,
+      "topColors": [
+        "Dark Red",
+        "Dark Bluish Gray",
+        "Reddish Brown",
+        "Tan",
+        "Trans-Yellow"
+      ],
+      "signs": [],
+      "file": "town/builds/building-20-227-53.json"
+    },
+    {
+      "id": "here-lies-mr-ed-rip-i-was-mr-ed",
+      "name": "Here lies Mr. Ed RIP \"I was Mr Ed\"",
+      "bounds": {
+        "xMin": -208,
+        "xMax": -187,
+        "yMin": 65,
+        "yMax": 81,
+        "zMin": 57,
+        "zMax": 72
+      },
+      "center": {
+        "x": -197.5,
+        "z": 64.5
+      },
+      "polygon": [
+        [
+          -207,
+          65
+        ],
+        [
+          -206,
+          60
+        ],
+        [
+          -205,
+          58
+        ],
+        [
+          -190,
+          58
+        ],
+        [
+          -189,
+          60
+        ],
+        [
+          -188,
+          65
+        ],
+        [
+          -189,
+          70
+        ],
+        [
+          -190,
+          71
+        ],
+        [
+          -205,
+          71
+        ],
+        [
+          -206,
+          70
+        ]
+      ],
+      "brickCount": 538,
+      "topColors": [
+        "Reddish Brown",
+        "Dark Brown",
+        "Dark Red",
+        "Bright Green",
+        "Dark Bluish Gray"
+      ],
+      "signs": [
+        {
+          "x": -200,
+          "y": 69,
+          "z": 59,
+          "text": "Here lies Mr. Ed RIP \"I was Mr Ed\""
+        }
+      ],
+      "file": "town/builds/here-lies-mr-ed-rip-i-was-mr-ed.json"
+    },
+    {
+      "id": "building-22-139-10",
+      "name": "Building #22 (-139, 10)",
+      "bounds": {
+        "xMin": -143,
+        "xMax": -134,
+        "yMin": 61,
+        "yMax": 86,
+        "zMin": 6,
+        "zMax": 15
+      },
+      "center": {
+        "x": -138.5,
+        "z": 10.5
+      },
+      "polygon": [
+        [
+          -142,
+          8
+        ],
+        [
+          -140,
+          7
+        ],
+        [
+          -135,
+          7
+        ],
+        [
+          -135,
+          12
+        ],
+        [
+          -136,
+          14
+        ],
+        [
+          -142,
+          14
+        ]
+      ],
+      "brickCount": 314,
+      "topColors": [
+        "Dark Red",
+        "Trans-Light Blue",
+        "Medium Nougat",
+        "Trans-Yellow",
+        "Bright Green"
+      ],
+      "signs": [],
+      "file": "town/builds/building-22-139-10.json"
+    },
+    {
+      "id": "building-23-254-233",
+      "name": "Building #23 (-254, 233)",
+      "bounds": {
+        "xMin": -256,
+        "xMax": -252,
+        "yMin": 63,
+        "yMax": 161,
+        "zMin": 229,
+        "zMax": 237
+      },
+      "center": {
+        "x": -254.0,
+        "z": 233.0
+      },
+      "polygon": [
+        [
+          -256,
+          230
+        ],
+        [
+          -253,
+          233
+        ],
+        [
+          -256,
+          236
+        ]
+      ],
+      "brickCount": 448,
+      "topColors": [
+        "Dark Bluish Gray",
+        "Dark Red",
+        "Dark Brown",
+        "Trans-Clear",
+        "Bright Green"
+      ],
+      "signs": [],
+      "file": "town/builds/building-23-254-233.json"
+    },
+    {
+      "id": "craig-s-wheat-farm",
+      "name": "Craig's Wheat Farm",
+      "bounds": {
+        "xMin": -256,
+        "xMax": -242,
+        "yMin": 61,
+        "yMax": 70,
+        "zMin": 172,
+        "zMax": 197
+      },
+      "center": {
+        "x": -249.0,
+        "z": 184.5
+      },
+      "polygon": [
+        [
+          -255,
+          173
+        ],
+        [
+          -243,
+          174
+        ],
+        [
+          -243,
+          196
+        ],
+        [
+          -255,
+          196
+        ]
+      ],
+      "brickCount": 576,
+      "topColors": [
+        "Reddish Brown",
+        "Dark Bluish Gray",
+        "Light Bluish Gray",
+        "Bright Green",
+        "Trans-Light Blue"
+      ],
+      "signs": [
+        {
+          "x": -253,
+          "y": 64,
+          "z": 170,
+          "text": "Craig's Wheat Farm"
+        },
+        {
+          "x": -240,
+          "y": 64,
+          "z": 169,
+          "text": "Please help yourselves"
+        },
+        {
+          "x": -240,
+          "y": 67,
+          "z": 169,
+          "text": "Evans Bros Nommy Noms"
+        },
+        {
+          "x": -240,
+          "y": 64,
+          "z": 171,
+          "text": "Item frame food for display only please don't eat!"
+        }
+      ],
+      "file": "town/builds/craig-s-wheat-farm.json"
+    },
+    {
+      "id": "station",
+      "name": "Station <---",
+      "bounds": {
+        "xMin": -252,
+        "xMax": -243,
+        "yMin": 61,
+        "yMax": 78,
+        "zMin": 134,
+        "zMax": 143
+      },
+      "center": {
+        "x": -247.5,
+        "z": 138.5
+      },
+      "polygon": [
+        [
+          -251,
+          135
+        ],
+        [
+          -244,
+          135
+        ],
+        [
+          -244,
+          142
+        ],
+        [
+          -251,
+          142
+        ]
+      ],
+      "brickCount": 261,
+      "topColors": [
+        "White",
+        "Reddish Brown",
+        "Bright Pink",
+        "Trans-Light Blue",
+        "Light Bluish Gray"
+      ],
+      "signs": [
+        {
+          "x": -249,
+          "y": 60,
+          "z": 132,
+          "text": "Station <---"
+        }
+      ],
+      "file": "town/builds/station.json"
+    },
+    {
+      "id": "building-26-123-41",
+      "name": "Building #26 (-123, 41)",
+      "bounds": {
+        "xMin": -127,
+        "xMax": -118,
+        "yMin": 62,
+        "yMax": 70,
+        "zMin": 36,
+        "zMax": 47
+      },
+      "center": {
+        "x": -122.5,
+        "z": 41.5
+      },
+      "polygon": [
+        [
+          -126,
+          37
+        ],
+        [
+          -119,
+          37
+        ],
+        [
+          -119,
+          46
+        ],
+        [
+          -126,
+          46
+        ]
+      ],
+      "brickCount": 159,
+      "topColors": [
+        "Reddish Brown",
+        "White",
+        "Trans-Clear",
+        "Bright Green",
+        "Tan"
+      ],
+      "signs": [],
+      "file": "town/builds/building-26-123-41.json"
+    },
+    {
+      "id": "building-27-171-35",
+      "name": "Building #27 (-171, 35)",
+      "bounds": {
+        "xMin": -174,
+        "xMax": -167,
+        "yMin": 64,
+        "yMax": 74,
+        "zMin": 32,
+        "zMax": 38
+      },
+      "center": {
+        "x": -170.5,
+        "z": 35.0
+      },
+      "polygon": [
+        [
+          -173,
+          33
+        ],
+        [
+          -168,
+          33
+        ],
+        [
+          -168,
+          37
+        ],
+        [
+          -173,
+          37
+        ]
+      ],
+      "brickCount": 105,
+      "topColors": [
+        "Dark Red",
+        "Reddish Brown",
+        "Bright Green",
+        "Light Bluish Gray",
+        "Trans-Yellow"
+      ],
+      "signs": [],
+      "file": "town/builds/building-27-171-35.json"
+    },
+    {
+      "id": "building-28-148-3",
+      "name": "Building #28 (-148, 3)",
+      "bounds": {
+        "xMin": -151,
+        "xMax": -144,
+        "yMin": 61,
+        "yMax": 70,
+        "zMin": -2,
+        "zMax": 8
+      },
+      "center": {
+        "x": -147.5,
+        "z": 3.0
+      },
+      "polygon": [
+        [
+          -150,
+          2
+        ],
+        [
+          -149,
+          0
+        ],
+        [
+          -148,
+          -1
+        ],
+        [
+          -146,
+          -1
+        ],
+        [
+          -145,
+          2
+        ],
+        [
+          -145,
+          4
+        ],
+        [
+          -146,
+          7
+        ],
+        [
+          -149,
+          7
+        ],
+        [
+          -150,
+          4
+        ]
+      ],
+      "brickCount": 154,
+      "topColors": [
+        "Dark Red",
+        "Light Bluish Gray",
+        "Tan",
+        "Trans-Light Blue",
+        "Reddish Brown"
+      ],
+      "signs": [],
+      "file": "town/builds/building-28-148-3.json"
+    },
+    {
+      "id": "criggles-creek",
+      "name": "CRIGGLES CREEK",
+      "bounds": {
+        "xMin": -223,
+        "xMax": -217,
+        "yMin": 65,
+        "yMax": 73,
+        "zMin": 232,
+        "zMax": 240
+      },
+      "center": {
+        "x": -220.0,
+        "z": 236.0
+      },
+      "polygon": [
+        [
+          -222,
+          233
+        ],
+        [
+          -218,
+          233
+        ],
+        [
+          -218,
+          239
+        ],
+        [
+          -222,
+          239
+        ]
+      ],
+      "brickCount": 83,
+      "topColors": [
+        "Dark Red",
+        "Reddish Brown",
+        "Dark Green",
+        "Bright Green",
+        "Light Bluish Gray"
+      ],
+      "signs": [
+        {
+          "x": -218,
+          "y": 68,
+          "z": 234,
+          "text": "CRIGGLES CREEK"
+        }
+      ],
+      "file": "town/builds/criggles-creek.json"
+    },
+    {
+      "id": "evans-bros-nommy-noms",
+      "name": "Evans Bros Nommy Noms",
+      "bounds": {
+        "xMin": -241,
+        "xMax": -236,
+        "yMin": 63,
+        "yMax": 70,
+        "zMin": 164,
+        "zMax": 174
+      },
+      "center": {
+        "x": -238.5,
+        "z": 169.0
+      },
+      "polygon": [
+        [
+          -240,
+          169
+        ],
+        [
+          -239,
+          165
+        ],
+        [
+          -237,
+          165
+        ],
+        [
+          -237,
+          173
+        ],
+        [
+          -239,
+          173
+        ]
+      ],
+      "brickCount": 100,
+      "topColors": [
+        "Reddish Brown",
+        "Bright Green",
+        "White",
+        "Medium Nougat",
+        "Tan"
+      ],
+      "signs": [
+        {
+          "x": -240,
+          "y": 64,
+          "z": 167,
+          "text": "Have some tasty treats! Replenished as often as possible"
+        },
+        {
+          "x": -240,
+          "y": 64,
+          "z": 169,
+          "text": "Please help yourselves"
+        },
+        {
+          "x": -240,
+          "y": 67,
+          "z": 169,
+          "text": "Evans Bros Nommy Noms"
+        },
+        {
+          "x": -240,
+          "y": 64,
+          "z": 171,
+          "text": "Item frame food for display only please don't eat!"
+        }
+      ],
+      "file": "town/builds/evans-bros-nommy-noms.json"
+    },
+    {
+      "id": "building-31-201-17",
+      "name": "Building #31 (-201, 17)",
+      "bounds": {
+        "xMin": -204,
+        "xMax": -197,
+        "yMin": 62,
+        "yMax": 73,
+        "zMin": 15,
+        "zMax": 19
+      },
+      "center": {
+        "x": -200.5,
+        "z": 17.0
+      },
+      "polygon": [
+        [
+          -203,
+          17
+        ],
+        [
+          -202,
+          16
+        ],
+        [
+          -199,
+          16
+        ],
+        [
+          -198,
+          17
+        ],
+        [
+          -199,
+          18
+        ],
+        [
+          -202,
+          18
+        ]
+      ],
+      "brickCount": 73,
+      "topColors": [
+        "Dark Red",
+        "Dark Bluish Gray",
+        "Reddish Brown",
+        "Trans-Yellow",
+        "Bright Green"
+      ],
+      "signs": [],
+      "file": "town/builds/building-31-201-17.json"
+    },
+    {
+      "id": "building-32-164-48",
+      "name": "Building #32 (-164, 48)",
+      "bounds": {
+        "xMin": -167,
+        "xMax": -160,
+        "yMin": 67,
+        "yMax": 78,
+        "zMin": 47,
+        "zMax": 49
+      },
+      "center": {
+        "x": -163.5,
+        "z": 48.0
+      },
+      "polygon": [
+        [
+          -166,
+          48
+        ],
+        [
+          -161,
+          48
+        ]
+      ],
+      "brickCount": 67,
+      "topColors": [
+        "Reddish Brown",
+        "Light Bluish Gray",
+        "Bright Green",
+        "Trans-Clear",
+        "Medium Nougat"
+      ],
+      "signs": [],
+      "file": "town/builds/building-32-164-48.json"
+    },
+    {
+      "id": "building-33-164-61",
+      "name": "Building #33 (-164, 61)",
+      "bounds": {
+        "xMin": -167,
+        "xMax": -160,
+        "yMin": 67,
+        "yMax": 78,
+        "zMin": 60,
+        "zMax": 62
+      },
+      "center": {
+        "x": -163.5,
+        "z": 61.0
+      },
+      "polygon": [
+        [
+          -166,
+          61
+        ],
+        [
+          -161,
+          61
+        ]
+      ],
+      "brickCount": 59,
+      "topColors": [
+        "Reddish Brown",
+        "Light Bluish Gray",
+        "Bright Green",
+        "Trans-Clear",
+        "Medium Nougat"
+      ],
+      "signs": [],
+      "file": "town/builds/building-33-164-61.json"
+    },
+    {
+      "id": "building-34-157-61",
+      "name": "Building #34 (-157, 61)",
+      "bounds": {
+        "xMin": -160,
+        "xMax": -153,
+        "yMin": 67,
+        "yMax": 78,
+        "zMin": 60,
+        "zMax": 62
+      },
+      "center": {
+        "x": -156.5,
+        "z": 61.0
+      },
+      "polygon": [
+        [
+          -159,
+          61
+        ],
+        [
+          -154,
+          61
+        ]
+      ],
+      "brickCount": 50,
+      "topColors": [
+        "Reddish Brown",
+        "Light Bluish Gray",
+        "Bright Green",
+        "Trans-Clear",
+        "Medium Nougat"
+      ],
+      "signs": [],
+      "file": "town/builds/building-34-157-61.json"
+    },
+    {
+      "id": "building-35-150-48",
+      "name": "Building #35 (-150, 48)",
+      "bounds": {
+        "xMin": -153,
+        "xMax": -146,
+        "yMin": 67,
+        "yMax": 78,
+        "zMin": 47,
+        "zMax": 49
+      },
+      "center": {
+        "x": -149.5,
+        "z": 48.0
+      },
+      "polygon": [
+        [
+          -152,
+          48
+        ],
+        [
+          -147,
+          48
+        ]
+      ],
+      "brickCount": 57,
+      "topColors": [
+        "Reddish Brown",
+        "Light Bluish Gray",
+        "Bright Green",
+        "Trans-Clear",
+        "Dark Green"
+      ],
+      "signs": [],
+      "file": "town/builds/building-35-150-48.json"
+    },
+    {
+      "id": "up-stream",
+      "name": "Up Stream",
+      "bounds": {
+        "xMin": -252,
+        "xMax": -248,
+        "yMin": 61,
+        "yMax": 71,
+        "zMin": 119,
+        "zMax": 126
+      },
+      "center": {
+        "x": -250.0,
+        "z": 122.5
+      },
+      "polygon": [
+        [
+          -251,
+          121
+        ],
+        [
+          -250,
+          120
+        ],
+        [
+          -249,
+          121
+        ],
+        [
+          -249,
+          124
+        ],
+        [
+          -250,
+          125
+        ],
+        [
+          -251,
+          124
+        ]
+      ],
+      "brickCount": 65,
+      "topColors": [
+        "Dark Brown",
+        "Dark Bluish Gray",
+        "Reddish Brown",
+        "Dark Red",
+        "Bright Red"
+      ],
+      "signs": [
+        {
+          "x": -254,
+          "y": 64,
+          "z": 126,
+          "text": "Up Stream"
+        },
+        {
+          "x": -254,
+          "y": 65,
+          "z": 126,
+          "text": "Up Stream"
+        },
+        {
+          "x": -254,
+          "y": 66,
+          "z": 126,
+          "text": "Up Stream"
+        },
+        {
+          "x": -254,
+          "y": 64,
+          "z": 127,
+          "text": "Down Stream GET OFF NOW! BURNY BURNY!"
+        },
+        {
+          "x": -254,
+          "y": 65,
+          "z": 127,
+          "text": "Down Stream You really need to get out"
+        },
+        {
+          "x": -254,
+          "y": 66,
+          "z": 127,
+          "text": "Down Stream Please exit"
+        }
+      ],
+      "file": "town/builds/up-stream.json"
+    },
+    {
+      "id": "cartography-hut",
+      "name": "Cartography hut",
+      "bounds": {
+        "xMin": -238,
+        "xMax": -233,
+        "yMin": 62,
+        "yMax": 71,
+        "zMin": 157,
+        "zMax": 163
+      },
+      "center": {
+        "x": -235.5,
+        "z": 160.0
+      },
+      "polygon": [
+        [
+          -237,
+          160
+        ],
+        [
+          -236,
+          158
+        ],
+        [
+          -234,
+          160
+        ],
+        [
+          -236,
+          162
+        ]
+      ],
+      "brickCount": 99,
+      "topColors": [
+        "Reddish Brown",
+        "Dark Brown",
+        "Light Bluish Gray",
+        "Bright Green",
+        "Trans-Yellow"
+      ],
+      "signs": [
+        {
+          "x": -236,
+          "y": 64,
+          "z": 157,
+          "text": "Cartography hut"
+        }
+      ],
+      "file": "town/builds/cartography-hut.json"
+    },
+    {
+      "id": "building-38-243-42",
+      "name": "Building #38 (-243, 42)",
+      "bounds": {
+        "xMin": -245,
+        "xMax": -241,
+        "yMin": 62,
+        "yMax": 71,
+        "zMin": 39,
+        "zMax": 45
+      },
+      "center": {
+        "x": -243.0,
+        "z": 42.0
+      },
+      "polygon": [
+        [
+          -244,
+          40
+        ],
+        [
+          -242,
+          40
+        ],
+        [
+          -242,
+          44
+        ],
+        [
+          -244,
+          44
+        ]
+      ],
+      "brickCount": 49,
+      "topColors": [
+        "Dark Red",
+        "Light Bluish Gray",
+        "Dark Bluish Gray",
+        "Reddish Brown",
+        "Trans-Light Blue"
+      ],
+      "signs": [],
+      "file": "town/builds/building-38-243-42.json"
+    },
+    {
+      "id": "building-39-127-65",
+      "name": "Building #39 (-127, 65)",
+      "bounds": {
+        "xMin": -131,
+        "xMax": -123,
+        "yMin": 61,
+        "yMax": 69,
+        "zMin": 64,
+        "zMax": 67
+      },
+      "center": {
+        "x": -127.0,
+        "z": 65.5
+      },
+      "polygon": [
+        [
+          -130,
+          65
+        ],
+        [
+          -124,
+          65
+        ],
+        [
+          -124,
+          66
+        ],
+        [
+          -130,
+          66
+        ]
+      ],
+      "brickCount": 76,
+      "topColors": [
+        "Reddish Brown",
+        "Dark Red",
+        "Bright Green",
+        "Light Bluish Gray",
+        "Trans-Clear"
+      ],
+      "signs": [],
+      "file": "town/builds/building-39-127-65.json"
+    },
+    {
+      "id": "building-40-247-42",
+      "name": "Building #40 (-247, 42)",
+      "bounds": {
+        "xMin": -249,
+        "xMax": -245,
+        "yMin": 62,
+        "yMax": 69,
+        "zMin": 39,
+        "zMax": 45
+      },
+      "center": {
+        "x": -247.0,
+        "z": 42.0
+      },
+      "polygon": [
+        [
+          -248,
+          40
+        ],
+        [
+          -246,
+          40
+        ],
+        [
+          -246,
+          44
+        ],
+        [
+          -248,
+          44
+        ]
+      ],
+      "brickCount": 53,
+      "topColors": [
+        "Dark Red",
+        "Dark Bluish Gray",
+        "Trans-Light Blue",
+        "Bright Green",
+        "Reddish Brown"
+      ],
+      "signs": [],
+      "file": "town/builds/building-40-247-42.json"
+    },
+    {
+      "id": "building-41-228-160",
+      "name": "Building #41 (-228, 160)",
+      "bounds": {
+        "xMin": -230,
+        "xMax": -226,
+        "yMin": 63,
+        "yMax": 71,
+        "zMin": 157,
+        "zMax": 163
+      },
+      "center": {
+        "x": -228.0,
+        "z": 160.0
+      },
+      "polygon": [
+        [
+          -229,
+          160
+        ],
+        [
+          -227,
+          158
+        ],
+        [
+          -227,
+          162
+        ]
+      ],
+      "brickCount": 88,
+      "topColors": [
+        "Reddish Brown",
+        "Light Bluish Gray",
+        "Dark Brown",
+        "Bright Green",
+        "Trans-Yellow"
+      ],
+      "signs": [],
+      "file": "town/builds/building-41-228-160.json"
+    },
+    {
+      "id": "building-42-217-174",
+      "name": "Building #42 (-217, 174)",
+      "bounds": {
+        "xMin": -219,
+        "xMax": -215,
+        "yMin": 62,
+        "yMax": 75,
+        "zMin": 171,
+        "zMax": 177
+      },
+      "center": {
+        "x": -217.0,
+        "z": 174.0
+      },
+      "polygon": [
+        [
+          -218,
+          173
+        ],
+        [
+          -217,
+          172
+        ],
+        [
+          -216,
+          172
+        ],
+        [
+          -216,
+          173
+        ],
+        [
+          -218,
+          176
+        ]
+      ],
+      "brickCount": 78,
+      "topColors": [
+        "Reddish Brown",
+        "Light Bluish Gray",
+        "Dark Red",
+        "Bright Green",
+        "Dark Bluish Gray"
+      ],
+      "signs": [],
+      "file": "town/builds/building-42-217-174.json"
+    },
+    {
+      "id": "building-43-203-153",
+      "name": "Building #43 (-203, 153)",
+      "bounds": {
+        "xMin": -205,
+        "xMax": -201,
+        "yMin": 64,
+        "yMax": 70,
+        "zMin": 148,
+        "zMax": 158
+      },
+      "center": {
+        "x": -203.0,
+        "z": 153.0
+      },
+      "polygon": [
+        [
+          -204,
+          157
+        ],
+        [
+          -202,
+          149
+        ],
+        [
+          -202,
+          157
+        ]
+      ],
+      "brickCount": 93,
+      "topColors": [
+        "Light Bluish Gray",
+        "Dark Red",
+        "Reddish Brown",
+        "Bright Green",
+        "Dark Green"
+      ],
+      "signs": [],
+      "file": "town/builds/building-43-203-153.json"
+    },
+    {
+      "id": "spectators",
+      "name": "Spectators <<<<<<<<",
+      "bounds": {
+        "xMin": -182,
+        "xMax": -176,
+        "yMin": 71,
+        "yMax": 81,
+        "zMin": 225,
+        "zMax": 231
+      },
+      "center": {
+        "x": -179.0,
+        "z": 228.0
+      },
+      "polygon": [
+        [
+          -181,
+          227
+        ],
+        [
+          -180,
+          226
+        ],
+        [
+          -177,
+          226
+        ],
+        [
+          -181,
+          230
+        ]
+      ],
+      "brickCount": 94,
+      "topColors": [
+        "Reddish Brown",
+        "Light Bluish Gray",
+        "Bright Green",
+        "Dark Bluish Gray",
+        "Trans-Yellow"
+      ],
+      "signs": [
+        {
+          "x": -180,
+          "y": 73,
+          "z": 223,
+          "text": "Spectators <<<<<<<<"
+        },
+        {
+          "x": -177,
+          "y": 73,
+          "z": 223,
+          "text": "CHAMPION'S ENTRANCE"
+        }
+      ],
+      "file": "town/builds/spectators.json"
+    },
+    {
+      "id": "cartography-hut-2",
+      "name": "Cartography hut",
+      "bounds": {
+        "xMin": -235,
+        "xMax": -228,
+        "yMin": 63,
+        "yMax": 71,
+        "zMin": 160,
+        "zMax": 163
+      },
+      "center": {
+        "x": -231.5,
+        "z": 161.5
+      },
+      "polygon": [
+        [
+          -234,
+          162
+        ],
+        [
+          -231,
+          161
+        ],
+        [
+          -229,
+          162
+        ]
+      ],
+      "brickCount": 72,
+      "topColors": [
+        "Reddish Brown",
+        "Dark Brown",
+        "Light Bluish Gray",
+        "Bright Green",
+        "Trans-Clear"
+      ],
+      "signs": [
+        {
+          "x": -236,
+          "y": 64,
+          "z": 157,
+          "text": "Cartography hut"
+        }
+      ],
+      "file": "town/builds/cartography-hut-2.json"
+    },
+    {
+      "id": "building-46-217-141",
+      "name": "Building #46 (-217, 141)",
+      "bounds": {
+        "xMin": -219,
+        "xMax": -215,
+        "yMin": 61,
+        "yMax": 71,
+        "zMin": 139,
+        "zMax": 143
+      },
+      "center": {
+        "x": -217.0,
+        "z": 141.0
+      },
+      "polygon": [
+        [
+          -218,
+          141
+        ],
+        [
+          -217,
+          140
+        ],
+        [
+          -216,
+          141
+        ],
+        [
+          -217,
+          142
+        ]
+      ],
+      "brickCount": 51,
+      "topColors": [
+        "Dark Red",
+        "Reddish Brown",
+        "Dark Bluish Gray",
+        "Trans-Yellow",
+        "Trans-Clear"
+      ],
+      "signs": [],
+      "file": "town/builds/building-46-217-141.json"
+    },
+    {
+      "id": "building-47-217-136",
+      "name": "Building #47 (-217, 136)",
+      "bounds": {
+        "xMin": -219,
+        "xMax": -215,
+        "yMin": 61,
+        "yMax": 71,
+        "zMin": 134,
+        "zMax": 138
+      },
+      "center": {
+        "x": -217.0,
+        "z": 136.0
+      },
+      "polygon": [
+        [
+          -218,
+          136
+        ],
+        [
+          -217,
+          135
+        ],
+        [
+          -216,
+          136
+        ],
+        [
+          -217,
+          137
+        ]
+      ],
+      "brickCount": 30,
+      "topColors": [
+        "Dark Red",
+        "Dark Bluish Gray",
+        "Trans-Yellow",
+        "Light Bluish Gray",
+        "Trans-Clear"
+      ],
+      "signs": [],
+      "file": "town/builds/building-47-217-136.json"
+    },
+    {
+      "id": "building-48-217-121",
+      "name": "Building #48 (-217, 121)",
+      "bounds": {
+        "xMin": -219,
+        "xMax": -215,
+        "yMin": 61,
+        "yMax": 71,
+        "zMin": 119,
+        "zMax": 123
+      },
+      "center": {
+        "x": -217.0,
+        "z": 121.0
+      },
+      "polygon": [
+        [
+          -218,
+          121
+        ],
+        [
+          -217,
+          120
+        ],
+        [
+          -216,
+          121
+        ],
+        [
+          -217,
+          122
+        ]
+      ],
+      "brickCount": 47,
+      "topColors": [
+        "Dark Bluish Gray",
+        "Dark Red",
+        "Light Bluish Gray",
+        "Dark Green",
+        "Trans-Yellow"
+      ],
+      "signs": [],
+      "file": "town/builds/building-48-217-121.json"
+    },
+    {
+      "id": "building-49-199-21",
+      "name": "Building #49 (-199, 21)",
+      "bounds": {
+        "xMin": -201,
+        "xMax": -197,
+        "yMin": 62,
+        "yMax": 79,
+        "zMin": 19,
+        "zMax": 23
+      },
+      "center": {
+        "x": -199.0,
+        "z": 21.0
+      },
+      "polygon": [
+        [
+          -200,
+          21
+        ],
+        [
+          -199,
+          20
+        ],
+        [
+          -198,
+          21
+        ],
+        [
+          -199,
+          22
+        ]
+      ],
+      "brickCount": 72,
+      "topColors": [
+        "Dark Red",
+        "Reddish Brown",
+        "Tan",
+        "Dark Bluish Gray",
+        "Trans-Yellow"
+      ],
+      "signs": [],
+      "file": "town/builds/building-49-199-21.json"
+    }
+  ]
+}
