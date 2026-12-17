@@ -112,6 +112,21 @@ ARCH_SUBSTRINGS = (
     "shelf",
     "wall",
     "fence",
+    "iron_block",
+    "gold_block",
+    "diamond_block",
+    "emerald_block",
+    "lapis_block",
+    "coal_block",
+    "redstone_block",
+    "netherite_block",
+    "raw_iron_block",
+    "raw_gold_block",
+    "raw_copper_block",
+    "nether_wart_block",
+    "warped_wart_block",
+    "obsidian",
+    "bone_block",
 )
 
 ROAD_OR_NATURAL_EXACT = {
@@ -481,6 +496,18 @@ def segment_buildings(
     # Core building mask: columns with vertical architectural rise (>= 3 blocks)
     seg_mask = (arch_count_2d >= 3) | (vertical_span >= 4)
 
+    # Allow flood-fill from core architectural blocks into tall snow-block columns
+    # (e.g. snow statues/mechs with crafted accents) without seeding on natural snow.
+    snow_pid = palette.index("snow") if "snow" in palette else -1
+    if snow_pid >= 0:
+        snow_surface = grid[:, y0_idx:, :] == snow_pid
+        snow_count_2d = snow_surface.sum(axis=1)
+        walk_mask = seg_mask | (snow_count_2d >= 4)
+    else:
+        snow_surface = None
+        snow_count_2d = np.zeros((size_x, size_z), dtype=np.int32)
+        walk_mask = seg_mask
+
     visited = np.zeros((size_x, size_z), dtype=bool)
     clusters: list[dict[str, Any]] = []
 
@@ -496,9 +523,9 @@ def segment_buildings(
         while q:
             cx, cz = q.popleft()
             cells.append((cx, cz))
-            total_built += int(arch_count_2d[cx, cz])
+            total_built += int(arch_count_2d[cx, cz]) + int(snow_count_2d[cx, cz])
             for nx, nz in ((cx - 1, cz), (cx + 1, cz), (cx, cz - 1), (cx, cz + 1)):
-                if 0 <= nx < size_x and 0 <= nz < size_z and seg_mask[nx, nz] and not visited[nx, nz]:
+                if 0 <= nx < size_x and 0 <= nz < size_z and walk_mask[nx, nz] and not visited[nx, nz]:
                     visited[nx, nz] = True
                     q.append((nx, nz))
 
@@ -512,8 +539,13 @@ def segment_buildings(
         bz0 = max(0, min(c_zs) - 1)
         bz1 = min(size_z - 1, max(c_zs) + 1)
 
-        # Determine base Y and max Y from surface architectural blocks in this cluster
-        arch_ys = np.nonzero(arch_surface[bx0 : bx1 + 1, :, bz0 : bz1 + 1])[1] + y0_idx
+        # Determine base Y and max Y from architectural + snow blocks in this cluster's cells
+        c_xs_arr = np.array(c_xs, dtype=np.intp)
+        c_zs_arr = np.array(c_zs, dtype=np.intp)
+        cell_struct = arch_surface[c_xs_arr, :, c_zs_arr]
+        if snow_surface is not None:
+            cell_struct = cell_struct | snow_surface[c_xs_arr, :, c_zs_arr]
+        arch_ys = np.nonzero(cell_struct)[1] + y0_idx
         if arch_ys.size == 0:
             continue
         low_y = int(np.percentile(arch_ys, 2))

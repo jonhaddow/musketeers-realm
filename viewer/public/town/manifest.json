@@ -3049,7 +3049,7 @@
         "xMin": -812,
         "xMax": -622,
         "yMin": 63,
-        "yMax": 127,
+        "yMax": 113,
         "zMin": -225,
         "zMax": -183
       },
@@ -3115,7 +3115,7 @@
           -200
         ]
       ],
-      "brickCount": 14605,
+      "brickCount": 14591,
       "topColors": [
         "Reddish Brown",
         "White",
@@ -4168,12 +4168,247 @@
       "file": "town/builds/building-7-502-345.json"
     },
     {
+      "id": "bone-offerings-your-seats",
+      "name": "bone offerings your seats",
+      "bounds": {
+        "xMin": -209,
+        "xMax": -148,
+        "yMin": 64,
+        "yMax": 209,
+        "zMin": 163,
+        "zMax": 224
+      },
+      "center": {
+        "x": -178.5,
+        "z": 193.5
+      },
+      "polygon": [
+        [
+          -208,
+          189
+        ],
+        [
+          -207,
+          185
+        ],
+        [
+          -206,
+          182
+        ],
+        [
+          -204,
+          178
+        ],
+        [
+          -194,
+          168
+        ],
+        [
+          -190,
+          166
+        ],
+        [
+          -187,
+          165
+        ],
+        [
+          -183,
+          164
+        ],
+        [
+          -174,
+          164
+        ],
+        [
+          -170,
+          165
+        ],
+        [
+          -167,
+          166
+        ],
+        [
+          -161,
+          169
+        ],
+        [
+          -153,
+          178
+        ],
+        [
+          -151,
+          182
+        ],
+        [
+          -150,
+          185
+        ],
+        [
+          -149,
+          190
+        ],
+        [
+          -149,
+          198
+        ],
+        [
+          -150,
+          202
+        ],
+        [
+          -151,
+          205
+        ],
+        [
+          -153,
+          209
+        ],
+        [
+          -163,
+          219
+        ],
+        [
+          -167,
+          221
+        ],
+        [
+          -170,
+          222
+        ],
+        [
+          -174,
+          223
+        ],
+        [
+          -183,
+          223
+        ],
+        [
+          -187,
+          222
+        ],
+        [
+          -190,
+          221
+        ],
+        [
+          -194,
+          219
+        ],
+        [
+          -204,
+          209
+        ],
+        [
+          -206,
+          205
+        ],
+        [
+          -207,
+          202
+        ],
+        [
+          -208,
+          198
+        ]
+      ],
+      "brickCount": 17664,
+      "topColors": [
+        "White",
+        "Trans-Orange",
+        "Light Bluish Gray",
+        "Dark Bluish Gray",
+        "Reddish Brown"
+      ],
+      "signs": [
+        {
+          "x": -208,
+          "y": 73,
+          "z": 192,
+          "text": "The Lord of Bones will see you now..."
+        },
+        {
+          "x": -208,
+          "y": 76,
+          "z": 193,
+          "text": "Y NEUADD"
+        },
+        {
+          "x": -208,
+          "y": 76,
+          "z": 194,
+          "text": "ASGWRN"
+        },
+        {
+          "x": -208,
+          "y": 73,
+          "z": 195,
+          "text": "Approach upon bended knee..."
+        },
+        {
+          "x": -190,
+          "y": 72,
+          "z": 193,
+          "text": "Relinquish your before taking"
+        },
+        {
+          "x": -190,
+          "y": 72,
+          "z": 194,
+          "text": "bone offerings your seats"
+        },
+        {
+          "x": -180,
+          "y": 73,
+          "z": 223,
+          "text": "Spectators <<<<<<<<"
+        },
+        {
+          "x": -179,
+          "y": 72,
+          "z": 218,
+          "text": "Show no mercy... <<<<<<<"
+        },
+        {
+          "x": -177,
+          "y": 73,
+          "z": 223,
+          "text": "CHAMPION'S ENTRANCE"
+        },
+        {
+          "x": -172,
+          "y": 66,
+          "z": 179,
+          "text": "Welcome to The Bone Zone"
+        },
+        {
+          "x": -148,
+          "y": 65,
+          "z": 171,
+          "text": "This farm is in direct breach of Biddle Industries Regulations"
+        },
+        {
+          "x": -148,
+          "y": 65,
+          "z": 172,
+          "text": "A hostile repossession order is now in place"
+        },
+        {
+          "x": -147,
+          "y": 66,
+          "z": 171,
+          "text": "Biddle's NOT Anwen's Pandas"
+        }
+      ],
+      "file": "town/builds/bone-offerings-your-seats.json"
+    },
+    {
       "id": "3rd-floor-blast-furnace-room",
       "name": "3rd Floor: Blast Furnace Room",
       "bounds": {
         "xMin": -282,
         "xMax": -240,
-        "yMin": 61,
+        "yMin": 62,
         "yMax": 180,
         "zMin": 203,
         "zMax": 242
@@ -4212,12 +4447,12 @@
           233
         ]
       ],
-      "brickCount": 15659,
+      "brickCount": 15192,
       "topColors": [
         "Dark Bluish Gray",
         "Dark Green",
-        "Reddish Brown",
         "Sand Green",
+        "Reddish Brown",
         "Trans-Clear"
       ],
       "signs": [
@@ -4327,470 +4562,12 @@
       "file": "town/builds/3rd-floor-blast-furnace-room.json"
     },
     {
-      "id": "building-9-332-37",
-      "name": "Building #9 (-332, -37)",
-      "bounds": {
-        "xMin": -354,
-        "xMax": -310,
-        "yMin": 65,
-        "yMax": 82,
-        "zMin": -69,
-        "zMax": -5
-      },
-      "center": {
-        "x": -332.0,
-        "z": -37.0
-      },
-      "polygon": [
-        [
-          -353,
-          -61
-        ],
-        [
-          -352,
-          -67
-        ],
-        [
-          -338,
-          -68
-        ],
-        [
-          -311,
-          -67
-        ],
-        [
-          -313,
-          -9
-        ],
-        [
-          -314,
-          -8
-        ],
-        [
-          -332,
-          -6
-        ],
-        [
-          -346,
-          -6
-        ],
-        [
-          -353,
-          -8
-        ]
-      ],
-      "brickCount": 4443,
-      "topColors": [
-        "White",
-        "Reddish Brown",
-        "Dark Red",
-        "Dark Bluish Gray",
-        "Bright Green"
-      ],
-      "signs": [],
-      "file": "town/builds/building-9-332-37.json"
-    },
-    {
-      "id": "building-10-709-98",
-      "name": "Building #10 (709, 98)",
-      "bounds": {
-        "xMin": 685,
-        "xMax": 733,
-        "yMin": 80,
-        "yMax": 141,
-        "zMin": 70,
-        "zMax": 126
-      },
-      "center": {
-        "x": 709.0,
-        "z": 98.0
-      },
-      "polygon": [
-        [
-          686,
-          83
-        ],
-        [
-          688,
-          81
-        ],
-        [
-          699,
-          71
-        ],
-        [
-          724,
-          87
-        ],
-        [
-          732,
-          96
-        ],
-        [
-          732,
-          124
-        ],
-        [
-          731,
-          125
-        ],
-        [
-          686,
-          125
-        ]
-      ],
-      "brickCount": 7627,
-      "topColors": [
-        "Light Bluish Gray",
-        "Dark Red",
-        "Dark Bluish Gray",
-        "Trans-Clear",
-        "Dark Brown"
-      ],
-      "signs": [],
-      "file": "town/builds/building-10-709-98.json"
-    },
-    {
-      "id": "bone-offerings-your-seats",
-      "name": "bone offerings your seats",
-      "bounds": {
-        "xMin": -207,
-        "xMax": -150,
-        "yMin": 62,
-        "yMax": 209,
-        "zMin": 164,
-        "zMax": 223
-      },
-      "center": {
-        "x": -178.5,
-        "z": 193.5
-      },
-      "polygon": [
-        [
-          -206,
-          189
-        ],
-        [
-          -205,
-          185
-        ],
-        [
-          -204,
-          182
-        ],
-        [
-          -202,
-          178
-        ],
-        [
-          -194,
-          170
-        ],
-        [
-          -190,
-          168
-        ],
-        [
-          -187,
-          167
-        ],
-        [
-          -179,
-          165
-        ],
-        [
-          -178,
-          165
-        ],
-        [
-          -170,
-          167
-        ],
-        [
-          -163,
-          169
-        ],
-        [
-          -154,
-          178
-        ],
-        [
-          -152,
-          185
-        ],
-        [
-          -151,
-          189
-        ],
-        [
-          -151,
-          198
-        ],
-        [
-          -152,
-          202
-        ],
-        [
-          -153,
-          205
-        ],
-        [
-          -156,
-          211
-        ],
-        [
-          -161,
-          216
-        ],
-        [
-          -167,
-          220
-        ],
-        [
-          -170,
-          221
-        ],
-        [
-          -178,
-          222
-        ],
-        [
-          -179,
-          222
-        ],
-        [
-          -187,
-          220
-        ],
-        [
-          -190,
-          219
-        ],
-        [
-          -194,
-          217
-        ],
-        [
-          -202,
-          209
-        ],
-        [
-          -204,
-          205
-        ],
-        [
-          -205,
-          202
-        ],
-        [
-          -206,
-          198
-        ]
-      ],
-      "brickCount": 18078,
-      "topColors": [
-        "White",
-        "Trans-Orange",
-        "Light Bluish Gray",
-        "Dark Bluish Gray",
-        "Reddish Brown"
-      ],
-      "signs": [
-        {
-          "x": -208,
-          "y": 73,
-          "z": 192,
-          "text": "The Lord of Bones will see you now..."
-        },
-        {
-          "x": -208,
-          "y": 76,
-          "z": 193,
-          "text": "Y NEUADD"
-        },
-        {
-          "x": -208,
-          "y": 76,
-          "z": 194,
-          "text": "ASGWRN"
-        },
-        {
-          "x": -208,
-          "y": 73,
-          "z": 195,
-          "text": "Approach upon bended knee..."
-        },
-        {
-          "x": -190,
-          "y": 72,
-          "z": 193,
-          "text": "Relinquish your before taking"
-        },
-        {
-          "x": -190,
-          "y": 72,
-          "z": 194,
-          "text": "bone offerings your seats"
-        },
-        {
-          "x": -180,
-          "y": 73,
-          "z": 223,
-          "text": "Spectators <<<<<<<<"
-        },
-        {
-          "x": -179,
-          "y": 72,
-          "z": 218,
-          "text": "Show no mercy... <<<<<<<"
-        },
-        {
-          "x": -177,
-          "y": 73,
-          "z": 223,
-          "text": "CHAMPION'S ENTRANCE"
-        },
-        {
-          "x": -172,
-          "y": 66,
-          "z": 179,
-          "text": "Welcome to The Bone Zone"
-        },
-        {
-          "x": -148,
-          "y": 65,
-          "z": 171,
-          "text": "This farm is in direct breach of Biddle Industries Regulations"
-        },
-        {
-          "x": -148,
-          "y": 65,
-          "z": 172,
-          "text": "A hostile repossession order is now in place"
-        },
-        {
-          "x": -147,
-          "y": 66,
-          "z": 171,
-          "text": "Biddle's NOT Anwen's Pandas"
-        }
-      ],
-      "file": "town/builds/bone-offerings-your-seats.json"
-    },
-    {
-      "id": "no-entry",
-      "name": "No Entry",
-      "bounds": {
-        "xMin": -774,
-        "xMax": -752,
-        "yMin": 62,
-        "yMax": 231,
-        "zMin": -111,
-        "zMax": -90
-      },
-      "center": {
-        "x": -763.0,
-        "z": -100.5
-      },
-      "polygon": [
-        [
-          -773,
-          -110
-        ],
-        [
-          -754,
-          -110
-        ],
-        [
-          -753,
-          -104
-        ],
-        [
-          -753,
-          -97
-        ],
-        [
-          -754,
-          -91
-        ],
-        [
-          -773,
-          -91
-        ]
-      ],
-      "brickCount": 4230,
-      "topColors": [
-        "Dark Bluish Gray",
-        "Light Bluish Gray",
-        "Reddish Brown",
-        "Trans-Light Blue",
-        "Trans-Yellow"
-      ],
-      "signs": [
-        {
-          "x": -760,
-          "y": 190,
-          "z": -101,
-          "text": "No Entry"
-        },
-        {
-          "x": -760,
-          "y": 191,
-          "z": -101,
-          "text": "No Entry"
-        },
-        {
-          "x": -760,
-          "y": 190,
-          "z": -100,
-          "text": "Exit"
-        },
-        {
-          "x": -760,
-          "y": 191,
-          "z": -100,
-          "text": "Exit"
-        },
-        {
-          "x": -758,
-          "y": 63,
-          "z": -101,
-          "text": "Gunpowder Farm Entrance"
-        },
-        {
-          "x": -758,
-          "y": 64,
-          "z": -101,
-          "text": "Gunpowder Farm Entrance"
-        },
-        {
-          "x": -758,
-          "y": 63,
-          "z": -100,
-          "text": "No Entry"
-        },
-        {
-          "x": -758,
-          "y": 64,
-          "z": -100,
-          "text": "No Entry"
-        },
-        {
-          "x": -757,
-          "y": 64,
-          "z": -102,
-          "text": "Gunpowder Farm"
-        }
-      ],
-      "file": "town/builds/no-entry.json"
-    },
-    {
       "id": "to-platform-1",
       "name": "TO PLATFORM 1",
       "bounds": {
         "xMin": -272,
         "xMax": -222,
-        "yMin": 61,
+        "yMin": 62,
         "yMax": 255,
         "zMin": 68,
         "zMax": 137
@@ -4833,13 +4610,13 @@
           136
         ]
       ],
-      "brickCount": 9906,
+      "brickCount": 9226,
       "topColors": [
         "Light Bluish Gray",
         "Reddish Brown",
         "Trans-Clear",
         "Dark Red",
-        "Tan"
+        "White"
       ],
       "signs": [
         {
@@ -5012,6 +4789,313 @@
         }
       ],
       "file": "town/builds/to-platform-1.json"
+    },
+    {
+      "id": "building-11-332-37",
+      "name": "Building #11 (-332, -37)",
+      "bounds": {
+        "xMin": -354,
+        "xMax": -310,
+        "yMin": 65,
+        "yMax": 82,
+        "zMin": -69,
+        "zMax": -5
+      },
+      "center": {
+        "x": -332.0,
+        "z": -37.0
+      },
+      "polygon": [
+        [
+          -353,
+          -61
+        ],
+        [
+          -352,
+          -67
+        ],
+        [
+          -338,
+          -68
+        ],
+        [
+          -311,
+          -67
+        ],
+        [
+          -313,
+          -9
+        ],
+        [
+          -314,
+          -8
+        ],
+        [
+          -332,
+          -6
+        ],
+        [
+          -346,
+          -6
+        ],
+        [
+          -353,
+          -8
+        ]
+      ],
+      "brickCount": 4443,
+      "topColors": [
+        "White",
+        "Reddish Brown",
+        "Dark Red",
+        "Dark Bluish Gray",
+        "Bright Green"
+      ],
+      "signs": [],
+      "file": "town/builds/building-11-332-37.json"
+    },
+    {
+      "id": "building-12-709-98",
+      "name": "Building #12 (709, 98)",
+      "bounds": {
+        "xMin": 685,
+        "xMax": 733,
+        "yMin": 80,
+        "yMax": 141,
+        "zMin": 70,
+        "zMax": 126
+      },
+      "center": {
+        "x": 709.0,
+        "z": 98.0
+      },
+      "polygon": [
+        [
+          686,
+          83
+        ],
+        [
+          688,
+          81
+        ],
+        [
+          699,
+          71
+        ],
+        [
+          724,
+          87
+        ],
+        [
+          732,
+          96
+        ],
+        [
+          732,
+          124
+        ],
+        [
+          731,
+          125
+        ],
+        [
+          686,
+          125
+        ]
+      ],
+      "brickCount": 7627,
+      "topColors": [
+        "Light Bluish Gray",
+        "Dark Red",
+        "Dark Bluish Gray",
+        "Trans-Clear",
+        "Dark Brown"
+      ],
+      "signs": [],
+      "file": "town/builds/building-12-709-98.json"
+    },
+    {
+      "id": "no-entry",
+      "name": "No Entry",
+      "bounds": {
+        "xMin": -774,
+        "xMax": -752,
+        "yMin": 62,
+        "yMax": 231,
+        "zMin": -111,
+        "zMax": -90
+      },
+      "center": {
+        "x": -763.0,
+        "z": -100.5
+      },
+      "polygon": [
+        [
+          -773,
+          -110
+        ],
+        [
+          -754,
+          -110
+        ],
+        [
+          -753,
+          -104
+        ],
+        [
+          -753,
+          -97
+        ],
+        [
+          -754,
+          -91
+        ],
+        [
+          -773,
+          -91
+        ]
+      ],
+      "brickCount": 4230,
+      "topColors": [
+        "Dark Bluish Gray",
+        "Light Bluish Gray",
+        "Reddish Brown",
+        "Trans-Light Blue",
+        "Trans-Yellow"
+      ],
+      "signs": [
+        {
+          "x": -760,
+          "y": 190,
+          "z": -101,
+          "text": "No Entry"
+        },
+        {
+          "x": -760,
+          "y": 191,
+          "z": -101,
+          "text": "No Entry"
+        },
+        {
+          "x": -760,
+          "y": 190,
+          "z": -100,
+          "text": "Exit"
+        },
+        {
+          "x": -760,
+          "y": 191,
+          "z": -100,
+          "text": "Exit"
+        },
+        {
+          "x": -758,
+          "y": 63,
+          "z": -101,
+          "text": "Gunpowder Farm Entrance"
+        },
+        {
+          "x": -758,
+          "y": 64,
+          "z": -101,
+          "text": "Gunpowder Farm Entrance"
+        },
+        {
+          "x": -758,
+          "y": 63,
+          "z": -100,
+          "text": "No Entry"
+        },
+        {
+          "x": -758,
+          "y": 64,
+          "z": -100,
+          "text": "No Entry"
+        },
+        {
+          "x": -757,
+          "y": 64,
+          "z": -102,
+          "text": "Gunpowder Farm"
+        }
+      ],
+      "file": "town/builds/no-entry.json"
+    },
+    {
+      "id": "building-14-662-357",
+      "name": "Building #14 (662, 357)",
+      "bounds": {
+        "xMin": 620,
+        "xMax": 704,
+        "yMin": 68,
+        "yMax": 102,
+        "zMin": 303,
+        "zMax": 412
+      },
+      "center": {
+        "x": 662.0,
+        "z": 357.5
+      },
+      "polygon": [
+        [
+          621,
+          316
+        ],
+        [
+          627,
+          305
+        ],
+        [
+          629,
+          304
+        ],
+        [
+          630,
+          304
+        ],
+        [
+          703,
+          403
+        ],
+        [
+          703,
+          404
+        ],
+        [
+          701,
+          406
+        ],
+        [
+          691,
+          411
+        ],
+        [
+          687,
+          409
+        ],
+        [
+          628,
+          358
+        ],
+        [
+          625,
+          355
+        ],
+        [
+          621,
+          336
+        ]
+      ],
+      "brickCount": 7476,
+      "topColors": [
+        "Dark Red",
+        "Bright Green",
+        "Light Bluish Gray",
+        "Tan",
+        "Bright Blue"
+      ],
+      "signs": [],
+      "file": "town/builds/building-14-662-357.json"
     },
     {
       "id": "biddle-industries-enter-at-own-risk-management-n",
@@ -5223,8 +5307,88 @@
       "file": "town/builds/biddle-industries-enter-at-own-risk-management-n.json"
     },
     {
-      "id": "building-15-289-369",
-      "name": "Building #15 (-289, -369)",
+      "id": "building-16-1521-176",
+      "name": "Building #16 (-1521, 176)",
+      "bounds": {
+        "xMin": -1540,
+        "xMax": -1502,
+        "yMin": 71,
+        "yMax": 119,
+        "zMin": 158,
+        "zMax": 194
+      },
+      "center": {
+        "x": -1521.0,
+        "z": 176.0
+      },
+      "polygon": [
+        [
+          -1539,
+          190
+        ],
+        [
+          -1524,
+          161
+        ],
+        [
+          -1523,
+          160
+        ],
+        [
+          -1511,
+          159
+        ],
+        [
+          -1509,
+          159
+        ],
+        [
+          -1507,
+          161
+        ],
+        [
+          -1503,
+          172
+        ],
+        [
+          -1503,
+          177
+        ],
+        [
+          -1504,
+          181
+        ],
+        [
+          -1509,
+          191
+        ],
+        [
+          -1511,
+          193
+        ],
+        [
+          -1513,
+          193
+        ],
+        [
+          -1527,
+          192
+        ]
+      ],
+      "brickCount": 2756,
+      "topColors": [
+        "White",
+        "Bright Red",
+        "Dark Brown",
+        "Black",
+        "Light Bluish Gray"
+      ],
+      "signs": [],
+      "file": "town/builds/building-16-1521-176.json"
+    },
+    {
+      "id": "building-17-289-369",
+      "name": "Building #17 (-289, -369)",
       "bounds": {
         "xMin": -311,
         "xMax": -266,
@@ -5288,7 +5452,7 @@
         "Bright Red"
       ],
       "signs": [],
-      "file": "town/builds/building-15-289-369.json"
+      "file": "town/builds/building-17-289-369.json"
     },
     {
       "id": "exit",
@@ -5667,74 +5831,6 @@
         }
       ],
       "file": "town/builds/up.json"
-    },
-    {
-      "id": "building-18-649-343",
-      "name": "Building #18 (649, 343)",
-      "bounds": {
-        "xMin": 620,
-        "xMax": 678,
-        "yMin": 66,
-        "yMax": 110,
-        "zMin": 303,
-        "zMax": 383
-      },
-      "center": {
-        "x": 649.0,
-        "z": 343.0
-      },
-      "polygon": [
-        [
-          621,
-          316
-        ],
-        [
-          627,
-          305
-        ],
-        [
-          629,
-          304
-        ],
-        [
-          630,
-          304
-        ],
-        [
-          677,
-          379
-        ],
-        [
-          673,
-          382
-        ],
-        [
-          671,
-          382
-        ],
-        [
-          628,
-          358
-        ],
-        [
-          625,
-          355
-        ],
-        [
-          621,
-          336
-        ]
-      ],
-      "brickCount": 6704,
-      "topColors": [
-        "Dark Red",
-        "Light Bluish Gray",
-        "Bright Green",
-        "Reddish Brown",
-        "Tan"
-      ],
-      "signs": [],
-      "file": "town/builds/building-18-649-343.json"
     },
     {
       "id": "exit-2",
@@ -6590,12 +6686,12 @@
       "file": "town/builds/alex-s-chest.json"
     },
     {
-      "id": "building-24-1496-143",
-      "name": "Building #24 (-1496, 143)",
+      "id": "building-25-1496-143",
+      "name": "Building #25 (-1496, 143)",
       "bounds": {
         "xMin": -1509,
         "xMax": -1482,
-        "yMin": 65,
+        "yMin": 64,
         "yMax": 90,
         "zMin": 127,
         "zMax": 159
@@ -6630,7 +6726,7 @@
           142
         ]
       ],
-      "brickCount": 1775,
+      "brickCount": 1850,
       "topColors": [
         "Reddish Brown",
         "Light Bluish Gray",
@@ -6639,11 +6735,11 @@
         "Trans-Clear"
       ],
       "signs": [],
-      "file": "town/builds/building-24-1496-143.json"
+      "file": "town/builds/building-25-1496-143.json"
     },
     {
-      "id": "building-25-529-193",
-      "name": "Building #25 (-529, -193)",
+      "id": "building-26-529-193",
+      "name": "Building #26 (-529, -193)",
       "bounds": {
         "xMin": -540,
         "xMax": -517,
@@ -6707,11 +6803,100 @@
         "Dark Bluish Gray"
       ],
       "signs": [],
-      "file": "town/builds/building-25-529-193.json"
+      "file": "town/builds/building-26-529-193.json"
     },
     {
-      "id": "building-26-1517-137",
-      "name": "Building #26 (-1517, 137)",
+      "id": "turn-on-mobs",
+      "name": "Turn on mobs",
+      "bounds": {
+        "xMin": -503,
+        "xMax": -466,
+        "yMin": 62,
+        "yMax": 128,
+        "zMin": 23,
+        "zMax": 50
+      },
+      "center": {
+        "x": -484.5,
+        "z": 36.5
+      },
+      "polygon": [
+        [
+          -502,
+          31
+        ],
+        [
+          -487,
+          25
+        ],
+        [
+          -467,
+          24
+        ],
+        [
+          -467,
+          45
+        ],
+        [
+          -471,
+          47
+        ],
+        [
+          -474,
+          48
+        ],
+        [
+          -480,
+          49
+        ],
+        [
+          -492,
+          46
+        ],
+        [
+          -502,
+          41
+        ]
+      ],
+      "brickCount": 3492,
+      "topColors": [
+        "Light Bluish Gray",
+        "Dark Bluish Gray",
+        "Trans-Light Blue",
+        "Black",
+        "Trans-Yellow"
+      ],
+      "signs": [
+        {
+          "x": -484,
+          "y": 64,
+          "z": 50,
+          "text": "To Skulk Farm /\\ | |"
+        },
+        {
+          "x": -481,
+          "y": 64,
+          "z": 50,
+          "text": "Behind the scenes --->"
+        },
+        {
+          "x": -479,
+          "y": 75,
+          "z": 46,
+          "text": "Turn on mobs"
+        },
+        {
+          "x": -477,
+          "y": 75,
+          "z": 46,
+          "text": "Please turn off mobs before leaving"
+        }
+      ],
+      "file": "town/builds/turn-on-mobs.json"
+    },
+    {
+      "id": "building-28-1517-137",
+      "name": "Building #28 (-1517, 137)",
       "bounds": {
         "xMin": -1522,
         "xMax": -1511,
@@ -6759,7 +6944,7 @@
         "Trans-Clear"
       ],
       "signs": [],
-      "file": "town/builds/building-26-1517-137.json"
+      "file": "town/builds/building-28-1517-137.json"
     },
     {
       "id": "place-concrete-powder-below-do-not-touch-machine",
@@ -6839,8 +7024,8 @@
       "file": "town/builds/place-concrete-powder-below-do-not-touch-machine.json"
     },
     {
-      "id": "building-28-208-31",
-      "name": "Building #28 (-208, 31)",
+      "id": "building-30-208-31",
+      "name": "Building #30 (-208, 31)",
       "bounds": {
         "xMin": -217,
         "xMax": -199,
@@ -6900,7 +7085,7 @@
         "Dark Bluish Gray"
       ],
       "signs": [],
-      "file": "town/builds/building-28-208-31.json"
+      "file": "town/builds/building-30-208-31.json"
     },
     {
       "id": "place-dirt-in-front-of-piston",
@@ -6908,7 +7093,7 @@
       "bounds": {
         "xMin": -264,
         "xMax": -243,
-        "yMin": 62,
+        "yMin": 63,
         "yMax": 86,
         "zMin": 4,
         "zMax": 31
@@ -6959,13 +7144,13 @@
           13
         ]
       ],
-      "brickCount": 1239,
+      "brickCount": 1174,
       "topColors": [
         "Dark Brown",
-        "Light Bluish Gray",
-        "Reddish Brown",
         "Dark Bluish Gray",
-        "Dark Red"
+        "Light Bluish Gray",
+        "Dark Red",
+        "Reddish Brown"
       ],
       "signs": [
         {
@@ -6978,8 +7163,8 @@
       "file": "town/builds/place-dirt-in-front-of-piston.json"
     },
     {
-      "id": "building-30-538-326",
-      "name": "Building #30 (-538, -326)",
+      "id": "building-32-538-326",
+      "name": "Building #32 (-538, -326)",
       "bounds": {
         "xMin": -552,
         "xMax": -524,
@@ -7051,92 +7236,11 @@
         "Bright Green"
       ],
       "signs": [],
-      "file": "town/builds/building-30-538-326.json"
+      "file": "town/builds/building-32-538-326.json"
     },
     {
-      "id": "turn-on-mobs",
-      "name": "Turn on mobs",
-      "bounds": {
-        "xMin": -493,
-        "xMax": -466,
-        "yMin": 62,
-        "yMax": 128,
-        "zMin": 23,
-        "zMax": 50
-      },
-      "center": {
-        "x": -479.5,
-        "z": 36.5
-      },
-      "polygon": [
-        [
-          -492,
-          46
-        ],
-        [
-          -487,
-          25
-        ],
-        [
-          -467,
-          24
-        ],
-        [
-          -467,
-          45
-        ],
-        [
-          -471,
-          47
-        ],
-        [
-          -474,
-          48
-        ],
-        [
-          -480,
-          49
-        ]
-      ],
-      "brickCount": 3304,
-      "topColors": [
-        "Light Bluish Gray",
-        "Dark Bluish Gray",
-        "Trans-Light Blue",
-        "Black",
-        "Trans-Yellow"
-      ],
-      "signs": [
-        {
-          "x": -484,
-          "y": 64,
-          "z": 50,
-          "text": "To Skulk Farm /\\ | |"
-        },
-        {
-          "x": -481,
-          "y": 64,
-          "z": 50,
-          "text": "Behind the scenes --->"
-        },
-        {
-          "x": -479,
-          "y": 75,
-          "z": 46,
-          "text": "Turn on mobs"
-        },
-        {
-          "x": -477,
-          "y": 75,
-          "z": 46,
-          "text": "Please turn off mobs before leaving"
-        }
-      ],
-      "file": "town/builds/turn-on-mobs.json"
-    },
-    {
-      "id": "building-32-139-427",
-      "name": "Building #32 (139, 427)",
+      "id": "building-33-139-427",
+      "name": "Building #33 (139, 427)",
       "bounds": {
         "xMin": 132,
         "xMax": 147,
@@ -7216,7 +7320,79 @@
         "Dark Bluish Gray"
       ],
       "signs": [],
-      "file": "town/builds/building-32-139-427.json"
+      "file": "town/builds/building-33-139-427.json"
+    },
+    {
+      "id": "building-34-1558-179",
+      "name": "Building #34 (-1558, 179)",
+      "bounds": {
+        "xMin": -1573,
+        "xMax": -1543,
+        "yMin": 71,
+        "yMax": 120,
+        "zMin": 169,
+        "zMax": 189
+      },
+      "center": {
+        "x": -1558.0,
+        "z": 179.0
+      },
+      "polygon": [
+        [
+          -1572,
+          186
+        ],
+        [
+          -1558,
+          174
+        ],
+        [
+          -1550,
+          170
+        ],
+        [
+          -1546,
+          172
+        ],
+        [
+          -1544,
+          181
+        ],
+        [
+          -1544,
+          182
+        ],
+        [
+          -1545,
+          183
+        ],
+        [
+          -1550,
+          187
+        ],
+        [
+          -1553,
+          188
+        ],
+        [
+          -1555,
+          188
+        ],
+        [
+          -1572,
+          187
+        ]
+      ],
+      "brickCount": 1033,
+      "topColors": [
+        "White",
+        "Light Bluish Gray",
+        "Bright Green",
+        "Black",
+        "Reddish Brown"
+      ],
+      "signs": [],
+      "file": "town/builds/building-34-1558-179.json"
     },
     {
       "id": "bailey-s-fresh-baps",
@@ -7399,8 +7575,8 @@
       "file": "town/builds/bonemeal-generator.json"
     },
     {
-      "id": "building-35-523-297",
-      "name": "Building #35 (-523, -297)",
+      "id": "building-37-523-297",
+      "name": "Building #37 (-523, -297)",
       "bounds": {
         "xMin": -539,
         "xMax": -507,
@@ -7476,7 +7652,7 @@
         "Tan"
       ],
       "signs": [],
-      "file": "town/builds/building-35-523-297.json"
+      "file": "town/builds/building-37-523-297.json"
     },
     {
       "id": "subway-transit-destinations",
@@ -7484,8 +7660,8 @@
       "bounds": {
         "xMin": -188,
         "xMax": -160,
-        "yMin": 63,
-        "yMax": 81,
+        "yMin": 62,
+        "yMax": 78,
         "zMin": 20,
         "zMax": 73
       },
@@ -7523,12 +7699,12 @@
           44
         ]
       ],
-      "brickCount": 1939,
+      "brickCount": 2022,
       "topColors": [
         "Dark Red",
         "Reddish Brown",
-        "Bright Green",
         "Light Bluish Gray",
+        "Bright Green",
         "Trans-Yellow"
       ],
       "signs": [
@@ -7542,8 +7718,8 @@
       "file": "town/builds/subway-transit-destinations.json"
     },
     {
-      "id": "building-37-534-156",
-      "name": "Building #37 (-534, -156)",
+      "id": "building-39-534-156",
+      "name": "Building #39 (-534, -156)",
       "bounds": {
         "xMin": -545,
         "xMax": -523,
@@ -7595,11 +7771,11 @@
         "Trans-Clear"
       ],
       "signs": [],
-      "file": "town/builds/building-37-534-156.json"
+      "file": "town/builds/building-39-534-156.json"
     },
     {
-      "id": "building-38-182-418",
-      "name": "Building #38 (182, 418)",
+      "id": "building-40-182-418",
+      "name": "Building #40 (182, 418)",
       "bounds": {
         "xMin": 167,
         "xMax": 198,
@@ -7643,7 +7819,7 @@
         "Tan"
       ],
       "signs": [],
-      "file": "town/builds/building-38-182-418.json"
+      "file": "town/builds/building-40-182-418.json"
     },
     {
       "id": "santa-s-workshop",
@@ -7804,8 +7980,8 @@
       "file": "town/builds/potion-of-strength.json"
     },
     {
-      "id": "building-41-292-330",
-      "name": "Building #41 (-292, -330)",
+      "id": "building-43-292-330",
+      "name": "Building #43 (-292, -330)",
       "bounds": {
         "xMin": -302,
         "xMax": -281,
@@ -7877,11 +8053,11 @@
         "Medium Nougat"
       ],
       "signs": [],
-      "file": "town/builds/building-41-292-330.json"
+      "file": "town/builds/building-43-292-330.json"
     },
     {
-      "id": "building-42-139-400",
-      "name": "Building #42 (139, 400)",
+      "id": "building-44-139-400",
+      "name": "Building #44 (139, 400)",
       "bounds": {
         "xMin": 130,
         "xMax": 148,
@@ -7929,11 +8105,11 @@
         "Reddish Brown"
       ],
       "signs": [],
-      "file": "town/builds/building-42-139-400.json"
+      "file": "town/builds/building-44-139-400.json"
     },
     {
-      "id": "building-43-157-54",
-      "name": "Building #43 (-157, 54)",
+      "id": "building-45-157-54",
+      "name": "Building #45 (-157, 54)",
       "bounds": {
         "xMin": -169,
         "xMax": -144,
@@ -8005,11 +8181,11 @@
         "Trans-Clear"
       ],
       "signs": [],
-      "file": "town/builds/building-43-157-54.json"
+      "file": "town/builds/building-45-157-54.json"
     },
     {
-      "id": "building-44-228-30",
-      "name": "Building #44 (-228, 30)",
+      "id": "building-46-228-30",
+      "name": "Building #46 (-228, 30)",
       "bounds": {
         "xMin": -233,
         "xMax": -222,
@@ -8065,7 +8241,7 @@
         "Trans-Clear"
       ],
       "signs": [],
-      "file": "town/builds/building-44-228-30.json"
+      "file": "town/builds/building-46-228-30.json"
     },
     {
       "id": "world-spawn-temple-meads",
@@ -8119,8 +8295,8 @@
       "file": "town/builds/world-spawn-temple-meads.json"
     },
     {
-      "id": "building-46-566-395",
-      "name": "Building #46 (566, 395)",
+      "id": "building-48-566-395",
+      "name": "Building #48 (566, 395)",
       "bounds": {
         "xMin": 557,
         "xMax": 575,
@@ -8164,7 +8340,7 @@
         "White"
       ],
       "signs": [],
-      "file": "town/builds/building-46-566-395.json"
+      "file": "town/builds/building-48-566-395.json"
     },
     {
       "id": "backstage",
@@ -8266,8 +8442,8 @@
       "file": "town/builds/backstage.json"
     },
     {
-      "id": "building-48-157-11",
-      "name": "Building #48 (-157, 11)",
+      "id": "building-50-157-11",
+      "name": "Building #50 (-157, 11)",
       "bounds": {
         "xMin": -162,
         "xMax": -152,
@@ -8311,11 +8487,11 @@
         "Trans-Light Blue"
       ],
       "signs": [],
-      "file": "town/builds/building-48-157-11.json"
+      "file": "town/builds/building-50-157-11.json"
     },
     {
-      "id": "building-49-505-631",
-      "name": "Building #49 (-505, 631)",
+      "id": "building-51-505-631",
+      "name": "Building #51 (-505, 631)",
       "bounds": {
         "xMin": -512,
         "xMax": -498,
@@ -8387,15 +8563,15 @@
         "Bright Green"
       ],
       "signs": [],
-      "file": "town/builds/building-49-505-631.json"
+      "file": "town/builds/building-51-505-631.json"
     },
     {
-      "id": "building-50-637-322",
-      "name": "Building #50 (637, 322)",
+      "id": "building-52-637-322",
+      "name": "Building #52 (637, 322)",
       "bounds": {
         "xMin": 629,
         "xMax": 646,
-        "yMin": 77,
+        "yMin": 79,
         "yMax": 110,
         "zMin": 305,
         "zMax": 340
@@ -8442,18 +8618,18 @@
           331
         ]
       ],
-      "brickCount": 675,
+      "brickCount": 673,
       "topColors": [
         "Tan",
         "Dark Red",
         "Light Bluish Gray"
       ],
       "signs": [],
-      "file": "town/builds/building-50-637-322.json"
+      "file": "town/builds/building-52-637-322.json"
     },
     {
-      "id": "building-51-333-159",
-      "name": "Building #51 (-333, 159)",
+      "id": "building-53-333-159",
+      "name": "Building #53 (-333, 159)",
       "bounds": {
         "xMin": -352,
         "xMax": -314,
@@ -8509,11 +8685,11 @@
         "Trans-Yellow"
       ],
       "signs": [],
-      "file": "town/builds/building-51-333-159.json"
+      "file": "town/builds/building-53-333-159.json"
     },
     {
-      "id": "building-52-130-68",
-      "name": "Building #52 (-130, 68)",
+      "id": "building-54-130-68",
+      "name": "Building #54 (-130, 68)",
       "bounds": {
         "xMin": -158,
         "xMax": -102,
@@ -8565,11 +8741,11 @@
         "Trans-Yellow"
       ],
       "signs": [],
-      "file": "town/builds/building-52-130-68.json"
+      "file": "town/builds/building-54-130-68.json"
     },
     {
-      "id": "building-53-1448-167",
-      "name": "Building #53 (-1448, 167)",
+      "id": "building-55-1448-167",
+      "name": "Building #55 (-1448, 167)",
       "bounds": {
         "xMin": -1460,
         "xMax": -1435,
@@ -8637,15 +8813,15 @@
         "Yellow"
       ],
       "signs": [],
-      "file": "town/builds/building-53-1448-167.json"
+      "file": "town/builds/building-55-1448-167.json"
     },
     {
-      "id": "building-54-481-372",
-      "name": "Building #54 (-481, 372)",
+      "id": "building-56-481-372",
+      "name": "Building #56 (-481, 372)",
       "bounds": {
         "xMin": -486,
         "xMax": -476,
-        "yMin": 66,
+        "yMin": 67,
         "yMax": 113,
         "zMin": 367,
         "zMax": 377
@@ -8688,7 +8864,7 @@
           376
         ]
       ],
-      "brickCount": 810,
+      "brickCount": 772,
       "topColors": [
         "Black",
         "Light Bluish Gray",
@@ -8697,75 +8873,11 @@
         "Trans-Orange"
       ],
       "signs": [],
-      "file": "town/builds/building-54-481-372.json"
+      "file": "town/builds/building-56-481-372.json"
     },
     {
-      "id": "building-55-693-399",
-      "name": "Building #55 (693, 399)",
-      "bounds": {
-        "xMin": 682,
-        "xMax": 704,
-        "yMin": 68,
-        "yMax": 99,
-        "zMin": 386,
-        "zMax": 412
-      },
-      "center": {
-        "x": 693.0,
-        "z": 399.0
-      },
-      "polygon": [
-        [
-          683,
-          392
-        ],
-        [
-          686,
-          388
-        ],
-        [
-          687,
-          387
-        ],
-        [
-          689,
-          388
-        ],
-        [
-          703,
-          403
-        ],
-        [
-          703,
-          404
-        ],
-        [
-          701,
-          406
-        ],
-        [
-          691,
-          411
-        ],
-        [
-          683,
-          394
-        ]
-      ],
-      "brickCount": 1091,
-      "topColors": [
-        "Dark Red",
-        "Bright Blue",
-        "Tan",
-        "Bright Green",
-        "Reddish Brown"
-      ],
-      "signs": [],
-      "file": "town/builds/building-55-693-399.json"
-    },
-    {
-      "id": "building-56-608-188",
-      "name": "Building #56 (-608, -188)",
+      "id": "building-57-608-188",
+      "name": "Building #57 (-608, -188)",
       "bounds": {
         "xMin": -623,
         "xMax": -592,
@@ -8813,7 +8925,7 @@
         "Trans-Yellow"
       ],
       "signs": [],
-      "file": "town/builds/building-56-608-188.json"
+      "file": "town/builds/building-57-608-188.json"
     },
     {
       "id": "alex-woz-ere",
@@ -8917,8 +9029,8 @@
       "file": "town/builds/alex-woz-ere.json"
     },
     {
-      "id": "building-58-227-53",
-      "name": "Building #58 (-227, 53)",
+      "id": "building-59-227-53",
+      "name": "Building #59 (-227, 53)",
       "bounds": {
         "xMin": -232,
         "xMax": -222,
@@ -8970,7 +9082,7 @@
         "Trans-Yellow"
       ],
       "signs": [],
-      "file": "town/builds/building-58-227-53.json"
+      "file": "town/builds/building-59-227-53.json"
     },
     {
       "id": "here-lies-mr-ed-rip-i-was-mr-ed",
@@ -9117,8 +9229,8 @@
       "file": "town/builds/criggleton-community-farm.json"
     },
     {
-      "id": "building-61-139-10",
-      "name": "Building #61 (-139, 10)",
+      "id": "building-62-139-10",
+      "name": "Building #62 (-139, 10)",
       "bounds": {
         "xMin": -143,
         "xMax": -134,
@@ -9166,11 +9278,11 @@
         "Bright Green"
       ],
       "signs": [],
-      "file": "town/builds/building-61-139-10.json"
+      "file": "town/builds/building-62-139-10.json"
     },
     {
-      "id": "building-62-607-71",
-      "name": "Building #62 (607, 71)",
+      "id": "building-63-607-71",
+      "name": "Building #63 (607, 71)",
       "bounds": {
         "xMin": 603,
         "xMax": 611,
@@ -9210,7 +9322,7 @@
         "Trans-Light Blue"
       ],
       "signs": [],
-      "file": "town/builds/building-62-607-71.json"
+      "file": "town/builds/building-63-607-71.json"
     },
     {
       "id": "to-ground",
@@ -9305,8 +9417,8 @@
       "file": "town/builds/to-ground.json"
     },
     {
-      "id": "building-64-610-221",
-      "name": "Building #64 (-610, -221)",
+      "id": "building-65-610-221",
+      "name": "Building #65 (-610, -221)",
       "bounds": {
         "xMin": -623,
         "xMax": -596,
@@ -9354,16 +9466,16 @@
         "White"
       ],
       "signs": [],
-      "file": "town/builds/building-64-610-221.json"
+      "file": "town/builds/building-65-610-221.json"
     },
     {
-      "id": "building-65-669-46",
-      "name": "Building #65 (669, 46)",
+      "id": "building-66-669-46",
+      "name": "Building #66 (669, 46)",
       "bounds": {
         "xMin": 659,
         "xMax": 679,
-        "yMin": 62,
-        "yMax": 123,
+        "yMin": 61,
+        "yMax": 77,
         "zMin": 39,
         "zMax": 53
       },
@@ -9385,16 +9497,16 @@
           52
         ]
       ],
-      "brickCount": 1938,
+      "brickCount": 988,
       "topColors": [
-        "Dark Bluish Gray",
-        "Dark Red",
         "Reddish Brown",
         "Light Bluish Gray",
-        "Black"
+        "Dark Red",
+        "Bright Green",
+        "Dark Bluish Gray"
       ],
       "signs": [],
-      "file": "town/builds/building-65-669-46.json"
+      "file": "town/builds/building-66-669-46.json"
     },
     {
       "id": "craig-s-wheat-farm",
@@ -9466,8 +9578,8 @@
       "file": "town/builds/craig-s-wheat-farm.json"
     },
     {
-      "id": "building-67-678-74",
-      "name": "Building #67 (-678, 74)",
+      "id": "building-68-678-74",
+      "name": "Building #68 (-678, 74)",
       "bounds": {
         "xMin": -679,
         "xMax": -677,
@@ -9497,11 +9609,11 @@
         "Reddish Brown"
       ],
       "signs": [],
-      "file": "town/builds/building-67-678-74.json"
+      "file": "town/builds/building-68-678-74.json"
     },
     {
-      "id": "building-68-622-74",
-      "name": "Building #68 (-622, 74)",
+      "id": "building-69-622-74",
+      "name": "Building #69 (-622, 74)",
       "bounds": {
         "xMin": -623,
         "xMax": -621,
@@ -9530,7 +9642,7 @@
         "Trans-Light Blue"
       ],
       "signs": [],
-      "file": "town/builds/building-68-622-74.json"
+      "file": "town/builds/building-69-622-74.json"
     },
     {
       "id": "paper-farm-do-not-leave-on-if-not-nearby",
@@ -9539,7 +9651,7 @@
         "xMin": -361,
         "xMax": -311,
         "yMin": 61,
-        "yMax": 123,
+        "yMax": 66,
         "zMin": 136,
         "zMax": 188
       },
@@ -9565,13 +9677,13 @@
           187
         ]
       ],
-      "brickCount": 1288,
+      "brickCount": 785,
       "topColors": [
         "Trans-Clear",
         "White",
-        "Light Bluish Gray",
         "Reddish Brown",
-        "Trans-Yellow"
+        "Light Bluish Gray",
+        "Trans-Orange"
       ],
       "signs": [
         {
@@ -9584,80 +9696,12 @@
       "file": "town/builds/paper-farm-do-not-leave-on-if-not-nearby.json"
     },
     {
-      "id": "building-70-1513-176",
-      "name": "Building #70 (-1513, 176)",
-      "bounds": {
-        "xMin": -1521,
-        "xMax": -1504,
-        "yMin": 80,
-        "yMax": 119,
-        "zMin": 169,
-        "zMax": 183
-      },
-      "center": {
-        "x": -1512.5,
-        "z": 176.0
-      },
-      "polygon": [
-        [
-          -1520,
-          175
-        ],
-        [
-          -1511,
-          170
-        ],
-        [
-          -1507,
-          171
-        ],
-        [
-          -1505,
-          173
-        ],
-        [
-          -1505,
-          176
-        ],
-        [
-          -1513,
-          181
-        ],
-        [
-          -1515,
-          182
-        ],
-        [
-          -1518,
-          182
-        ],
-        [
-          -1519,
-          181
-        ],
-        [
-          -1520,
-          178
-        ]
-      ],
-      "brickCount": 1114,
-      "topColors": [
-        "Bright Red",
-        "White",
-        "Black",
-        "Light Bluish Gray",
-        "Trans-Yellow"
-      ],
-      "signs": [],
-      "file": "town/builds/building-70-1513-176.json"
-    },
-    {
       "id": "zoo-lane",
       "name": "ZOO LANE",
       "bounds": {
         "xMin": 544,
         "xMax": 554,
-        "yMin": 64,
+        "yMin": 65,
         "yMax": 75,
         "zMin": 351,
         "zMax": 362
@@ -9688,7 +9732,7 @@
           361
         ]
       ],
-      "brickCount": 221,
+      "brickCount": 194,
       "topColors": [
         "Reddish Brown",
         "Dark Red",
@@ -9833,7 +9877,7 @@
         "xMin": 613,
         "xMax": 646,
         "yMin": 63,
-        "yMax": 77,
+        "yMax": 76,
         "zMin": 59,
         "zMax": 66
       },
@@ -10303,7 +10347,7 @@
         "xMin": -497,
         "xMax": -483,
         "yMin": 66,
-        "yMax": 109,
+        "yMax": 103,
         "zMin": 369,
         "zMax": 372
       },
@@ -10325,13 +10369,12 @@
           371
         ]
       ],
-      "brickCount": 391,
+      "brickCount": 383,
       "topColors": [
         "Light Bluish Gray",
         "Black",
         "Trans-Yellow",
-        "Trans-Orange",
-        "Dark Bluish Gray"
+        "Trans-Orange"
       ],
       "signs": [],
       "file": "town/builds/building-83-490-370.json"
@@ -11144,8 +11187,8 @@
       "bounds": {
         "xMin": -524,
         "xMax": -517,
-        "yMin": 61,
-        "yMax": 77,
+        "yMin": 62,
+        "yMax": 71,
         "zMin": -164,
         "zMax": -148
       },
@@ -11187,13 +11230,13 @@
           -151
         ]
       ],
-      "brickCount": 237,
+      "brickCount": 202,
       "topColors": [
         "Dark Red",
         "Tan",
         "Reddish Brown",
-        "Trans-Light Blue",
-        "Bright Green"
+        "Bright Green",
+        "Trans-Clear"
       ],
       "signs": [],
       "file": "town/builds/building-100-521-156.json"
@@ -11205,7 +11248,7 @@
         "xMin": -151,
         "xMax": -144,
         "yMin": 61,
-        "yMax": 70,
+        "yMax": 69,
         "zMin": -2,
         "zMax": 8
       },
@@ -11444,7 +11487,7 @@
         "xMin": -1575,
         "xMax": -1554,
         "yMin": 63,
-        "yMax": 74,
+        "yMax": 70,
         "zMin": 257,
         "zMax": 271
       },
@@ -11470,7 +11513,7 @@
           270
         ]
       ],
-      "brickCount": 280,
+      "brickCount": 220,
       "topColors": [
         "White",
         "Trans-Light Blue",
@@ -11488,7 +11531,7 @@
         "xMin": 112,
         "xMax": 123,
         "yMin": 61,
-        "yMax": 69,
+        "yMax": 68,
         "zMin": 418,
         "zMax": 425
       },
@@ -11688,7 +11731,7 @@
         "xMin": -515,
         "xMax": -512,
         "yMin": 66,
-        "yMax": 109,
+        "yMax": 101,
         "zMin": 410,
         "zMax": 415
       },
@@ -11714,12 +11757,11 @@
           412
         ]
       ],
-      "brickCount": 204,
+      "brickCount": 202,
       "topColors": [
         "Black",
         "Light Bluish Gray",
-        "Trans-Yellow",
-        "Dark Bluish Gray"
+        "Trans-Yellow"
       ],
       "signs": [],
       "file": "town/builds/building-111-514-412.json"
@@ -11936,8 +11978,96 @@
       "file": "town/builds/building-115-156-422.json"
     },
     {
-      "id": "building-116-533-557",
-      "name": "Building #116 (533, 557)",
+      "id": "building-116-2022-134",
+      "name": "Building #116 (-2022, 134)",
+      "bounds": {
+        "xMin": -2025,
+        "xMax": -2018,
+        "yMin": 62,
+        "yMax": 70,
+        "zMin": 131,
+        "zMax": 138
+      },
+      "center": {
+        "x": -2021.5,
+        "z": 134.5
+      },
+      "polygon": [
+        [
+          -2024,
+          132
+        ],
+        [
+          -2019,
+          132
+        ],
+        [
+          -2019,
+          137
+        ],
+        [
+          -2024,
+          137
+        ]
+      ],
+      "brickCount": 85,
+      "topColors": [
+        "Dark Brown",
+        "Bright Green",
+        "White",
+        "Reddish Brown",
+        "Trans-Yellow"
+      ],
+      "signs": [],
+      "file": "town/builds/building-116-2022-134.json"
+    },
+    {
+      "id": "building-117-2009-186",
+      "name": "Building #117 (-2009, 186)",
+      "bounds": {
+        "xMin": -2012,
+        "xMax": -2005,
+        "yMin": 64,
+        "yMax": 72,
+        "zMin": 183,
+        "zMax": 190
+      },
+      "center": {
+        "x": -2008.5,
+        "z": 186.5
+      },
+      "polygon": [
+        [
+          -2011,
+          184
+        ],
+        [
+          -2006,
+          184
+        ],
+        [
+          -2006,
+          189
+        ],
+        [
+          -2011,
+          189
+        ]
+      ],
+      "brickCount": 96,
+      "topColors": [
+        "Dark Brown",
+        "White",
+        "Reddish Brown",
+        "Bright Green",
+        "Trans-Yellow"
+      ],
+      "signs": [],
+      "file": "town/builds/building-117-2009-186.json"
+    },
+    {
+      "id": "building-118-533-557",
+      "name": "Building #118 (533, 557)",
       "bounds": {
         "xMin": 530,
         "xMax": 536,
@@ -11981,95 +12111,7 @@
         "Trans-Clear"
       ],
       "signs": [],
-      "file": "town/builds/building-116-533-557.json"
-    },
-    {
-      "id": "building-117-2022-134",
-      "name": "Building #117 (-2022, 134)",
-      "bounds": {
-        "xMin": -2025,
-        "xMax": -2018,
-        "yMin": 62,
-        "yMax": 70,
-        "zMin": 131,
-        "zMax": 138
-      },
-      "center": {
-        "x": -2021.5,
-        "z": 134.5
-      },
-      "polygon": [
-        [
-          -2024,
-          132
-        ],
-        [
-          -2019,
-          132
-        ],
-        [
-          -2019,
-          137
-        ],
-        [
-          -2024,
-          137
-        ]
-      ],
-      "brickCount": 85,
-      "topColors": [
-        "Dark Brown",
-        "Bright Green",
-        "White",
-        "Reddish Brown",
-        "Trans-Yellow"
-      ],
-      "signs": [],
-      "file": "town/builds/building-117-2022-134.json"
-    },
-    {
-      "id": "building-118-2009-186",
-      "name": "Building #118 (-2009, 186)",
-      "bounds": {
-        "xMin": -2012,
-        "xMax": -2005,
-        "yMin": 64,
-        "yMax": 72,
-        "zMin": 183,
-        "zMax": 190
-      },
-      "center": {
-        "x": -2008.5,
-        "z": 186.5
-      },
-      "polygon": [
-        [
-          -2011,
-          184
-        ],
-        [
-          -2006,
-          184
-        ],
-        [
-          -2006,
-          189
-        ],
-        [
-          -2011,
-          189
-        ]
-      ],
-      "brickCount": 96,
-      "topColors": [
-        "Dark Brown",
-        "White",
-        "Reddish Brown",
-        "Bright Green",
-        "Trans-Yellow"
-      ],
-      "signs": [],
-      "file": "town/builds/building-118-2009-186.json"
+      "file": "town/builds/building-118-533-557.json"
     },
     {
       "id": "building-119-497-114",
@@ -12549,7 +12591,7 @@
         "xMin": -469,
         "xMax": -466,
         "yMin": 66,
-        "yMax": 109,
+        "yMax": 101,
         "zMin": 384,
         "zMax": 388
       },
@@ -12575,7 +12617,7 @@
           386
         ]
       ],
-      "brickCount": 175,
+      "brickCount": 173,
       "topColors": [
         "Black",
         "Light Bluish Gray",
@@ -12591,7 +12633,7 @@
         "xMin": -469,
         "xMax": -466,
         "yMin": 66,
-        "yMax": 109,
+        "yMax": 101,
         "zMin": 412,
         "zMax": 416
       },
@@ -12617,7 +12659,7 @@
           415
         ]
       ],
-      "brickCount": 149,
+      "brickCount": 147,
       "topColors": [
         "Black",
         "Light Bluish Gray",
@@ -12724,7 +12766,7 @@
       "bounds": {
         "xMin": 680,
         "xMax": 686,
-        "yMin": 78,
+        "yMin": 79,
         "yMax": 92,
         "zMin": 85,
         "zMax": 96
@@ -12759,13 +12801,13 @@
           93
         ]
       ],
-      "brickCount": 173,
+      "brickCount": 168,
       "topColors": [
         "Dark Red",
         "Light Bluish Gray",
-        "Reddish Brown",
         "Bright Green",
-        "Dark Bluish Gray"
+        "Dark Bluish Gray",
+        "Reddish Brown"
       ],
       "signs": [],
       "file": "town/builds/building-132-683-90.json"
@@ -13339,7 +13381,7 @@
         "xMin": -511,
         "xMax": -508,
         "yMin": 66,
-        "yMax": 110,
+        "yMax": 101,
         "zMin": 416,
         "zMax": 419
       },
@@ -13361,7 +13403,7 @@
           418
         ]
       ],
-      "brickCount": 145,
+      "brickCount": 142,
       "topColors": [
         "Black",
         "Light Bluish Gray",
@@ -13377,7 +13419,7 @@
         "xMin": -473,
         "xMax": -470,
         "yMin": 66,
-        "yMax": 110,
+        "yMax": 101,
         "zMin": 417,
         "zMax": 420
       },
@@ -13399,7 +13441,7 @@
           419
         ]
       ],
-      "brickCount": 147,
+      "brickCount": 144,
       "topColors": [
         "Black",
         "Light Bluish Gray",
@@ -13705,60 +13747,8 @@
       "file": "town/builds/evans-bros-nommy-noms.json"
     },
     {
-      "id": "building-153-683-384",
-      "name": "Building #153 (683, 384)",
-      "bounds": {
-        "xMin": 681,
-        "xMax": 686,
-        "yMin": 68,
-        "yMax": 86,
-        "zMin": 382,
-        "zMax": 387
-      },
-      "center": {
-        "x": 683.5,
-        "z": 384.5
-      },
-      "polygon": [
-        [
-          682,
-          384
-        ],
-        [
-          683,
-          383
-        ],
-        [
-          684,
-          383
-        ],
-        [
-          685,
-          384
-        ],
-        [
-          685,
-          385
-        ],
-        [
-          684,
-          386
-        ]
-      ],
-      "brickCount": 161,
-      "topColors": [
-        "Dark Red",
-        "Black",
-        "Bright Green",
-        "Bright Blue",
-        "Dark Brown"
-      ],
-      "signs": [],
-      "file": "town/builds/building-153-683-384.json"
-    },
-    {
-      "id": "building-154-767-204",
-      "name": "Building #154 (-767, -204)",
+      "id": "building-153-767-204",
+      "name": "Building #153 (-767, -204)",
       "bounds": {
         "xMin": -769,
         "xMax": -764,
@@ -13789,11 +13779,11 @@
         "Trans-Yellow"
       ],
       "signs": [],
-      "file": "town/builds/building-154-767-204.json"
+      "file": "town/builds/building-153-767-204.json"
     },
     {
-      "id": "building-155-515-409",
-      "name": "Building #155 (-515, 409)",
+      "id": "building-154-515-409",
+      "name": "Building #154 (-515, 409)",
       "bounds": {
         "xMin": -516,
         "xMax": -514,
@@ -13823,11 +13813,11 @@
         "Trans-Orange"
       ],
       "signs": [],
-      "file": "town/builds/building-155-515-409.json"
+      "file": "town/builds/building-154-515-409.json"
     },
     {
-      "id": "building-156-504-423",
-      "name": "Building #156 (-504, 423)",
+      "id": "building-155-504-423",
+      "name": "Building #155 (-504, 423)",
       "bounds": {
         "xMin": -505,
         "xMax": -502,
@@ -13857,11 +13847,11 @@
         "Trans-Yellow"
       ],
       "signs": [],
-      "file": "town/builds/building-156-504-423.json"
+      "file": "town/builds/building-155-504-423.json"
     },
     {
-      "id": "building-157-502-424",
-      "name": "Building #157 (-502, 424)",
+      "id": "building-156-502-424",
+      "name": "Building #156 (-502, 424)",
       "bounds": {
         "xMin": -503,
         "xMax": -500,
@@ -13890,11 +13880,11 @@
         "Light Bluish Gray"
       ],
       "signs": [],
-      "file": "town/builds/building-157-502-424.json"
+      "file": "town/builds/building-156-502-424.json"
     },
     {
-      "id": "building-158-500-425",
-      "name": "Building #158 (-500, 425)",
+      "id": "building-157-500-425",
+      "name": "Building #157 (-500, 425)",
       "bounds": {
         "xMin": -501,
         "xMax": -498,
@@ -13924,11 +13914,11 @@
         "Trans-Yellow"
       ],
       "signs": [],
-      "file": "town/builds/building-158-500-425.json"
+      "file": "town/builds/building-157-500-425.json"
     },
     {
-      "id": "building-159-466-388",
-      "name": "Building #159 (-466, 388)",
+      "id": "building-158-466-388",
+      "name": "Building #158 (-466, 388)",
       "bounds": {
         "xMin": -467,
         "xMax": -465,
@@ -13958,11 +13948,11 @@
         "Trans-Yellow"
       ],
       "signs": [],
-      "file": "town/builds/building-159-466-388.json"
+      "file": "town/builds/building-158-466-388.json"
     },
     {
-      "id": "building-160-466-411",
-      "name": "Building #160 (-466, 411)",
+      "id": "building-159-466-411",
+      "name": "Building #159 (-466, 411)",
       "bounds": {
         "xMin": -467,
         "xMax": -465,
@@ -13991,11 +13981,11 @@
         "Light Bluish Gray"
       ],
       "signs": [],
-      "file": "town/builds/building-160-466-411.json"
+      "file": "town/builds/building-159-466-411.json"
     },
     {
-      "id": "building-161-465-390",
-      "name": "Building #161 (-465, 390)",
+      "id": "building-160-465-390",
+      "name": "Building #160 (-465, 390)",
       "bounds": {
         "xMin": -466,
         "xMax": -464,
@@ -14025,11 +14015,11 @@
         "Trans-Yellow"
       ],
       "signs": [],
-      "file": "town/builds/building-161-465-390.json"
+      "file": "town/builds/building-160-465-390.json"
     },
     {
-      "id": "building-162-465-409",
-      "name": "Building #162 (-465, 409)",
+      "id": "building-161-465-409",
+      "name": "Building #161 (-465, 409)",
       "bounds": {
         "xMin": -466,
         "xMax": -464,
@@ -14058,11 +14048,11 @@
         "Light Bluish Gray"
       ],
       "signs": [],
-      "file": "town/builds/building-162-465-409.json"
+      "file": "town/builds/building-161-465-409.json"
     },
     {
-      "id": "building-163-1499-200",
-      "name": "Building #163 (-1499, 200)",
+      "id": "building-162-1499-200",
+      "name": "Building #162 (-1499, 200)",
       "bounds": {
         "xMin": -1504,
         "xMax": -1494,
@@ -14102,11 +14092,11 @@
         "Bright Green"
       ],
       "signs": [],
-      "file": "town/builds/building-163-1499-200.json"
+      "file": "town/builds/building-162-1499-200.json"
     },
     {
-      "id": "building-164-492-58",
-      "name": "Building #164 (-492, 58)",
+      "id": "building-163-492-58",
+      "name": "Building #163 (-492, 58)",
       "bounds": {
         "xMin": -493,
         "xMax": -491,
@@ -14133,11 +14123,11 @@
         "Light Bluish Gray"
       ],
       "signs": [],
-      "file": "town/builds/building-164-492-58.json"
+      "file": "town/builds/building-163-492-58.json"
     },
     {
-      "id": "building-165-471-402",
-      "name": "Building #165 (-471, 402)",
+      "id": "building-164-471-402",
+      "name": "Building #164 (-471, 402)",
       "bounds": {
         "xMin": -472,
         "xMax": -470,
@@ -14166,11 +14156,11 @@
         "Dark Bluish Gray"
       ],
       "signs": [],
-      "file": "town/builds/building-165-471-402.json"
+      "file": "town/builds/building-164-471-402.json"
     },
     {
-      "id": "building-166-547-538",
-      "name": "Building #166 (547, 538)",
+      "id": "building-165-547-538",
+      "name": "Building #165 (547, 538)",
       "bounds": {
         "xMin": 544,
         "xMax": 550,
@@ -14222,11 +14212,11 @@
         "Trans-Clear"
       ],
       "signs": [],
-      "file": "town/builds/building-166-547-538.json"
+      "file": "town/builds/building-165-547-538.json"
     },
     {
-      "id": "building-167-1538-231",
-      "name": "Building #167 (-1538, 231)",
+      "id": "building-166-1538-231",
+      "name": "Building #166 (-1538, 231)",
       "bounds": {
         "xMin": -1539,
         "xMax": -1536,
@@ -14262,7 +14252,7 @@
         "Tan"
       ],
       "signs": [],
-      "file": "town/builds/building-167-1538-231.json"
+      "file": "town/builds/building-166-1538-231.json"
     },
     {
       "id": "to-slateport-and-iron-farm",
@@ -14270,7 +14260,7 @@
       "bounds": {
         "xMin": -488,
         "xMax": -486,
-        "yMin": 61,
+        "yMin": 62,
         "yMax": 116,
         "zMin": 57,
         "zMax": 59
@@ -14285,7 +14275,7 @@
           58
         ]
       ],
-      "brickCount": 69,
+      "brickCount": 64,
       "topColors": [
         "Dark Bluish Gray",
         "Trans-Light Blue",
@@ -14304,8 +14294,8 @@
       "file": "town/builds/to-slateport-and-iron-farm.json"
     },
     {
-      "id": "building-169-542-478",
-      "name": "Building #169 (542, 478)",
+      "id": "building-168-542-478",
+      "name": "Building #168 (542, 478)",
       "bounds": {
         "xMin": 539,
         "xMax": 545,
@@ -14353,11 +14343,11 @@
         "Trans-Yellow"
       ],
       "signs": [],
-      "file": "town/builds/building-169-542-478.json"
+      "file": "town/builds/building-168-542-478.json"
     },
     {
-      "id": "building-170-692-129",
-      "name": "Building #170 (692, 129)",
+      "id": "building-169-692-129",
+      "name": "Building #169 (692, 129)",
       "bounds": {
         "xMin": 685,
         "xMax": 699,
@@ -14388,7 +14378,7 @@
         "Bright Green"
       ],
       "signs": [],
-      "file": "town/builds/building-170-692-129.json"
+      "file": "town/builds/building-169-692-129.json"
     },
     {
       "id": "64-zoo-lane-world-spawn",
@@ -14458,8 +14448,8 @@
       "file": "town/builds/64-zoo-lane-world-spawn.json"
     },
     {
-      "id": "building-172-310-384",
-      "name": "Building #172 (-310, -384)",
+      "id": "building-171-310-384",
+      "name": "Building #171 (-310, -384)",
       "bounds": {
         "xMin": -319,
         "xMax": -301,
@@ -14491,11 +14481,11 @@
         "Light Bluish Gray"
       ],
       "signs": [],
-      "file": "town/builds/building-172-310-384.json"
+      "file": "town/builds/building-171-310-384.json"
     },
     {
-      "id": "building-173-336-174",
-      "name": "Building #173 (-336, 174)",
+      "id": "building-172-336-174",
+      "name": "Building #172 (-336, 174)",
       "bounds": {
         "xMin": -338,
         "xMax": -333,
@@ -14534,7 +14524,7 @@
         "Reddish Brown"
       ],
       "signs": [],
-      "file": "town/builds/building-173-336-174.json"
+      "file": "town/builds/building-172-336-174.json"
     },
     {
       "id": "leave-outer-grass-blocks-else-it-won-t-work",
@@ -14598,8 +14588,8 @@
       "file": "town/builds/leave-outer-grass-blocks-else-it-won-t-work.json"
     },
     {
-      "id": "building-175-779-343",
-      "name": "Building #175 (779, 343)",
+      "id": "building-174-779-343",
+      "name": "Building #174 (779, 343)",
       "bounds": {
         "xMin": 775,
         "xMax": 784,
@@ -14651,11 +14641,11 @@
         "Trans-Yellow"
       ],
       "signs": [],
-      "file": "town/builds/building-175-779-343.json"
+      "file": "town/builds/building-174-779-343.json"
     },
     {
-      "id": "building-176-336-162",
-      "name": "Building #176 (-336, 162)",
+      "id": "building-175-336-162",
+      "name": "Building #175 (-336, 162)",
       "bounds": {
         "xMin": -339,
         "xMax": -333,
@@ -14693,11 +14683,11 @@
         "Reddish Brown"
       ],
       "signs": [],
-      "file": "town/builds/building-176-336-162.json"
+      "file": "town/builds/building-175-336-162.json"
     },
     {
-      "id": "building-177-201-17",
-      "name": "Building #177 (-201, 17)",
+      "id": "building-176-201-17",
+      "name": "Building #176 (-201, 17)",
       "bounds": {
         "xMin": -204,
         "xMax": -197,
@@ -14745,16 +14735,16 @@
         "Bright Green"
       ],
       "signs": [],
-      "file": "town/builds/building-177-201-17.json"
+      "file": "town/builds/building-176-201-17.json"
     },
     {
-      "id": "building-178-164-48",
-      "name": "Building #178 (-164, 48)",
+      "id": "building-177-164-48",
+      "name": "Building #177 (-164, 48)",
       "bounds": {
         "xMin": -167,
         "xMax": -160,
         "yMin": 67,
-        "yMax": 78,
+        "yMax": 77,
         "zMin": 47,
         "zMax": 49
       },
@@ -14781,16 +14771,16 @@
         "Medium Nougat"
       ],
       "signs": [],
-      "file": "town/builds/building-178-164-48.json"
+      "file": "town/builds/building-177-164-48.json"
     },
     {
-      "id": "building-179-164-61",
-      "name": "Building #179 (-164, 61)",
+      "id": "building-178-164-61",
+      "name": "Building #178 (-164, 61)",
       "bounds": {
         "xMin": -167,
         "xMax": -160,
         "yMin": 67,
-        "yMax": 78,
+        "yMax": 77,
         "zMin": 60,
         "zMax": 62
       },
@@ -14817,16 +14807,16 @@
         "Medium Nougat"
       ],
       "signs": [],
-      "file": "town/builds/building-179-164-61.json"
+      "file": "town/builds/building-178-164-61.json"
     },
     {
-      "id": "building-180-157-61",
-      "name": "Building #180 (-157, 61)",
+      "id": "building-179-157-61",
+      "name": "Building #179 (-157, 61)",
       "bounds": {
         "xMin": -160,
         "xMax": -153,
         "yMin": 67,
-        "yMax": 78,
+        "yMax": 77,
         "zMin": 60,
         "zMax": 62
       },
@@ -14853,16 +14843,16 @@
         "Medium Nougat"
       ],
       "signs": [],
-      "file": "town/builds/building-180-157-61.json"
+      "file": "town/builds/building-179-157-61.json"
     },
     {
-      "id": "building-181-150-48",
-      "name": "Building #181 (-150, 48)",
+      "id": "building-180-150-48",
+      "name": "Building #180 (-150, 48)",
       "bounds": {
         "xMin": -153,
         "xMax": -146,
         "yMin": 67,
-        "yMax": 78,
+        "yMax": 77,
         "zMin": 47,
         "zMax": 49
       },
@@ -14889,11 +14879,11 @@
         "Dark Green"
       ],
       "signs": [],
-      "file": "town/builds/building-181-150-48.json"
+      "file": "town/builds/building-180-150-48.json"
     },
     {
-      "id": "building-182-297-135",
-      "name": "Building #182 (-297, 135)",
+      "id": "building-181-297-135",
+      "name": "Building #181 (-297, 135)",
       "bounds": {
         "xMin": -299,
         "xMax": -294,
@@ -14937,11 +14927,11 @@
         "Reddish Brown"
       ],
       "signs": [],
-      "file": "town/builds/building-182-297-135.json"
+      "file": "town/builds/building-181-297-135.json"
     },
     {
-      "id": "building-183-297-139",
-      "name": "Building #183 (-297, 139)",
+      "id": "building-182-297-139",
+      "name": "Building #182 (-297, 139)",
       "bounds": {
         "xMin": -299,
         "xMax": -294,
@@ -14985,7 +14975,7 @@
         "Reddish Brown"
       ],
       "signs": [],
-      "file": "town/builds/building-183-297-139.json"
+      "file": "town/builds/building-182-297-139.json"
     },
     {
       "id": "leave-outer-grass-blocks-else-it-won-t-work-2",
@@ -15049,8 +15039,8 @@
       "file": "town/builds/leave-outer-grass-blocks-else-it-won-t-work-2.json"
     },
     {
-      "id": "building-185-282-135",
-      "name": "Building #185 (-282, 135)",
+      "id": "building-184-282-135",
+      "name": "Building #184 (-282, 135)",
       "bounds": {
         "xMin": -284,
         "xMax": -279,
@@ -15094,7 +15084,96 @@
         "Bright Green"
       ],
       "signs": [],
-      "file": "town/builds/building-185-282-135.json"
+      "file": "town/builds/building-184-282-135.json"
+    },
+    {
+      "id": "up-stream",
+      "name": "Up Stream",
+      "bounds": {
+        "xMin": -252,
+        "xMax": -248,
+        "yMin": 61,
+        "yMax": 133,
+        "zMin": 119,
+        "zMax": 126
+      },
+      "center": {
+        "x": -250.0,
+        "z": 122.5
+      },
+      "polygon": [
+        [
+          -251,
+          121
+        ],
+        [
+          -250,
+          120
+        ],
+        [
+          -249,
+          121
+        ],
+        [
+          -249,
+          124
+        ],
+        [
+          -250,
+          125
+        ],
+        [
+          -251,
+          124
+        ]
+      ],
+      "brickCount": 70,
+      "topColors": [
+        "Dark Brown",
+        "Dark Bluish Gray",
+        "Reddish Brown",
+        "Dark Red",
+        "Bright Red"
+      ],
+      "signs": [
+        {
+          "x": -254,
+          "y": 64,
+          "z": 126,
+          "text": "Up Stream"
+        },
+        {
+          "x": -254,
+          "y": 65,
+          "z": 126,
+          "text": "Up Stream"
+        },
+        {
+          "x": -254,
+          "y": 66,
+          "z": 126,
+          "text": "Up Stream"
+        },
+        {
+          "x": -254,
+          "y": 64,
+          "z": 127,
+          "text": "Down Stream GET OFF NOW! BURNY BURNY!"
+        },
+        {
+          "x": -254,
+          "y": 65,
+          "z": 127,
+          "text": "Down Stream You really need to get out"
+        },
+        {
+          "x": -254,
+          "y": 66,
+          "z": 127,
+          "text": "Down Stream Please exit"
+        }
+      ],
+      "file": "town/builds/up-stream.json"
     },
     {
       "id": "building-186-549-505",
@@ -15151,7 +15230,7 @@
         "xMin": -488,
         "xMax": -486,
         "yMin": 61,
-        "yMax": 108,
+        "yMax": 107,
         "zMin": 48,
         "zMax": 50
       },
@@ -15181,95 +15260,6 @@
         }
       ],
       "file": "town/builds/to-skulk-farm.json"
-    },
-    {
-      "id": "up-stream",
-      "name": "Up Stream",
-      "bounds": {
-        "xMin": -252,
-        "xMax": -248,
-        "yMin": 61,
-        "yMax": 71,
-        "zMin": 119,
-        "zMax": 126
-      },
-      "center": {
-        "x": -250.0,
-        "z": 122.5
-      },
-      "polygon": [
-        [
-          -251,
-          121
-        ],
-        [
-          -250,
-          120
-        ],
-        [
-          -249,
-          121
-        ],
-        [
-          -249,
-          124
-        ],
-        [
-          -250,
-          125
-        ],
-        [
-          -251,
-          124
-        ]
-      ],
-      "brickCount": 65,
-      "topColors": [
-        "Dark Brown",
-        "Dark Bluish Gray",
-        "Reddish Brown",
-        "Dark Red",
-        "Bright Red"
-      ],
-      "signs": [
-        {
-          "x": -254,
-          "y": 64,
-          "z": 126,
-          "text": "Up Stream"
-        },
-        {
-          "x": -254,
-          "y": 65,
-          "z": 126,
-          "text": "Up Stream"
-        },
-        {
-          "x": -254,
-          "y": 66,
-          "z": 126,
-          "text": "Up Stream"
-        },
-        {
-          "x": -254,
-          "y": 64,
-          "z": 127,
-          "text": "Down Stream GET OFF NOW! BURNY BURNY!"
-        },
-        {
-          "x": -254,
-          "y": 65,
-          "z": 127,
-          "text": "Down Stream You really need to get out"
-        },
-        {
-          "x": -254,
-          "y": 66,
-          "z": 127,
-          "text": "Down Stream Please exit"
-        }
-      ],
-      "file": "town/builds/up-stream.json"
     },
     {
       "id": "cartography-hut",
@@ -15323,8 +15313,8 @@
       "file": "town/builds/cartography-hut.json"
     },
     {
-      "id": "building-190-572-503",
-      "name": "Building #190 (572, 503)",
+      "id": "building-189-572-503",
+      "name": "Building #189 (572, 503)",
       "bounds": {
         "xMin": 569,
         "xMax": 575,
@@ -15364,11 +15354,11 @@
         "Trans-Clear"
       ],
       "signs": [],
-      "file": "town/builds/building-190-572-503.json"
+      "file": "town/builds/building-189-572-503.json"
     },
     {
-      "id": "building-191-1572-321",
-      "name": "Building #191 (-1572, 321)",
+      "id": "building-190-1572-321",
+      "name": "Building #190 (-1572, 321)",
       "bounds": {
         "xMin": -1575,
         "xMax": -1569,
@@ -15412,11 +15402,11 @@
         "Trans-Light Blue"
       ],
       "signs": [],
-      "file": "town/builds/building-191-1572-321.json"
+      "file": "town/builds/building-190-1572-321.json"
     },
     {
-      "id": "building-192-489-20",
-      "name": "Building #192 (-489, 20)",
+      "id": "building-191-489-20",
+      "name": "Building #191 (-489, 20)",
       "bounds": {
         "xMin": -490,
         "xMax": -488,
@@ -15443,11 +15433,11 @@
         "Yellow"
       ],
       "signs": [],
-      "file": "town/builds/building-192-489-20.json"
+      "file": "town/builds/building-191-489-20.json"
     },
     {
-      "id": "building-193-243-42",
-      "name": "Building #193 (-243, 42)",
+      "id": "building-192-243-42",
+      "name": "Building #192 (-243, 42)",
       "bounds": {
         "xMin": -245,
         "xMax": -241,
@@ -15487,11 +15477,11 @@
         "Trans-Light Blue"
       ],
       "signs": [],
-      "file": "town/builds/building-193-243-42.json"
+      "file": "town/builds/building-192-243-42.json"
     },
     {
-      "id": "building-194-127-65",
-      "name": "Building #194 (-127, 65)",
+      "id": "building-193-127-65",
+      "name": "Building #193 (-127, 65)",
       "bounds": {
         "xMin": -131,
         "xMax": -123,
@@ -15531,11 +15521,11 @@
         "Trans-Clear"
       ],
       "signs": [],
-      "file": "town/builds/building-194-127-65.json"
+      "file": "town/builds/building-193-127-65.json"
     },
     {
-      "id": "building-195-1455-185",
-      "name": "Building #195 (-1455, 185)",
+      "id": "building-194-1455-185",
+      "name": "Building #194 (-1455, 185)",
       "bounds": {
         "xMin": -1462,
         "xMax": -1447,
@@ -15567,7 +15557,7 @@
         "Reddish Brown"
       ],
       "signs": [],
-      "file": "town/builds/building-195-1455-185.json"
+      "file": "town/builds/building-194-1455-185.json"
     },
     {
       "id": "trash-bin-warning-items-not-recoverable",
@@ -15621,8 +15611,8 @@
       "file": "town/builds/trash-bin-warning-items-not-recoverable.json"
     },
     {
-      "id": "building-197-492-160",
-      "name": "Building #197 (492, 160)",
+      "id": "building-196-492-160",
+      "name": "Building #196 (492, 160)",
       "bounds": {
         "xMin": 490,
         "xMax": 495,
@@ -15670,11 +15660,11 @@
         "Tan"
       ],
       "signs": [],
-      "file": "town/builds/building-197-492-160.json"
+      "file": "town/builds/building-196-492-160.json"
     },
     {
-      "id": "building-198-494-72",
-      "name": "Building #198 (494, 72)",
+      "id": "building-197-494-72",
+      "name": "Building #197 (494, 72)",
       "bounds": {
         "xMin": 491,
         "xMax": 498,
@@ -15714,11 +15704,11 @@
         "Tan"
       ],
       "signs": [],
-      "file": "town/builds/building-198-494-72.json"
+      "file": "town/builds/building-197-494-72.json"
     },
     {
-      "id": "building-199-494-83",
-      "name": "Building #199 (494, 83)",
+      "id": "building-198-494-83",
+      "name": "Building #198 (494, 83)",
       "bounds": {
         "xMin": 491,
         "xMax": 498,
@@ -15766,11 +15756,11 @@
         "Tan"
       ],
       "signs": [],
-      "file": "town/builds/building-199-494-83.json"
+      "file": "town/builds/building-198-494-83.json"
     },
     {
-      "id": "building-200-547-488",
-      "name": "Building #200 (547, 488)",
+      "id": "building-199-547-488",
+      "name": "Building #199 (547, 488)",
       "bounds": {
         "xMin": 544,
         "xMax": 550,
@@ -15810,11 +15800,11 @@
         "Trans-Clear"
       ],
       "signs": [],
-      "file": "town/builds/building-200-547-488.json"
+      "file": "town/builds/building-199-547-488.json"
     },
     {
-      "id": "building-201-561-503",
-      "name": "Building #201 (561, 503)",
+      "id": "building-200-561-503",
+      "name": "Building #200 (561, 503)",
       "bounds": {
         "xMin": 558,
         "xMax": 564,
@@ -15854,16 +15844,16 @@
         "Trans-Clear"
       ],
       "signs": [],
-      "file": "town/builds/building-201-561-503.json"
+      "file": "town/builds/building-200-561-503.json"
     },
     {
-      "id": "building-202-1500-128",
-      "name": "Building #202 (-1500, 128)",
+      "id": "building-201-1500-128",
+      "name": "Building #201 (-1500, 128)",
       "bounds": {
         "xMin": -1507,
         "xMax": -1493,
         "yMin": 65,
-        "yMax": 72,
+        "yMax": 71,
         "zMin": 127,
         "zMax": 129
       },
@@ -15888,11 +15878,11 @@
         "Bright Green"
       ],
       "signs": [],
-      "file": "town/builds/building-202-1500-128.json"
+      "file": "town/builds/building-201-1500-128.json"
     },
     {
-      "id": "building-203-588-215",
-      "name": "Building #203 (-588, -215)",
+      "id": "building-202-588-215",
+      "name": "Building #202 (-588, -215)",
       "bounds": {
         "xMin": -589,
         "xMax": -586,
@@ -15924,11 +15914,11 @@
         "Reddish Brown"
       ],
       "signs": [],
-      "file": "town/builds/building-203-588-215.json"
+      "file": "town/builds/building-202-588-215.json"
     },
     {
-      "id": "building-204-588-193",
-      "name": "Building #204 (-588, -193)",
+      "id": "building-203-588-193",
+      "name": "Building #203 (-588, -193)",
       "bounds": {
         "xMin": -589,
         "xMax": -586,
@@ -15960,11 +15950,11 @@
         "Reddish Brown"
       ],
       "signs": [],
-      "file": "town/builds/building-204-588-193.json"
+      "file": "town/builds/building-203-588-193.json"
     },
     {
-      "id": "building-205-586-214",
-      "name": "Building #205 (-586, -214)",
+      "id": "building-204-586-214",
+      "name": "Building #204 (-586, -214)",
       "bounds": {
         "xMin": -587,
         "xMax": -584,
@@ -15996,11 +15986,11 @@
         "Reddish Brown"
       ],
       "signs": [],
-      "file": "town/builds/building-205-586-214.json"
+      "file": "town/builds/building-204-586-214.json"
     },
     {
-      "id": "building-206-586-194",
-      "name": "Building #206 (-586, -194)",
+      "id": "building-205-586-194",
+      "name": "Building #205 (-586, -194)",
       "bounds": {
         "xMin": -587,
         "xMax": -584,
@@ -16032,11 +16022,11 @@
         "Reddish Brown"
       ],
       "signs": [],
-      "file": "town/builds/building-206-586-194.json"
+      "file": "town/builds/building-205-586-194.json"
     },
     {
-      "id": "building-207-584-213",
-      "name": "Building #207 (-584, -213)",
+      "id": "building-206-584-213",
+      "name": "Building #206 (-584, -213)",
       "bounds": {
         "xMin": -585,
         "xMax": -582,
@@ -16068,11 +16058,11 @@
         "Reddish Brown"
       ],
       "signs": [],
-      "file": "town/builds/building-207-584-213.json"
+      "file": "town/builds/building-206-584-213.json"
     },
     {
-      "id": "building-208-551-479",
-      "name": "Building #208 (551, 479)",
+      "id": "building-207-551-479",
+      "name": "Building #207 (551, 479)",
       "bounds": {
         "xMin": 547,
         "xMax": 555,
@@ -16120,11 +16110,11 @@
         "Trans-Clear"
       ],
       "signs": [],
-      "file": "town/builds/building-208-551-479.json"
+      "file": "town/builds/building-207-551-479.json"
     },
     {
-      "id": "building-209-507-303",
-      "name": "Building #209 (-507, -303)",
+      "id": "building-208-507-303",
+      "name": "Building #208 (-507, -303)",
       "bounds": {
         "xMin": -509,
         "xMax": -504,
@@ -16164,11 +16154,11 @@
         "White"
       ],
       "signs": [],
-      "file": "town/builds/building-209-507-303.json"
+      "file": "town/builds/building-208-507-303.json"
     },
     {
-      "id": "building-210-525-487",
-      "name": "Building #210 (525, 487)",
+      "id": "building-209-525-487",
+      "name": "Building #209 (525, 487)",
       "bounds": {
         "xMin": 523,
         "xMax": 527,
@@ -16216,16 +16206,16 @@
         "Trans-Yellow"
       ],
       "signs": [],
-      "file": "town/builds/building-210-525-487.json"
+      "file": "town/builds/building-209-525-487.json"
     },
     {
-      "id": "building-211-798-353",
-      "name": "Building #211 (798, 353)",
+      "id": "building-210-798-353",
+      "name": "Building #210 (798, 353)",
       "bounds": {
         "xMin": 795,
         "xMax": 801,
         "yMin": 61,
-        "yMax": 77,
+        "yMax": 76,
         "zMin": 351,
         "zMax": 355
       },
@@ -16264,16 +16254,16 @@
         "Bright Green"
       ],
       "signs": [],
-      "file": "town/builds/building-211-798-353.json"
+      "file": "town/builds/building-210-798-353.json"
     },
     {
-      "id": "building-212-247-42",
-      "name": "Building #212 (-247, 42)",
+      "id": "building-211-247-42",
+      "name": "Building #211 (-247, 42)",
       "bounds": {
         "xMin": -249,
         "xMax": -245,
         "yMin": 62,
-        "yMax": 69,
+        "yMax": 68,
         "zMin": 39,
         "zMax": 45
       },
@@ -16308,11 +16298,11 @@
         "Reddish Brown"
       ],
       "signs": [],
-      "file": "town/builds/building-212-247-42.json"
+      "file": "town/builds/building-211-247-42.json"
     },
     {
-      "id": "building-213-228-160",
-      "name": "Building #213 (-228, 160)",
+      "id": "building-212-228-160",
+      "name": "Building #212 (-228, 160)",
       "bounds": {
         "xMin": -230,
         "xMax": -226,
@@ -16348,7 +16338,55 @@
         "Trans-Yellow"
       ],
       "signs": [],
-      "file": "town/builds/building-213-228-160.json"
+      "file": "town/builds/building-212-228-160.json"
+    },
+    {
+      "id": "building-213-1533-170",
+      "name": "Building #213 (-1533, 170)",
+      "bounds": {
+        "xMin": -1536,
+        "xMax": -1530,
+        "yMin": 70,
+        "yMax": 102,
+        "zMin": 168,
+        "zMax": 172
+      },
+      "center": {
+        "x": -1533.0,
+        "z": 170.0
+      },
+      "polygon": [
+        [
+          -1535,
+          171
+        ],
+        [
+          -1534,
+          169
+        ],
+        [
+          -1531,
+          169
+        ],
+        [
+          -1531,
+          170
+        ],
+        [
+          -1532,
+          171
+        ]
+      ],
+      "brickCount": 111,
+      "topColors": [
+        "Light Bluish Gray",
+        "White",
+        "Dark Brown",
+        "Bright Green",
+        "Trans-Yellow"
+      ],
+      "signs": [],
+      "file": "town/builds/building-213-1533-170.json"
     },
     {
       "id": "building-214-217-174",
@@ -16357,7 +16395,7 @@
         "xMin": -219,
         "xMax": -215,
         "yMin": 62,
-        "yMax": 75,
+        "yMax": 71,
         "zMin": 171,
         "zMax": 177
       },
@@ -16387,13 +16425,13 @@
           176
         ]
       ],
-      "brickCount": 78,
+      "brickCount": 74,
       "topColors": [
         "Reddish Brown",
         "Light Bluish Gray",
         "Dark Red",
         "Bright Green",
-        "Dark Bluish Gray"
+        "Trans-Yellow"
       ],
       "signs": [],
       "file": "town/builds/building-214-217-174.json"
@@ -16639,7 +16677,7 @@
       "bounds": {
         "xMin": -205,
         "xMax": -201,
-        "yMin": 64,
+        "yMin": 65,
         "yMax": 70,
         "zMin": 148,
         "zMax": 158
@@ -16662,10 +16700,10 @@
           157
         ]
       ],
-      "brickCount": 93,
+      "brickCount": 75,
       "topColors": [
-        "Light Bluish Gray",
         "Dark Red",
+        "Light Bluish Gray",
         "Reddish Brown",
         "Bright Green",
         "Dark Green"
@@ -16680,7 +16718,7 @@
         "xMin": -488,
         "xMax": -486,
         "yMin": 66,
-        "yMax": 108,
+        "yMax": 100,
         "zMin": 371,
         "zMax": 373
       },
@@ -16694,12 +16732,11 @@
           372
         ]
       ],
-      "brickCount": 151,
+      "brickCount": 136,
       "topColors": [
         "Black",
         "Light Bluish Gray",
-        "Trans-Orange",
-        "Trans-Yellow"
+        "Trans-Orange"
       ],
       "signs": [],
       "file": "town/builds/building-221-487-372.json"
@@ -16711,7 +16748,7 @@
         "xMin": -487,
         "xMax": -485,
         "yMin": 66,
-        "yMax": 108,
+        "yMax": 100,
         "zMin": 372,
         "zMax": 374
       },
@@ -16725,13 +16762,12 @@
           373
         ]
       ],
-      "brickCount": 151,
+      "brickCount": 134,
       "topColors": [
         "Black",
         "Light Bluish Gray",
         "Trans-Orange",
-        "Trans-Yellow",
-        "Dark Bluish Gray"
+        "Trans-Yellow"
       ],
       "signs": [],
       "file": "town/builds/building-222-486-373.json"
@@ -16798,7 +16834,7 @@
         "xMin": 623,
         "xMax": 626,
         "yMin": 68,
-        "yMax": 84,
+        "yMax": 80,
         "zMin": 303,
         "zMax": 310
       },
@@ -16824,13 +16860,13 @@
           309
         ]
       ],
-      "brickCount": 109,
+      "brickCount": 107,
       "topColors": [
         "Light Bluish Gray",
         "Reddish Brown",
-        "Dark Red",
         "Bright Green",
-        "Black"
+        "Black",
+        "Dark Red"
       ],
       "signs": [],
       "file": "town/builds/building-224-624-306.json"
@@ -16921,7 +16957,7 @@
         "xMin": -503,
         "xMax": -500,
         "yMin": 66,
-        "yMax": 109,
+        "yMax": 84,
         "zMin": 372,
         "zMax": 374
       },
@@ -16939,10 +16975,10 @@
           373
         ]
       ],
-      "brickCount": 118,
+      "brickCount": 61,
       "topColors": [
-        "Light Bluish Gray",
         "Black",
+        "Light Bluish Gray",
         "Trans-Orange",
         "Trans-Yellow"
       ],
@@ -16956,7 +16992,7 @@
         "xMin": -480,
         "xMax": -477,
         "yMin": 66,
-        "yMax": 109,
+        "yMax": 85,
         "zMin": 372,
         "zMax": 374
       },
@@ -16974,11 +17010,10 @@
           373
         ]
       ],
-      "brickCount": 99,
+      "brickCount": 73,
       "topColors": [
         "Black",
         "Light Bluish Gray",
-        "Dark Bluish Gray",
         "Trans-Yellow"
       ],
       "signs": [],
@@ -17045,13 +17080,57 @@
       "file": "town/builds/building-230-470-379.json"
     },
     {
-      "id": "building-231-517-388",
-      "name": "Building #231 (-517, 388)",
+      "id": "building-231-174-103",
+      "name": "Building #231 (-174, 103)",
+      "bounds": {
+        "xMin": -176,
+        "xMax": -172,
+        "yMin": 68,
+        "yMax": 80,
+        "zMin": 101,
+        "zMax": 105
+      },
+      "center": {
+        "x": -174.0,
+        "z": 103.0
+      },
+      "polygon": [
+        [
+          -175,
+          103
+        ],
+        [
+          -174,
+          102
+        ],
+        [
+          -173,
+          103
+        ],
+        [
+          -174,
+          104
+        ]
+      ],
+      "brickCount": 133,
+      "topColors": [
+        "Trans-Light Blue",
+        "White",
+        "Dark Purple",
+        "Reddish Brown",
+        "Bright Red"
+      ],
+      "signs": [],
+      "file": "town/builds/building-231-174-103.json"
+    },
+    {
+      "id": "building-232-517-388",
+      "name": "Building #232 (-517, 388)",
       "bounds": {
         "xMin": -518,
         "xMax": -516,
         "yMin": 66,
-        "yMax": 84,
+        "yMax": 83,
         "zMin": 387,
         "zMax": 390
       },
@@ -17077,11 +17156,11 @@
         "Trans-Yellow"
       ],
       "signs": [],
-      "file": "town/builds/building-231-517-388.json"
+      "file": "town/builds/building-232-517-388.json"
     },
     {
-      "id": "building-232-512-415",
-      "name": "Building #232 (-512, 415)",
+      "id": "building-233-512-415",
+      "name": "Building #233 (-512, 415)",
       "bounds": {
         "xMin": -513,
         "xMax": -511,
@@ -17107,11 +17186,11 @@
         "Trans-Yellow"
       ],
       "signs": [],
-      "file": "town/builds/building-232-512-415.json"
+      "file": "town/builds/building-233-512-415.json"
     },
     {
-      "id": "building-233-511-416",
-      "name": "Building #233 (-511, 416)",
+      "id": "building-234-511-416",
+      "name": "Building #234 (-511, 416)",
       "bounds": {
         "xMin": -512,
         "xMax": -510,
@@ -17137,16 +17216,16 @@
         "Trans-Yellow"
       ],
       "signs": [],
-      "file": "town/builds/building-233-511-416.json"
+      "file": "town/builds/building-234-511-416.json"
     },
     {
-      "id": "building-234-509-414",
-      "name": "Building #234 (-509, 414)",
+      "id": "building-235-509-414",
+      "name": "Building #235 (-509, 414)",
       "bounds": {
         "xMin": -510,
         "xMax": -508,
         "yMin": 66,
-        "yMax": 109,
+        "yMax": 98,
         "zMin": 413,
         "zMax": 415
       },
@@ -17160,19 +17239,18 @@
           414
         ]
       ],
-      "brickCount": 111,
+      "brickCount": 102,
       "topColors": [
         "Black",
         "Light Bluish Gray",
-        "Trans-Orange",
-        "Dark Bluish Gray"
+        "Trans-Orange"
       ],
       "signs": [],
-      "file": "town/builds/building-234-509-414.json"
+      "file": "town/builds/building-235-509-414.json"
     },
     {
-      "id": "building-235-508-419",
-      "name": "Building #235 (-508, 419)",
+      "id": "building-236-508-419",
+      "name": "Building #236 (-508, 419)",
       "bounds": {
         "xMin": -509,
         "xMax": -507,
@@ -17197,11 +17275,11 @@
         "Light Bluish Gray"
       ],
       "signs": [],
-      "file": "town/builds/building-235-508-419.json"
+      "file": "town/builds/building-236-508-419.json"
     },
     {
-      "id": "building-236-507-420",
-      "name": "Building #236 (-507, 420)",
+      "id": "building-237-507-420",
+      "name": "Building #237 (-507, 420)",
       "bounds": {
         "xMin": -508,
         "xMax": -506,
@@ -17226,11 +17304,11 @@
         "Light Bluish Gray"
       ],
       "signs": [],
-      "file": "town/builds/building-236-507-420.json"
+      "file": "town/builds/building-237-507-420.json"
     },
     {
-      "id": "building-237-506-375",
-      "name": "Building #237 (-506, 375)",
+      "id": "building-238-506-375",
+      "name": "Building #238 (-506, 375)",
       "bounds": {
         "xMin": -507,
         "xMax": -504,
@@ -17260,11 +17338,11 @@
         "Trans-Orange"
       ],
       "signs": [],
-      "file": "town/builds/building-237-506-375.json"
+      "file": "town/builds/building-238-506-375.json"
     },
     {
-      "id": "building-238-506-421",
-      "name": "Building #238 (-506, 421)",
+      "id": "building-239-506-421",
+      "name": "Building #239 (-506, 421)",
       "bounds": {
         "xMin": -507,
         "xMax": -505,
@@ -17289,11 +17367,11 @@
         "Light Bluish Gray"
       ],
       "signs": [],
-      "file": "town/builds/building-238-506-421.json"
+      "file": "town/builds/building-239-506-421.json"
     },
     {
-      "id": "building-239-505-422",
-      "name": "Building #239 (-505, 422)",
+      "id": "building-240-505-422",
+      "name": "Building #240 (-505, 422)",
       "bounds": {
         "xMin": -506,
         "xMax": -504,
@@ -17319,11 +17397,11 @@
         "Trans-Yellow"
       ],
       "signs": [],
-      "file": "town/builds/building-239-505-422.json"
+      "file": "town/builds/building-240-505-422.json"
     },
     {
-      "id": "building-240-504-374",
-      "name": "Building #240 (-504, 374)",
+      "id": "building-241-504-374",
+      "name": "Building #241 (-504, 374)",
       "bounds": {
         "xMin": -505,
         "xMax": -502,
@@ -17353,16 +17431,16 @@
         "Trans-Orange"
       ],
       "signs": [],
-      "file": "town/builds/building-240-504-374.json"
+      "file": "town/builds/building-241-504-374.json"
     },
     {
-      "id": "building-241-477-374",
-      "name": "Building #241 (-477, 374)",
+      "id": "building-242-477-374",
+      "name": "Building #242 (-477, 374)",
       "bounds": {
         "xMin": -478,
         "xMax": -475,
         "yMin": 66,
-        "yMax": 85,
+        "yMax": 83,
         "zMin": 373,
         "zMax": 375
       },
@@ -17380,18 +17458,18 @@
           374
         ]
       ],
-      "brickCount": 74,
+      "brickCount": 69,
       "topColors": [
         "Black",
         "Light Bluish Gray",
         "Trans-Yellow"
       ],
       "signs": [],
-      "file": "town/builds/building-241-477-374.json"
+      "file": "town/builds/building-242-477-374.json"
     },
     {
-      "id": "building-242-475-375",
-      "name": "Building #242 (-475, 375)",
+      "id": "building-243-475-375",
+      "name": "Building #243 (-475, 375)",
       "bounds": {
         "xMin": -476,
         "xMax": -473,
@@ -17421,11 +17499,11 @@
         "Trans-Yellow"
       ],
       "signs": [],
-      "file": "town/builds/building-242-475-375.json"
+      "file": "town/builds/building-243-475-375.json"
     },
     {
-      "id": "building-243-475-422",
-      "name": "Building #243 (-475, 422)",
+      "id": "building-244-475-422",
+      "name": "Building #244 (-475, 422)",
       "bounds": {
         "xMin": -476,
         "xMax": -474,
@@ -17451,16 +17529,16 @@
         "Trans-Yellow"
       ],
       "signs": [],
-      "file": "town/builds/building-243-475-422.json"
+      "file": "town/builds/building-244-475-422.json"
     },
     {
-      "id": "building-244-474-379",
-      "name": "Building #244 (-474, 379)",
+      "id": "building-245-474-379",
+      "name": "Building #245 (-474, 379)",
       "bounds": {
         "xMin": -475,
         "xMax": -473,
         "yMin": 66,
-        "yMax": 99,
+        "yMax": 98,
         "zMin": 378,
         "zMax": 380
       },
@@ -17481,11 +17559,11 @@
         "Trans-Yellow"
       ],
       "signs": [],
-      "file": "town/builds/building-244-474-379.json"
+      "file": "town/builds/building-245-474-379.json"
     },
     {
-      "id": "building-245-474-421",
-      "name": "Building #245 (-474, 421)",
+      "id": "building-246-474-421",
+      "name": "Building #246 (-474, 421)",
       "bounds": {
         "xMin": -475,
         "xMax": -473,
@@ -17511,11 +17589,11 @@
         "Trans-Yellow"
       ],
       "signs": [],
-      "file": "town/builds/building-245-474-421.json"
+      "file": "town/builds/building-246-474-421.json"
     },
     {
-      "id": "building-246-473-380",
-      "name": "Building #246 (-473, 380)",
+      "id": "building-247-473-380",
+      "name": "Building #247 (-473, 380)",
       "bounds": {
         "xMin": -474,
         "xMax": -472,
@@ -17541,11 +17619,11 @@
         "Trans-Yellow"
       ],
       "signs": [],
-      "file": "town/builds/building-246-473-380.json"
+      "file": "town/builds/building-247-473-380.json"
     },
     {
-      "id": "building-247-473-420",
-      "name": "Building #247 (-473, 420)",
+      "id": "building-248-473-420",
+      "name": "Building #248 (-473, 420)",
       "bounds": {
         "xMin": -474,
         "xMax": -472,
@@ -17570,11 +17648,11 @@
         "Light Bluish Gray"
       ],
       "signs": [],
-      "file": "town/builds/building-247-473-420.json"
+      "file": "town/builds/building-248-473-420.json"
     },
     {
-      "id": "building-248-472-381",
-      "name": "Building #248 (-472, 381)",
+      "id": "building-249-472-381",
+      "name": "Building #249 (-472, 381)",
       "bounds": {
         "xMin": -473,
         "xMax": -471,
@@ -17600,11 +17678,11 @@
         "Trans-Yellow"
       ],
       "signs": [],
-      "file": "town/builds/building-248-472-381.json"
+      "file": "town/builds/building-249-472-381.json"
     },
     {
-      "id": "building-249-471-382",
-      "name": "Building #249 (-471, 382)",
+      "id": "building-250-471-382",
+      "name": "Building #250 (-471, 382)",
       "bounds": {
         "xMin": -472,
         "xMax": -470,
@@ -17629,11 +17707,11 @@
         "Light Bluish Gray"
       ],
       "signs": [],
-      "file": "town/builds/building-249-471-382.json"
+      "file": "town/builds/building-250-471-382.json"
     },
     {
-      "id": "building-250-470-383",
-      "name": "Building #250 (-470, 383)",
+      "id": "building-251-470-383",
+      "name": "Building #251 (-470, 383)",
       "bounds": {
         "xMin": -471,
         "xMax": -469,
@@ -17658,11 +17736,11 @@
         "Light Bluish Gray"
       ],
       "signs": [],
-      "file": "town/builds/building-250-470-383.json"
+      "file": "town/builds/building-251-470-383.json"
     },
     {
-      "id": "building-251-470-417",
-      "name": "Building #251 (-470, 417)",
+      "id": "building-252-470-417",
+      "name": "Building #252 (-470, 417)",
       "bounds": {
         "xMin": -471,
         "xMax": -469,
@@ -17688,16 +17766,16 @@
         "Trans-Yellow"
       ],
       "signs": [],
-      "file": "town/builds/building-251-470-417.json"
+      "file": "town/builds/building-252-470-417.json"
     },
     {
-      "id": "building-252-469-380",
-      "name": "Building #252 (-469, 380)",
+      "id": "building-253-469-380",
+      "name": "Building #253 (-469, 380)",
       "bounds": {
         "xMin": -470,
         "xMax": -468,
         "yMin": 66,
-        "yMax": 99,
+        "yMax": 98,
         "zMin": 379,
         "zMax": 381
       },
@@ -17718,11 +17796,11 @@
         "Trans-Yellow"
       ],
       "signs": [],
-      "file": "town/builds/building-252-469-380.json"
+      "file": "town/builds/building-253-469-380.json"
     },
     {
-      "id": "building-253-469-384",
-      "name": "Building #253 (-469, 384)",
+      "id": "building-254-469-384",
+      "name": "Building #254 (-469, 384)",
       "bounds": {
         "xMin": -470,
         "xMax": -468,
@@ -17748,11 +17826,11 @@
         "Trans-Yellow"
       ],
       "signs": [],
-      "file": "town/builds/building-253-469-384.json"
+      "file": "town/builds/building-254-469-384.json"
     },
     {
-      "id": "building-254-469-416",
-      "name": "Building #254 (-469, 416)",
+      "id": "building-255-469-416",
+      "name": "Building #255 (-469, 416)",
       "bounds": {
         "xMin": -470,
         "xMax": -468,
@@ -17777,11 +17855,11 @@
         "Light Bluish Gray"
       ],
       "signs": [],
-      "file": "town/builds/building-254-469-416.json"
+      "file": "town/builds/building-255-469-416.json"
     },
     {
-      "id": "building-255-468-381",
-      "name": "Building #255 (-468, 381)",
+      "id": "building-256-468-381",
+      "name": "Building #256 (-468, 381)",
       "bounds": {
         "xMin": -469,
         "xMax": -467,
@@ -17807,11 +17885,11 @@
         "Trans-Yellow"
       ],
       "signs": [],
-      "file": "town/builds/building-255-468-381.json"
+      "file": "town/builds/building-256-468-381.json"
     },
     {
-      "id": "building-256-467-382",
-      "name": "Building #256 (-467, 382)",
+      "id": "building-257-467-382",
+      "name": "Building #257 (-467, 382)",
       "bounds": {
         "xMin": -468,
         "xMax": -466,
@@ -17836,11 +17914,11 @@
         "Light Bluish Gray"
       ],
       "signs": [],
-      "file": "town/builds/building-256-467-382.json"
+      "file": "town/builds/building-257-467-382.json"
     },
     {
-      "id": "building-257-684-414",
-      "name": "Building #257 (684, 414)",
+      "id": "building-258-684-414",
+      "name": "Building #258 (684, 414)",
       "bounds": {
         "xMin": 680,
         "xMax": 689,
@@ -17872,41 +17950,7 @@
         "Bright Green"
       ],
       "signs": [],
-      "file": "town/builds/building-257-684-414.json"
-    },
-    {
-      "id": "building-258-1503-176",
-      "name": "Building #258 (-1503, 176)",
-      "bounds": {
-        "xMin": -1504,
-        "xMax": -1502,
-        "yMin": 91,
-        "yMax": 110,
-        "zMin": 174,
-        "zMax": 178
-      },
-      "center": {
-        "x": -1503.0,
-        "z": 176.0
-      },
-      "polygon": [
-        [
-          -1503,
-          175
-        ],
-        [
-          -1503,
-          177
-        ]
-      ],
-      "brickCount": 53,
-      "topColors": [
-        "White",
-        "Bright Red",
-        "Black"
-      ],
-      "signs": [],
-      "file": "town/builds/building-258-1503-176.json"
+      "file": "town/builds/building-258-684-414.json"
     },
     {
       "id": "building-259-1526-234",
@@ -18158,7 +18202,7 @@
         "xMin": -235,
         "xMax": -228,
         "yMin": 63,
-        "yMax": 71,
+        "yMax": 70,
         "zMin": 160,
         "zMax": 163
       },
@@ -18425,7 +18469,7 @@
         "xMin": -201,
         "xMax": -197,
         "yMin": 62,
-        "yMax": 79,
+        "yMax": 73,
         "zMin": 19,
         "zMax": 23
       },
@@ -18451,7 +18495,7 @@
           22
         ]
       ],
-      "brickCount": 72,
+      "brickCount": 65,
       "topColors": [
         "Dark Red",
         "Reddish Brown",
