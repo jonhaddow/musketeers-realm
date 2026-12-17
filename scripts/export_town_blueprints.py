@@ -120,9 +120,6 @@ ARCH_SUBSTRINGS = (
     "coal_block",
     "redstone_block",
     "netherite_block",
-    "raw_iron_block",
-    "raw_gold_block",
-    "raw_copper_block",
     "nether_wart_block",
     "warped_wart_block",
     "obsidian",
@@ -539,13 +536,17 @@ def segment_buildings(
         bz0 = max(0, min(c_zs) - 1)
         bz1 = min(size_z - 1, max(c_zs) + 1)
 
-        # Determine base Y and max Y from architectural + snow blocks in this cluster's cells
-        c_xs_arr = np.array(c_xs, dtype=np.intp)
-        c_zs_arr = np.array(c_zs, dtype=np.intp)
-        cell_struct = arch_surface[c_xs_arr, :, c_zs_arr]
+        # Determine base Y and max Y from bounding-box architectural blocks + cluster snow blocks
+        arch_ys = np.nonzero(arch_surface[bx0 : bx1 + 1, :, bz0 : bz1 + 1])[1] + y0_idx
         if snow_surface is not None:
-            cell_struct = cell_struct | snow_surface[c_xs_arr, :, c_zs_arr]
-        arch_ys = np.nonzero(cell_struct)[1] + y0_idx
+            snow_ys = (
+                np.nonzero(
+                    snow_surface[np.array(c_xs, dtype=np.intp), :, np.array(c_zs, dtype=np.intp)]
+                )[1]
+                + y0_idx
+            )
+            if snow_ys.size:
+                arch_ys = np.concatenate([arch_ys, snow_ys])
         if arch_ys.size == 0:
             continue
         low_y = int(np.percentile(arch_ys, 2))
