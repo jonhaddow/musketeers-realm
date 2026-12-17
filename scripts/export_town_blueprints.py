@@ -41,6 +41,13 @@ SCAN_SUB_Y_MIN, SCAN_SUB_Y_MAX = 0, 15  # Y = 0..255
 SURFACE_Y_MIN = 62  # Sea level; ignore underground tunnels/mineshafts during segmentation
 MIN_BUILT_BLOCKS = 25
 
+# Named regions whose segmented clusters are combined into one diorama:
+# (display_name, x_min, x_max, z_min, z_max)
+MERGED_REGIONS: list[tuple[str, int, int, int, int]] = [
+    ("Santa vs Snow Robot", -1575, -1500, 158, 196),
+    ("Slateport Ship", -815, -568, -228, -180),
+]
+
 # Architectural block substrings for building segmentation
 # (intentionally excludes natural terrain, water, crops, and flat roads/paths)
 ARCH_SUBSTRINGS = (
@@ -112,6 +119,18 @@ ARCH_SUBSTRINGS = (
     "shelf",
     "wall",
     "fence",
+    "iron_block",
+    "gold_block",
+    "diamond_block",
+    "emerald_block",
+    "lapis_block",
+    "coal_block",
+    "redstone_block",
+    "netherite_block",
+    "nether_wart_block",
+    "warped_wart_block",
+    "obsidian",
+    "bone_block",
 )
 
 ROAD_OR_NATURAL_EXACT = {
@@ -481,6 +500,18 @@ def segment_buildings(
     # Core building mask: columns with vertical architectural rise (>= 3 blocks)
     seg_mask = (arch_count_2d >= 3) | (vertical_span >= 4)
 
+    # Allow flood-fill from core architectural blocks into tall snow-block columns
+    # (e.g. snow statues/mechs with crafted accents) without seeding on natural snow.
+    snow_pid = palette.index("snow") if "snow" in palette else -1
+    if snow_pid >= 0:
+        snow_surface = grid[:, y0_idx:, :] == snow_pid
+        snow_count_2d = snow_surface.sum(axis=1)
+        walk_mask = seg_mask | (snow_count_2d >= 4)
+    else:
+        snow_surface = None
+        snow_count_2d = np.zeros((size_x, size_z), dtype=np.int32)
+        walk_mask = seg_mask
+
     visited = np.zeros((size_x, size_z), dtype=bool)
     clusters: list[dict[str, Any]] = []
 
@@ -496,9 +527,9 @@ def segment_buildings(
         while q:
             cx, cz = q.popleft()
             cells.append((cx, cz))
-            total_built += int(arch_count_2d[cx, cz])
+            total_built += int(arch_count_2d[cx, cz]) + int(snow_count_2d[cx, cz])
             for nx, nz in ((cx - 1, cz), (cx + 1, cz), (cx, cz - 1), (cx, cz + 1)):
-                if 0 <= nx < size_x and 0 <= nz < size_z and seg_mask[nx, nz] and not visited[nx, nz]:
+                if 0 <= nx < size_x and 0 <= nz < size_z and walk_mask[nx, nz] and not visited[nx, nz]:
                     visited[nx, nz] = True
                     q.append((nx, nz))
 
@@ -512,8 +543,17 @@ def segment_buildings(
         bz0 = max(0, min(c_zs) - 1)
         bz1 = min(size_z - 1, max(c_zs) + 1)
 
-        # Determine base Y and max Y from surface architectural blocks in this cluster
+        # Determine base Y and max Y from bounding-box architectural blocks + cluster snow blocks
         arch_ys = np.nonzero(arch_surface[bx0 : bx1 + 1, :, bz0 : bz1 + 1])[1] + y0_idx
+        if snow_surface is not None:
+            snow_ys = (
+                np.nonzero(
+                    snow_surface[np.array(c_xs, dtype=np.intp), :, np.array(c_zs, dtype=np.intp)]
+                )[1]
+                + y0_idx
+            )
+            if snow_ys.size:
+                arch_ys = np.concatenate([arch_ys, snow_ys])
         if arch_ys.size == 0:
             continue
         low_y = int(np.percentile(arch_ys, 2))
@@ -541,6 +581,50 @@ def segment_buildings(
     # Sort largest buildings first
     clusters.sort(key=lambda c: c["builtBlocks"], reverse=True)
     return clusters
+
+
+def merge_named_regions(
+    clusters: list[dict[str, Any]], x_min: int, z_min: int
+) -> list[dict[str, Any]]:
+    """Combine segmented clusters whose centers fall inside a configured MERGED_REGIONS box."""
+    if not MERGED_REGIONS:
+        return clusters
+
+    remaining = list(clusters)
+    merged_out: list[dict[str, Any]] = []
+
+    for custom_name, rx0, rx1, rz0, rz1 in MERGED_REGIONS:
+        matched: list[dict[str, Any]] = []
+        keep: list[dict[str, Any]] = []
+        for cl in remaining:
+            cx = x_min + (cl["gxMin"] + cl["gxMax"]) / 2
+            cz = z_min + (cl["gzMin"] + cl["gzMax"]) / 2
+            if rx0 <= cx <= rx1 and rz0 <= cz <= rz1:
+                matched.append(cl)
+            else:
+                keep.append(cl)
+        remaining = keep
+        if not matched:
+            continue
+        all_pts = [(p[0], p[1]) for cl in matched for p in cl["polygon"]]
+        merged_out.append(
+            {
+                "gxMin": min(cl["gxMin"] for cl in matched),
+                "gxMax": max(cl["gxMax"] for cl in matched),
+                "gzMin": min(cl["gzMin"] for cl in matched),
+                "gzMax": max(cl["gzMax"] for cl in matched),
+                "gyMin": min(cl["gyMin"] for cl in matched),
+                "gyMax": max(cl["gyMax"] for cl in matched),
+                "builtBlocks": sum(cl["builtBlocks"] for cl in matched),
+                "footprintCells": sum(cl["footprintCells"] for cl in matched),
+                "polygon": convex_hull_2d(all_pts),
+                "customName": custom_name,
+            }
+        )
+
+    result = remaining + merged_out
+    result.sort(key=lambda c: c["builtBlocks"], reverse=True)
+    return result
 
 
 def pack_subgrid_to_lego(
@@ -766,6 +850,7 @@ def main() -> int:
     img_w, img_h = render_town_map(grid, palette, map_png)
 
     clusters = segment_buildings(grid, palette, tx_min, tz_min)
+    clusters = merge_named_regions(clusters, tx_min, tz_min)
     y_min_scan = SCAN_SUB_Y_MIN * 16
 
     manifest_buildings: list[dict[str, Any]] = []
@@ -797,7 +882,7 @@ def main() -> int:
             and (wy_min - 3 <= s["y"] <= wy_max + 4)
         ]
 
-        name = pick_building_name(idx, bounds, matched_signs)
+        name = cl.get("customName") or pick_building_name(idx, bounds, matched_signs)
         base_id = slugify(name)
         bid = base_id
         suffix = 2
