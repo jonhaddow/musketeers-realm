@@ -64,8 +64,8 @@ export class TownMapView {
 
   // Pan & zoom state
   private scale = 1;
-  private minScale = 0.25;
-  private maxScale = 18;
+  private minScale = 0.05;
+  private maxScale = 24;
   private tx = 0;
   private ty = 0;
   private isPanning = false;
@@ -349,8 +349,8 @@ export class TownMapView {
     const pad = rect.width <= 768 ? 12 : 32;
     const sx = (rect.width - pad) / width;
     const sy = (rect.height - pad) / height;
-    this.scale = Math.max(0.25, Math.min(sx, sy));
-    this.minScale = Math.min(0.4, this.scale * 0.5);
+    this.scale = Math.max(0.05, Math.min(sx, sy));
+    this.minScale = Math.min(0.2, this.scale * 0.5);
     this.tx = (rect.width - width * this.scale) / 2;
     this.ty = (rect.height - height * this.scale) / 2;
     this.applyTransform();
