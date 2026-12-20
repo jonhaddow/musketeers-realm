@@ -482,8 +482,9 @@ export class BlueprintView {
     for (const p of entries) {
       const row = document.createElement('div');
       row.className = 'part-row';
+      const safeHex = /^#[0-9a-fA-F]{3,8}$/.test(p.colorHex) ? p.colorHex : '#8892a4';
       row.innerHTML = `
-        <span class="part-swatch" style="background:${p.colorHex}"></span>
+        <span class="part-swatch" style="background:${safeHex}"></span>
         <div class="part-info">
           <div class="part-name">${this.escapeHtml(p.partLabel)}</div>
           <div class="part-color">${this.escapeHtml(p.colorName)}</div>
