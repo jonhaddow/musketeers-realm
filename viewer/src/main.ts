@@ -51,7 +51,13 @@ async function bootstrap(): Promise<void> {
   const syncFromHash = (): void => {
     const match = /^#build\/(.+)$/.exec(window.location.hash);
     if (match) {
-      const id = decodeURIComponent(match[1]);
+      let id: string;
+      try {
+        id = decodeURIComponent(match[1]);
+      } catch {
+        showMap();
+        return;
+      }
       const found = buildingById.get(id);
       if (found) {
         openBuilding(found, false);
