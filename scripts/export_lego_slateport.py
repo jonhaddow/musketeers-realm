@@ -17,7 +17,7 @@ import numpy as np
 
 REPO_ROOT = Path(__file__).resolve().parent.parent
 DEFAULT_DB = REPO_ROOT / "data" / "work_copy" / "l6AhtWY9pQw=" / "db"
-DEFAULT_OUT = REPO_ROOT / "viewer" / "public" / "slateport_lego.json"
+DEFAULT_OUT = REPO_ROOT / "data" / "slateport_lego.json"
 
 # Slateport Upon Bailton 64x64 hotspot from cluster_summary.json
 X_MIN, X_MAX = -162, -99
