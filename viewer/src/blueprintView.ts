@@ -1,6 +1,7 @@
 import * as THREE from 'three';
 import { OrbitControls } from 'three/examples/jsm/controls/OrbitControls.js';
 import type { BuildingSummary, LegoBrick, LegoPayload, PartEntry } from './types';
+import { escapeHtml } from './html';
 
 interface StudItem {
   x: number;
@@ -486,8 +487,8 @@ export class BlueprintView {
       row.innerHTML = `
         <span class="part-swatch" style="background:${safeHex}"></span>
         <div class="part-info">
-          <div class="part-name">${this.escapeHtml(p.partLabel)}</div>
-          <div class="part-color">${this.escapeHtml(p.colorName)}</div>
+          <div class="part-name">${escapeHtml(p.partLabel)}</div>
+          <div class="part-color">${escapeHtml(p.colorName)}</div>
         </div>
         <span class="part-qty">×${p.count.toLocaleString()}</span>
       `;
@@ -720,13 +721,5 @@ export class BlueprintView {
         this.resizeRenderer();
       }
     });
-  }
-
-  private escapeHtml(str: string): string {
-    return str
-      .replace(/&/g, '&amp;')
-      .replace(/</g, '&lt;')
-      .replace(/>/g, '&gt;')
-      .replace(/"/g, '&quot;');
   }
 }

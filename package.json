@@ -6,7 +6,7 @@
   "scripts": {
     "dev": "npm --prefix viewer run dev",
     "check": "npm --prefix viewer run check",
-    "build": "npm --prefix viewer ci && npm --prefix viewer run build",
+    "build": "([ -z \"${CI:-}\" ] && [ viewer/node_modules/.package-lock.json -nt viewer/package-lock.json ] || npm --prefix viewer ci) && npm --prefix viewer run build",
     "preview": "npx wrangler dev --port 4173",
     "deploy": "npm run build && npm run deploy:ci",
     "deploy:ci": "npx wrangler deploy"
