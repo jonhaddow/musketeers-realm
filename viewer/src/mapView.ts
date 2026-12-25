@@ -1,4 +1,5 @@
 import type { BuildingSummary, TownManifest } from './types';
+import { escapeHtml } from './html';
 
 const COLOR_NAME_HEX: Record<string, string> = {
   White: '#F4F4F4',
@@ -261,13 +262,13 @@ export class TownMapView {
         .slice(0, 4)
         .map((c) => {
           const hex = COLOR_NAME_HEX[c] ?? '#8892a4';
-          return `<span class="mini-swatch" style="background:${hex}" title="${this.escapeHtml(c)}"></span>`;
+          return `<span class="mini-swatch" style="background:${hex}" title="${escapeHtml(c)}"></span>`;
         })
         .join('');
 
       item.innerHTML = `
         <div class="building-item-top">
-          <span class="building-name">${this.escapeHtml(b.name)}</span>
+          <span class="building-name">${escapeHtml(b.name)}</span>
           <span class="brick-pill">${b.brickCount.toLocaleString()}</span>
         </div>
         <div class="building-item-meta">
@@ -305,11 +306,11 @@ export class TownMapView {
     const d = b.bounds.zMax - b.bounds.zMin + 1;
     const signHint =
       b.signs.length > 0
-        ? `<div class="tooltip-sign">${this.escapeHtml(b.signs[0].text)}</div>`
+        ? `<div class="tooltip-sign">${escapeHtml(b.signs[0].text)}</div>`
         : '';
 
     this.tooltipEl.innerHTML = `
-      <div class="tooltip-title">${this.escapeHtml(b.name)}</div>
+      <div class="tooltip-title">${escapeHtml(b.name)}</div>
       <div class="tooltip-meta">${b.brickCount.toLocaleString()} bricks · ${w}×${h}×${d}</div>
       ${signHint}
       <div class="tooltip-cta">Click to open 3D LEGO blueprint</div>
@@ -515,13 +516,5 @@ export class TownMapView {
         this.fitToViewport();
       }
     });
-  }
-
-  private escapeHtml(str: string): string {
-    return str
-      .replace(/&/g, '&amp;')
-      .replace(/</g, '&lt;')
-      .replace(/>/g, '&gt;')
-      .replace(/"/g, '&quot;');
   }
 }
